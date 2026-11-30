@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<title>Informe de empresa en Mercado Público | Vértice Legal</title>
+<meta name="description" content="Informe gratuito del historial de una empresa en Mercado Público: ofertas, licitaciones ganadas, precio frente a la competencia, rivales, mercado y oportunidades abiertas. Datos oficiales de ChileCompra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#0E4D40; --verde-osc:#0A3B31; --verde-claro:#E7F0EC; --borde:#D3DFDA; --grilla:#E6EDEA;
+    --texto:#13211D; --texto-2:#44544F; --apagado:#6B7A75; --fondo:#E9EEEC;
+    --oro:#A88449; --oro-claro:#D9C08F; --crema:#FBF6EC; --gris:#9AA8A3;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--fondo);color:var(--texto);font-family:var(--sans);font-size:13.5px;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:var(--verde)}
+  h1,h2,h3{font-family:var(--serif);font-variant-numeric:lining-nums;margin:0;color:var(--verde-osc)}
+  h2{font-size:30px;line-height:1.1;margin:0 0 6px}
+  h3{font-size:20px;margin:18px 0 6px}
+  p{margin:0 0 8px}
+  .num,.n{font-variant-numeric:tabular-nums}
+  .n{text-align:right;white-space:nowrap}
+  .ant{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro);font-weight:600;margin:0 0 6px}
+  .lead{font-size:14.5px;color:var(--texto-2);max-width:62ch}
+  .s{display:block;font-size:11.5px;color:var(--apagado);font-weight:400}
+  .ap{color:var(--apagado)}
+
+  /* barra superior (no se imprime) */
+  .barra{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--borde);box-shadow:0 2px 10px rgba(19,33,29,.06)}
+  .barra-in{max-width:210mm;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .barra a.volver{font-size:14px;text-decoration:none;font-weight:500}
+  .barra .acc{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .barra .ayuda{font-size:12.5px;color:var(--apagado)}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;background:var(--verde);color:#fff;font:600 14.5px var(--sans);padding:10px 18px;cursor:pointer;text-decoration:none}
+  .btn:hover{background:var(--verde-osc)}
+  .btn:disabled{opacity:.5;cursor:wait}
+  .btn:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+
+  /* hojas */
+  .hoja{max-width:210mm;margin:18px auto;background:#fff;padding:14mm 14mm 12mm;box-shadow:0 1px 3px rgba(19,33,29,.08),0 8px 28px rgba(19,33,29,.08);border-radius:4px}
+  .portada{background:var(--verde);color:#fff;padding:0;min-height:297mm;display:flex;flex-direction:column;position:relative;overflow:hidden}
+  .portada .arriba{padding:16mm 14mm 0;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .logo{font-family:var(--serif);font-size:26px;font-weight:700;color:#fff}
+  .logo span{color:var(--oro-claro)}
+  .sello{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(217,192,143,.6);color:var(--oro-claro);padding:4px 10px;border-radius:999px;white-space:nowrap}
+  .portada .tit{padding:26mm 14mm 0}
+  .portada h1{font-size:48px;line-height:1.02;color:#fff;margin:6px 0 14px}
+  .portada .quien{font-size:16px;color:var(--verde-claro);margin:0}
+  .portada .quien b{color:#fff;font-weight:600}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);margin:16mm 14mm 0;background:#fff;border-radius:14px;overflow:hidden;color:var(--texto)}
+  .kpi{padding:15px 15px 13px;border-right:1px solid var(--grilla)}
+  .kpi:last-child{border-right:0}
+  .kpi small{display:block;font-size:10.5px;color:var(--apagado);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+  .kpi b{display:block;white-space:nowrap;font-family:var(--serif);font-variant-numeric:lining-nums;font-size:31px;line-height:1.1;color:var(--verde);margin-top:4px}
+  .kpi span{font-size:11.5px;color:var(--texto-2)}
+  .claves{margin:9mm 14mm 0;background:var(--verde-osc);border-radius:14px;padding:16px 20px}
+  .claves h3{color:var(--oro-claro);margin:0 0 8px}
+  .claves ol{margin:0;padding-left:18px}
+  .claves li{margin:0 0 7px;color:var(--verde-claro)}
+  .claves li b{color:#fff}
+  .portada .pie-p{margin-top:auto;padding:10mm 14mm 10mm;font-size:10.5px;color:#B8C9C3;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{text-align:left;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado);font-weight:600;padding:6px;border-bottom:1.5px solid var(--borde)}
+  th.n{text-align:right}
+  td{padding:7px 6px;border-bottom:1px solid #EEF2F0;vertical-align:top}
+  tr{break-inside:avoid}
+  .chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;background:#F3F1EC;color:#6B5E4A}
+  .chip.g{background:var(--verde-claro);color:var(--verde)}
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:10mm}
+  .nota{background:var(--crema);border:1px solid #EADFC8;border-radius:10px;padding:10px 14px;font-size:12.5px;color:var(--texto-2)}
+  .nota b{color:var(--texto)}
+  .vacio{color:var(--apagado);font-style:italic}
+  .graf{margin:6px 0 4px}
+  .graf svg{display:block;width:100%;height:auto}
+  .resultados{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+  .res{flex:1 1 90px;background:#F7F9F8;border:1px solid var(--grilla);border-radius:10px;padding:9px 12px}
+  .res b{display:block;font-family:var(--serif);font-size:28px;line-height:1.05;color:var(--verde);font-variant-numeric:lining-nums}
+  .res span{font-size:11.5px;color:var(--texto-2)}
+  .pns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+  .pn{background:#F7F9F8;border:1px solid var(--grilla);border-radius:10px;padding:10px 12px}
+  .pn span{display:block;font-size:11.5px;color:var(--texto-2)}
+  .pn b{display:block;font-family:var(--serif);font-variant-numeric:lining-nums;font-size:30px;color:var(--verde);line-height:1.1}
+  .pn small{font-size:10.5px;color:var(--apagado)}
+  .reco{counter-reset:r;margin:0;padding:0;list-style:none}
+  .reco li{position:relative;padding:0 0 9px 38px;margin:0 0 9px;border-bottom:1px solid #EEF2F0;break-inside:avoid}
+  .reco li::before{counter-increment:r;content:counter(r);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--verde);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+  .reco b.t{display:block;font-size:14px;color:var(--verde-osc);margin-bottom:2px}
+  .cta{margin-top:12px;background:var(--verde);color:#fff;border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;break-inside:avoid}
+  .cta b{font-family:var(--serif);font-size:22px}
+  .cta span{color:var(--oro-claro);font-size:12.5px}
+  .cta a{color:#fff;font-weight:600;white-space:nowrap}
+  .fuentes{font-size:10.5px;color:var(--apagado);line-height:1.45;margin-top:12px}
+  .fuentes b{color:var(--texto-2)}
+  .estado{max-width:210mm;margin:40px auto;padding:28px;background:#fff;border-radius:12px;text-align:center;font-size:15px}
+  .estado .prog{height:8px;border-radius:999px;background:var(--grilla);overflow:hidden;margin:14px auto 6px;max-width:360px}
+  .estado .prog i{display:block;height:100%;width:0;background:var(--verde);transition:width .25s}
+  .marca{font-weight:600;color:var(--verde)}
+  .nota-opo{margin:8px 0 4px;padding:9px 12px;background:#F7F9F8;border:1px solid var(--linea, #E6EDEA);border-radius:8px;font-size:11.5px;line-height:1.5;color:var(--texto-2)}
+  .nota-opo p{margin:0 0 4px} .nota-opo p:last-child{margin:0} .nota-opo b{color:var(--texto, #13211D)}
+  .t-opo td .s b{font-weight:600}
+  .cli{display:inline-block;margin-left:4px;padding:0 7px;border-radius:999px;background:var(--crema);border:1px solid var(--oro-claro);color:#7A5E2E;font-size:10.5px;font-weight:600;line-height:1.55;white-space:nowrap;vertical-align:1px}
+
+  @media (max-width:760px){
+    .hoja{margin:0 0 10px;border-radius:0;padding:22px 16px}
+    .portada{min-height:auto}
+    .portada .arriba,.portada .tit{padding-left:16px;padding-right:16px}
+    .portada .tit{padding-top:36px}
+    .portada h1{font-size:38px}
+    .kpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:28px 16px 0}
+    .kpi{padding:12px 12px 10px;min-width:0}
+    .kpi b{font-size:24px;white-space:normal}
+    .kpi small{font-size:9.5px;letter-spacing:.05em}
+    .kpi:nth-child(2){border-right:0}
+    .kpi:nth-child(-n+2){border-bottom:1px solid var(--grilla)}
+    .claves{margin:20px 16px 0}
+    .portada .pie-p{padding:24px 16px}
+    .dos,.pns{grid-template-columns:1fr;gap:0}
+    .tabla-m{overflow-x:auto}
+    .tabla-m table{min-width:520px}
+    .barra .ayuda{display:none}
+  }
+  @media print{
+    @page{size:A4;margin:13mm 13mm 14mm}
+    @page :first{margin:0}
+    body{background:#fff;font-size:11.5px;line-height:1.42}
+    h2{font-size:25px}
+    h3{font-size:16.5px;margin:11px 0 4px}
+    .lead{font-size:12.5px;max-width:none}
+    table{font-size:10.8px}
+    th{font-size:9px;padding:4px 5px}
+    td{padding:4px 5px}
+    .s{font-size:10px}
+    .graf{margin:2px 0}
+    .res{padding:6px 10px} .res b{font-size:22px}
+    .pn{padding:7px 10px} .pn b{font-size:24px}
+    .dos{gap:8mm}
+    .reco li{padding-bottom:6px;margin-bottom:6px}
+    .reco b.t{font-size:12.5px}
+    .cta{padding:10px 14px;margin-top:8px} .cta b{font-size:18px}
+    .fuentes{font-size:9.5px;margin-top:8px}
+    .kpi b{font-size:28px}
+    .barra,.estado{display:none !important}
+    .hoja{max-width:none;margin:0;padding:0;box-shadow:none;border-radius:0;break-before:page}
+    .portada{break-before:auto;height:297mm;min-height:0;width:210mm}
+    .tabla-m{overflow:visible}
+    a{text-decoration:none}
+    h3{break-after:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="barra" id="barra">
+  <div class="barra-in">
+    <a class="volver" href="./#empresa">← Volver al buscador</a>
+    <div class="acc"><span class="ayuda">En la ventana de impresión elige <b>"Guardar como PDF"</b></span>
+      <button type="button" class="btn" id="b-pdf" disabled data-evento="informe-pdf">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Descargar PDF</button></div>
+  </div>
+</div>
+<div class="estado" id="estado" role="status" aria-live="polite"><p id="estado-t">Preparando el informe…</p><div class="prog"><i id="prog"></i></div><p class="s" id="estado-s">Leemos 12 meses de ofertas de Mercado Público: puede tardar unos segundos.</p></div>
+<main id="informe" hidden></main>
+
+<script>
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
+  const fmt = (n) => n == null ? '–' : Math.round(n).toLocaleString('es-CL');
+  const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const MESES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const json = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
+  function plata(n, mo) {
+    if (n == null) return '–';
+    if (mo && mo !== 'CLP') return mo + ' ' + fmt(n);
+    if (n >= 1e12) return '$' + (n / 1e12).toLocaleString('es-CL', { maximumFractionDigits: 1 }) + ' billones';
+    if (n >= 1e9) return '$' + (n / 1e9).toLocaleString('es-CL', { maximumFractionDigits: n >= 1e10 ? 0 : 1 }) + ' mil MM';
+    if (n >= 1e6) return '$' + (n / 1e6).toLocaleString('es-CL', { maximumFractionDigits: n >= 1e8 ? 0 : 1 }) + ' MM';
+    return '$' + fmt(n);
+  }
+  const plataC = (n) => n >= 1e9 ? '$' + (n / 1e9).toLocaleString('es-CL', { maximumFractionDigits: n >= 1e10 ? 0 : 1 }) + ' mil MM'
+    : n >= 1e6 ? '$' + (n / 1e6).toLocaleString('es-CL', { maximumFractionDigits: n >= 1e7 ? 0 : 1 }) + ' MM'
+    : n >= 1e3 ? '$' + Math.round(n / 1e3) + ' mil' : '$' + fmt(n);
+  const pct = (x) => x == null || !isFinite(x) ? '–' : Math.round(x * 100) + '%';
+  const med = (v) => { if (!v.length) return null; const s = [...v].sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+  const parte = (rut) => String(rut).split('').reduce((s, d) => s + +d, 0) % 10;
+  const rutDe = (s) => s ? parseInt(String(s).replace(/\./g, '').split('-')[0], 10) : null;
+  const dvDe = (rut) => { let s = 0, m = 2; for (const d of String(rut).split('').reverse()) { s += +d * m; m = m === 7 ? 2 : m + 1; } const r = 11 - (s % 11); return r === 11 ? '0' : r === 10 ? 'K' : String(r); };
+  const ficha = (id) => 'https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=' + encodeURIComponent(id);
+  const mesTxt = (m) => MESES_L[+m.slice(5) - 1] + ' de ' + m.slice(0, 4);
+  const mesCorto = (m) => MESES[+m.slice(5) - 1] + ' ' + m.slice(2, 4);
+  const UTM = 72440;                           // UTM de noviembre de 2026 (SII): solo para traducir a pesos los tramos de licitación
+  const TRAMOS = { L1: [0, 100], LE: [100, 1000], LP: [1000, 5000], LR: [5000, 0] };   // en UTM, como los describe la ficha
+  const SIMBOLICO = 10;                         // ofertas de $10 o menos: monto simbólico, el precio va en anexos
+  // nombres de empresas: la fuente los trae en mayúsculas
+  const CHICAS = new Set(['de', 'del', 'la', 'las', 'los', 'y', 'e', 'en', 'para', 'por', 'el', 'con', 'a']);
+  function bonito(s) {
+    s = String(s || '').trim();
+    if (/[a-zñ]/.test(s)) return s;
+    return s.toLowerCase().split(/\s+/).map((w, i) => {
+      if (/^spa\.?$/.test(w)) return 'SpA';
+      if (/^(ltda|limitada)\.?$/.test(w)) return w === 'limitada' ? 'Limitada' : 'Ltda.';
+      if (/^(s\.?a\.?|e\.?i\.?r\.?l\.?|otec|sence|it|ti|ii|iii|iv)$/.test(w)) return w.toUpperCase();
+      if (i && CHICAS.has(w)) return w;
+      return w.charAt(0).toUpperCase() + w.slice(1);
+    }).join(' ');
+  }
+  const capital = (s) => { s = String(s || ''); if (!/[a-zñ]/.test(s)) s = s.toLowerCase(); return s.charAt(0).toUpperCase() + s.slice(1); };
+  const lics_ = (n) => fmt(n) + (n === 1 ? ' licitación' : ' licitaciones');
+
+  const Q = new URLSearchParams(location.search);
+  const RUT = parseInt(String(Q.get('rut') || '').replace(/\./g, '').split('-')[0].replace(/\D/g, ''), 10);
+
+  function falla(msg) {
+    $('estado').innerHTML = '<p style="font-size:17px;margin-bottom:8px">' + msg + '</p><p><a href="./#empresa">Volver al buscador de empresas</a></p>';
+  }
+  function avance(i, n, txt) {
+    $('prog').style.width = Math.round(i / n * 100) + '%';
+    if (txt) $('estado-t').textContent = txt;
+  }
+
+  // ---------- gráficos (SVG a mano, como en el resto del sitio)
+  function columnas(datos, o) {
+    // cada barra lleva su valor (el PDF no tiene "pasar el mouse"); con muchas barras, el valor va en vertical
+    const n = datos.length, rot = n > 10, W = 640, mt = rot ? 62 : 24, H = (o.alto || 200) + (rot ? 38 : 0), mb = 24, ml = 4, mr = 4;
+    const max = Math.max(1, ...datos.map((d) => d.v || 0)), fc = o.fc || o.fv;
+    const paso = (W - ml - mr) / n, ancho = Math.min(24, paso * 0.66);
+    let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(o.aria) + '">';
+    [0.5, 1].forEach((f) => { const y = mt + (H - mt - mb) * (1 - f); s += '<line x1="0" x2="' + W + '" y1="' + y + '" y2="' + y + '" stroke="#EEF2F0"/>'; });
+    let imax = 0; datos.forEach((d, i) => { if ((d.v || 0) > (datos[imax].v || 0)) imax = i; });
+    datos.forEach((d, i) => {
+      const cx = ml + paso * i + paso / 2, h = (H - mt - mb) * (d.v || 0) / max, y = H - mb - h;
+      if (h > 0) s += '<path d="M' + (cx - ancho / 2) + ' ' + (H - mb) + 'V' + (y + Math.min(4, h)) + 'q0 -' + Math.min(4, h) + ' ' + Math.min(4, h) + ' -' + Math.min(4, h) + 'H' + (cx + ancho / 2 - Math.min(4, h)) + 'q' + Math.min(4, h) + ' 0 ' + Math.min(4, h) + ' ' + Math.min(4, h) + 'V' + (H - mb) + 'Z" fill="' + (d.inc ? 'url(#ray)' : (i === imax ? '#0E4D40' : '#7FA597')) + '"><title>' + esc(d.etq + ': ' + o.fv(d.v)) + '</title></path>';
+      if (n <= 12 || i % 2 === (n - 1) % 2) s += '<text x="' + cx + '" y="' + (H - 7) + '" text-anchor="middle" font-size="11" fill="#6B7A75">' + esc(n > 12 ? "'" + String(d.etq).slice(2) : d.etq) + '</text>';
+      if (d.v) {
+        const est = i === imax ? 'font-weight="700" fill="#0E4D40"' : 'font-weight="500" fill="#44544F"';
+        s += rot
+          ? '<text transform="translate(' + (cx + 3.5) + ' ' + (y - 5) + ') rotate(-90)" font-size="10.5" ' + est + '>' + esc(fc(d.v)) + '</text>'
+          : '<text x="' + cx + '" y="' + (y - 6) + '" text-anchor="middle" font-size="11" ' + est + '>' + esc(fc(d.v)) + '</text>';
+      }
+    });
+    s += '<defs><pattern id="ray" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#B9CFC6"/><line x1="0" y1="0" x2="0" y2="6" stroke="#7FA597" stroke-width="3"/></pattern></defs>';
+    return s + '<line x1="0" x2="' + W + '" y1="' + (H - mb) + '" y2="' + (H - mb) + '" stroke="#B8C9C3"/></svg>';
+  }
+  function barrasH(filas, o) {
+    const W = 640, fila = 30, H = filas.length * fila + 6, et = o.et || 210, max = Math.max(1, ...filas.map((f) => f.v));
+    let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(o.aria) + '">';
+    filas.forEach((f, i) => {
+      const y = i * fila + 4, w = (W - et - 120) * f.v / max;
+      s += '<text x="0" y="' + (y + 16) + '" font-size="12.5" fill="#13211D">' + esc(f.etq) + '</text>';
+      s += '<rect x="' + et + '" y="' + (y + 4) + '" width="' + (W - et - 120) + '" height="16" rx="3" fill="#F2F5F4"/>';
+      if (w > 0) s += '<rect x="' + et + '" y="' + (y + 4) + '" width="' + Math.max(3, w) + '" height="16" rx="3" fill="' + (f.c || '#0E4D40') + '"><title>' + esc(f.etq + ': ' + f.v) + '</title></rect>';
+      s += '<text x="' + (W - 4) + '" y="' + (y + 16) + '" text-anchor="end" font-size="12.5" font-weight="600" fill="#13211D">' + esc(o.fv ? o.fv(f.v) : fmt(f.v)) + '</text>';
+    });
+    return s + '</svg>';
+  }
+
+  async function main() {
+    if (!RUT || RUT < 1e6) return falla('Falta el RUT de la empresa. Ábrelo desde el buscador de empresas.');
+    if (RUT < 50e6) return falla('Este informe es solo para empresas (personas jurídicas). Por privacidad, no lo generamos para personas naturales.');
+    const pr = parte(RUT);
+    avance(1, 16, 'Buscando la empresa…');
+    const [P, PH, HI, ORGH] = await Promise.all([
+      json('datos/proveedores/p' + pr + '.json').catch(() => null),
+      json('datos/historia/empresas/p' + pr + '.json').catch(() => ({})),
+      json('datos/historia/anual.json').catch(() => null),
+      json('datos/historia/organismos.json').catch(() => ({})),
+    ]);
+    const ps = (P && P.p[String(RUT)]) || [];
+    const hh = PH[String(RUT)] || null;
+    if (!ps.length && !hh) return falla('No encontramos ofertas de esa empresa en Mercado Público desde 2007.');
+
+    // ---------- 12 meses: se leen los archivos mensuales uno a uno y se resumen al vuelo
+    const meses = P ? P.meses : [];
+    const mias = new Map();                     // id -> detalle de la licitación
+    ps.forEach((p) => mias.set(p[1], { p, mes: meses[p[0]] }));
+    const rivales = new Map();                  // rut -> {nombre, n, elGano, yoGane, ambos}
+    const misRub = new Map();                   // rubro -> {n, g}
+    const mercado = new Map();                  // rubro -> acumulados de todo el mercado
+    let nombre = hh ? hh.n : '';
+    const acc = (r) => { let m = mercado.get(r); if (!m) mercado.set(r, m = { n: 0, adj: 0, des: 0, ofs: [], b: [[], [], []], comp: new Map(), gan: new Map() }); return m; };
+    let hechos = 0;
+    const procesar = (h) => {
+      const rutP = h.prov.map((x) => x[1] ? rutDe(x[1]) : null);
+      for (const l of h.lic) {
+        const rub = l[10] != null ? h.rub[l[10]] : null, ofs = l[12] || [], estado = l[5];
+        const mo = (o) => o.length > 4 ? o[4] : 'CLP';
+        if (rub) {
+          const m = acc(rub);
+          m.n++;
+          if (estado === 'A') m.adj++;
+          if (estado === 'D') m.des++;
+          if ('ADC'.includes(estado)) m.ofs.push(ofs.length);
+          const org = h.org[l[2]];
+          m.comp.set(org, (m.comp.get(org) || 0) + 1);
+          if (estado === 'A') {
+            let w = 0;
+            for (const o of ofs) if (o[3] && mo(o) === 'CLP' && o[2]) { w += o[2]; if (rutP[o[0]]) { const g = m.gan.get(rutP[o[0]]) || { nombre: h.prov[o[0]][0], n: 0, m: 0 }; g.n++; g.m += o[2]; m.gan.set(rutP[o[0]], g); } }
+            if (l[9] && l[9] >= 1e6 && w && l[11] === 'CLP') { const r = w / l[9]; if (r > 0.05 && r < 3) m.b[ofs.length <= 4 ? 0 : ofs.length < 10 ? 1 : 2].push(r); }
+          }
+        }
+        const d = mias.get(l[0]);
+        if (!d || d.l) continue;
+        const yo = ofs.find((o) => rutP[o[0]] === RUT);
+        if (!yo) continue;
+        if (!nombre) nombre = h.prov[yo[0]][0];
+        d.l = l; d.rub = rub; d.org = h.org[l[2]];
+        d.yo = { m: yo[1], gano: !!yo[3], mo: mo(yo) };
+        d.otras = ofs.filter((o) => o !== yo).map((o) => ({ rut: rutP[o[0]], nombre: rutP[o[0]] ? h.prov[o[0]][0] : null, m: o[1], gano: !!o[3], mo: mo(o) }));
+        if (rub) { const r = misRub.get(rub) || { n: 0, g: 0 }; r.n++; if (yo[3]) r.g++; misRub.set(rub, r); }
+        for (const o of d.otras) {
+          if (!o.rut) continue;
+          const r = rivales.get(o.rut) || { nombre: o.nombre, n: 0, elGano: 0, yoGane: 0 };
+          r.n++;
+          if (o.gano) r.elGano++;
+          if (yo[3]) r.yoGane++;
+          rivales.set(o.rut, r);
+        }
+      }
+    };
+    if (meses.length) {
+      const cola = [...meses];
+      const trabajar = async () => {
+        while (cola.length) {
+          const m = cola.shift();
+          try { procesar(await json('datos/historico/' + m + '.json')); } catch (e) { /* un mes que falla no bota el informe */ }
+          hechos++;
+          avance(2 + hechos, 16, 'Leyendo ofertas de Mercado Público (' + hechos + ' de ' + meses.length + ' meses)…');
+        }
+      };
+      await Promise.all([trabajar(), trabajar(), trabajar()]);
+    }
+    avance(15, 16, 'Buscando oportunidades abiertas…');
+    const [AB, PI] = await Promise.all([json('datos/abiertas.json').catch(() => null), json('datos/precios/indice.json').catch(() => null)]);
+    avance(16, 16, 'Armando el informe…');
+    nombre = bonito(nombre);
+    render({ P, ps, hh, HI, ORGH, mias, rivales, misRub, mercado, nombre, AB, PI, meses });
+  }
+
+  function render(D) {
+    const { ps, hh, HI, ORGH, mias, rivales, misRub, mercado, nombre, AB, PI, meses } = D;
+    const hoy = new Date();
+    const hoyTxt = hoy.getDate() + ' de ' + MESES_L[hoy.getMonth()] + ' de ' + hoy.getFullYear();
+    const rutTxt = fmt(RUT) + '-' + dvDe(RUT);
+    document.title = 'Informe Mercado Público · ' + nombre + ' | Vértice Legal';
+    const lics = [...mias.values()].filter((d) => d.yo);
+    const ganadas = ps.filter((p) => p[6]);
+    const adj12 = ganadas.reduce((s, p) => s + (p.length === 9 && p[5] ? p[5] : 0), 0);
+    const res = { G: 0, O: 0, C: 0, D: 0, R: 0, S: 0 };
+    ps.forEach((p) => { const k = p[6] ? 'G' : p[8] === 'A' ? 'O' : (p[8] in res ? p[8] : 'C'); res[k]++; });
+    const decididas = res.G + res.O;
+
+    // precio frente al ganador, en licitaciones con un solo ganador y montos en pesos comparables
+    const comp = [];
+    const ganeBarato = [];
+    for (const d of lics) {
+      if (d.l[5] !== 'A' || d.yo.mo !== 'CLP' || !d.yo.m || d.yo.m <= SIMBOLICO) continue;
+      const validas = d.otras.filter((o) => o.mo === 'CLP' && o.m > SIMBOLICO);
+      if (!d.yo.gano) {
+        const g = validas.filter((o) => o.gano);
+        if (g.length !== 1) continue;
+        const r = d.yo.m / g[0].m;
+        if (r > 0.1 && r < 10) comp.push({ d, g: g[0], r });
+      } else if (validas.length) {
+        const min = Math.min(...validas.map((o) => o.m));
+        ganeBarato.push(d.yo.m <= min * 1.0001);
+      }
+    }
+    const masCaro = comp.filter((c) => c.r > 1.01), masBarato = comp.filter((c) => c.r < 0.99);
+    const porPoco = comp.filter((c) => c.r > 1 && c.r <= 1.05).sort((a, b) => a.r - b.r);
+    const rMed = med(comp.map((c) => c.r));
+    const BINS = [['Tu precio era menor o igual', (r) => r <= 1.01, '#A88449'], ['Hasta 5% más caro', (r) => r > 1.01 && r <= 1.05], ['5% a 15% más caro', (r) => r > 1.05 && r <= 1.15], ['15% a 30% más caro', (r) => r > 1.15 && r <= 1.3], ['30% a 60% más caro', (r) => r > 1.3 && r <= 1.6], ['Más de 60% más caro', (r) => r > 1.6]];
+
+    // historia 20 años
+    const uf = HI ? (a) => (HI.uf[a] ? HI.uf[HI.uf_ref] / HI.uf[a] : 1) : () => 1;
+    let hN = 0, hG = 0, hM = 0;
+    if (hh) hh.a.forEach(([a, k, g, m]) => { hN += k; hG += g; hM += m * uf(a); });
+    const SEGN = {}; if (HI) HI.rubros.forEach((r) => { SEGN[r.seg] = r.nombre; });
+    const clientes = hh ? (hh.c || []).map(([c, m]) => ORGH[c] ? { n: ORGH[c].n, m } : null).filter(Boolean) : [];
+
+    // rubros y mercado
+    const misRubL = [...misRub.entries()].sort((a, b) => b[1].n - a[1].n);
+    const rubPpal = misRubL.length ? misRubL[0][0] : null;
+    const M = rubPpal ? mercado.get(rubPpal) : null;
+    const rivalesL = [...rivales.values()].sort((a, b) => b.n - a.n || b.elGano - a.elGano);
+    const rivalTop = rivalesL[0];
+
+    // oportunidades abiertas en sus rubros (segmentos donde gana o rubros donde oferta)
+    const segs = new Set();
+    (hh && hh.r || []).slice(0, 4).forEach((r) => segs.add(r[0]));
+    const segDeNombre = {}; Object.entries(SEGN).forEach(([s, n]) => { segDeNombre[norm(n)] = s; });
+    misRubL.slice(0, 3).forEach(([r]) => { const s = segDeNombre[norm(r)]; if (s) segs.add(s); });
+    const misOrgs = new Set([...clientes.map((c) => norm(c.n)), ...lics.filter((d) => d.yo.gano).map((d) => norm(d.org))]);
+    const ahora = hoy.toISOString().slice(0, 16);
+    // palabras que más se repiten en los nombres de las licitaciones en que oferta (las ganadas valen el doble)
+    const VACIAS = new Set('para servicio servicios adquisicion contratacion suministro compra licitacion publica municipal municipalidad hospital region regional comuna segun bases anexos otros otras entre desde hasta sobre provision diversos varios general nacional departamento direccion unidad programa periodo meses anual'.split(' '));
+    const palabras = (t) => norm(t).replace(/[^a-z0-9ñ ]/g, ' ').split(' ').filter((w) => w.length >= 5 && !VACIAS.has(w) && !/^\d+$/.test(w));
+    const frec = new Map();
+    ps.forEach((p) => new Set(palabras(p[2])).forEach((w) => frec.set(w, (frec.get(w) || 0) + (p[6] ? 2 : 1))));
+    const minF = Math.max(2, Math.ceil(ps.length * 0.03));
+    const claveW = new Set([...frec.entries()].filter(([, n]) => n >= minF).sort((a, b) => b[1] - a[1]).slice(0, 30).map(([w]) => w));
+    const opos = AB ? AB.lic.filter((l) => l.c && l.c > ahora && segs.has(l.s)).map((l) => {
+      const wn = new Set(palabras(l.n)), wd = new Set(palabras(l.d || ''));
+      let sc = 0; claveW.forEach((w) => { if (wn.has(w)) sc += 2; else if (wd.has(w)) sc += 1; });
+      return { l, cli: misOrgs.has(norm(l.o)), sc };
+    }).filter((o) => !claveW.size || o.sc > 0)
+      .sort((a, b) => (b.sc + (b.cli ? 2 : 0)) - (a.sc + (a.cli ? 2 : 0)) || (a.l.c < b.l.c ? -1 : 1)) : [];
+    const oposTot = opos.length;
+    const pesoPrecio = (l) => { const c = (l.cr || []).find((x) => /precio|econ[oó]mic/i.test(x[0] || '')); return c && c[1] != null ? c[1] : null; };
+    // referencia de precio de una abierta
+    //   con monto estimado publicado: la mitad central de lo adjudicado en licitaciones parecidas (36 meses, datos/precios), llevada a ese monto
+    //   sin monto: el tramo legal de su tipo, en UTM (así lo dice la ficha: LE "igual o superior a 100 UTM e inferior a 1.000 UTM")
+    const refPrecio = (l) => {
+      const r = PI && l.m && l.mo === 'CLP' && PI.rango && PI.rango[l.i];
+      if (r) return { t: plataC(r[3] * l.m) + ' a ' + plataC(r[5] * l.m), por: 'se suele adjudicar' };
+      const tr = TRAMOS[l.t];
+      if (!tr) return null;
+      return { t: tr[1] ? plataC(tr[0] * UTM) + ' a ' + plataC(tr[1] * UTM) : (tr[0] ? 'Desde ' + plataC(tr[0] * UTM) : 'Hasta ' + plataC(tr[1] * UTM)), por: 'tramo ' + l.t + ': ' + (tr[0] && tr[1] ? fmt(tr[0]) + ' a ' + fmt(tr[1]) + ' UTM' : tr[0] ? fmt(tr[0]) + ' UTM o más' : 'menos de ' + fmt(tr[1]) + ' UTM') };
+    };
+
+    // ---------- claves de la portada
+    const claves = [];
+    if (decididas) claves.push('<b>Ganaste ' + fmt(res.G) + ' de ' + lics_(ps.length) + '</b> en los últimos 12 meses (' + pct(res.G / ps.length) + ')' + (adj12 ? ', por ' + plata(adj12) + ' adjudicados' : '') + '.');
+    if (comp.length >= 3) claves.push(masCaro.length / comp.length >= 0.5
+      ? '<b>El precio te está costando licitaciones:</b> en ' + fmt(masCaro.length) + ' de ' + fmt(comp.length) + ' que perdiste (donde se puede comparar), tu oferta era más cara que la ganadora' + (rMed > 1.01 ? '; en la mediana, un ' + pct(rMed - 1) + ' más cara' : '') + '.'
+      : '<b>No pierdes solo por precio:</b> en ' + fmt(masBarato.length + comp.filter((c) => c.r >= 0.99 && c.r <= 1.01).length) + ' de ' + fmt(comp.length) + ' licitaciones que perdiste, tu precio era igual o menor que el del ganador. Ahí pesaron los criterios técnicos.');
+    if (porPoco.length) claves.push('<b>Perdiste ' + fmt(porPoco.length) + ' por menos de 5% de diferencia de precio.</b> Son las más fáciles de ganar la próxima vez (sección «Competencia»).');
+    if (rivalTop && rivalTop.n >= 2) claves.push('<b>Tu rival más frecuente es ' + esc(bonito(rivalTop.nombre)) + ':</b> compitieron en ' + fmt(rivalTop.n) + ' licitaciones; ganó ' + fmt(rivalTop.elGano) + ' y tú ' + fmt(rivalTop.yoGane) + '.');
+    if (hh) claves.push('<b>' + (hh.a[0][0] <= hoy.getFullYear() - 10 ? 'Llevas ' + (hoy.getFullYear() - hh.a[0][0]) + ' años' : 'Ofertas desde ' + hh.a[0][0]) + ' en Mercado Público:</b> ' + fmt(hN) + ' ofertas y ' + plata(hM) + ' adjudicados en pesos de hoy.');
+    if (oposTot) claves.push('<b>Hay ' + fmt(oposTot) + ' licitaciones abiertas en tus rubros</b>' + (opos.some((o) => o.cli) ? ', algunas de organismos que ya te han comprado' : '') + ' (sección «Recomendaciones»).');
+
+    let h = '';
+    // ---------- portada
+    h += '<section class="hoja portada"><div class="arriba"><div class="logo">Vértice <span>Legal</span></div><div class="sello">Informe gratuito</div></div>'
+      + '<div class="tit"><p class="ant" style="color:var(--oro-claro)">Historial en Mercado Público · ' + hoyTxt + '</p><h1>' + esc(nombre) + '</h1>'
+      + '<p class="quien">RUT ' + rutTxt + (hh ? ' · oferta al Estado desde ' + hh.a[0][0] : '') + '</p></div>'
+      + '<div class="kpis">'
+      + '<div class="kpi"><small>Ofertas · 12 meses</small><b>' + fmt(ps.length) + '</b><span>' + (meses.length ? mesTxt(meses[0]) + ' a ' + mesTxt(meses.at(-1)) : 'sin ofertas recientes') + '</span></div>'
+      + '<div class="kpi"><small>Ganadas · 12 meses</small><b>' + fmt(res.G) + '</b><span>tasa de éxito ' + (ps.length ? pct(res.G / ps.length) : '–') + '</span></div>'
+      + '<div class="kpi"><small>Adjudicado · 12 meses</small><b>' + plata(adj12) + '</b><span>en pesos</span></div>'
+      + '<div class="kpi"><small>Adjudicado desde ' + (hh ? hh.a[0][0] : '2007') + '</small><b>' + (hh ? plata(hM) : '–') + '</b><span>en pesos de ' + (HI ? HI.uf_ref : 'hoy') + '</span></div></div>'
+      + (claves.length ? '<div class="claves"><h3>Lo más importante</h3><ol>' + claves.slice(0, 5).map((c) => '<li>' + c + '</li>').join('') + '</ol></div>' : '')
+      + '<div class="pie-p"><span>Vértice Legal · verticelegal.cl/mercado-publico</span><span>Elaborado con datos públicos de Mercado Público (ChileCompra)</span></div></section>';
+
+    // ---------- 01 historia
+    if (hh) {
+      const A = HI ? HI.anios.filter((a) => a >= hh.a[0][0]) : hh.a.map((f) => f[0]);
+      const por = {}; hh.a.forEach((f) => { por[f[0]] = f; });
+      const ultimo = HI ? HI.hasta || '' : '';
+      h += '<section class="hoja"><p class="ant">01 · Tu historia</p><h2>' + (hh.a[0][0] < hoy.getFullYear() ? 'Desde ' + hh.a[0][0] + ' en el mercado público' : 'Tu historia en el mercado público') + '</h2>'
+        + '<p class="lead">' + fmt(hN) + ' licitaciones en que ofertaste, ' + fmt(hG) + ' ganadas (' + pct(hN ? hG / hN : null) + ') y ' + plata(hM) + ' adjudicados, en pesos de ' + (HI ? HI.uf_ref : 'hoy') + ' (ajustados por UF).</p>'
+        + '<h3>Adjudicado por año</h3><div class="graf">' + columnas(A.map((a) => ({ etq: String(a), v: por[a] ? por[a][3] * uf(a) : 0, inc: a === hoy.getFullYear() || a === 2014 })), { alto: 175, fv: plata, fc: plataC, aria: 'Adjudicado por año en pesos de hoy' }) + '</div>'
+        + '<p class="s">En pesos de ' + (HI ? HI.uf_ref : 'hoy') + '. Rayado: año incompleto (' + hoy.getFullYear() + ' va hasta el último mes con datos; ChileCompra no publicó abril de 2014).</p>'
+        + '<h3>Licitaciones en que ofertaste, por año</h3><div class="graf">' + columnas(A.map((a) => ({ etq: String(a), v: por[a] ? por[a][1] : 0, inc: a === hoy.getFullYear() || a === 2014 })), { alto: 120, fv: (v) => fmt(v) + ' ofertas', fc: fmt, aria: 'Licitaciones en que ofertó por año' }) + '</div>'
+        + '<div class="dos"><div><h3>Tus principales clientes</h3>' + (clientes.length ? '<table><thead><tr><th>Organismo</th><th class="n">Adjudicado</th></tr></thead><tbody>' + clientes.slice(0, 6).map((c) => '<tr><td>' + esc(capital(c.n)) + '</td><td class="n">' + plata(c.m) + '</td></tr>').join('') + '</tbody></table>' : '<p class="vacio">Sin adjudicaciones registradas.</p>') + '</div>'
+        + '<div><h3>Dónde más ganas</h3>' + ((hh.r || []).length ? '<table><thead><tr><th>Rubro</th><th class="n">Adjudicado</th></tr></thead><tbody>' + hh.r.slice(0, 6).map(([s, m]) => '<tr><td>' + esc(SEGN[s] || 'Rubro ' + s) + '</td><td class="n">' + plata(m) + '</td></tr>').join('') + '</tbody></table>' : '<p class="vacio">Sin adjudicaciones registradas.</p>') + '</div></div>'
+        + '<p class="s" style="margin-top:8px">Clientes y rubros: montos adjudicados desde ' + hh.a[0][0] + ', sin ajustar por inflación.</p></section>';
+    }
+
+    // ---------- 02 últimos 12 meses
+    if (ps.length) {
+      const RES_T = [['G', 'Ganaste'], ['O', 'Ganó otra empresa'], ['C', 'En evaluación'], ['D', 'Desiertas'], ['R', 'Revocadas'], ['S', 'Suspendidas']];
+      const mayores = ganadas.filter((p) => p.length === 9 && p[5]).sort((a, b) => b[5] - a[5]).slice(0, 6);
+      h += '<section class="hoja"><p class="ant">02 · Últimos 12 meses</p><h2>Cómo te fue en ' + lics_(ps.length) + '</h2>'
+        + '<p class="lead">Licitaciones publicadas entre ' + mesTxt(meses[0]) + ' y ' + mesTxt(meses.at(-1)) + ' en que presentaste oferta.</p>'
+        + '<div class="resultados">' + RES_T.filter(([k]) => res[k]).map(([k, t]) => '<div class="res"><b>' + fmt(res[k]) + '</b><span>' + t + '</span></div>').join('') + '</div>'
+        + (decididas ? '<p style="font-size:12.5px;color:var(--texto-2)">De las ' + fmt(decididas) + ' que ya se adjudicaron, ganaste el <b>' + pct(res.G / decididas) + '</b>.</p>' : '');
+      if (comp.length) {
+        h += '<h3>Tu precio frente al de quien ganó</h3><p style="font-size:12.5px;color:var(--texto-2)">En las ' + fmt(comp.length) + ' licitaciones que perdiste con un solo ganador y montos comparables:</p>'
+          + '<div class="graf">' + barrasH(BINS.map(([t, f, c]) => ({ etq: t, v: comp.filter((x) => f(x.r)).length, c })), { aria: 'Diferencia entre tu precio y el del ganador', fv: (v) => fmt(v) + (v === 1 ? ' licitación' : ' licitaciones') }) + '</div>'
+          + '<p class="s">Compara el monto total de tu oferta con el de la oferta ganadora. Si una licitación tenía varias líneas y no ofertaron lo mismo, la comparación es aproximada.</p>';
+      }
+      if (ganeBarato.length >= 3) h += '<p style="font-size:12.5px">Cuando ganaste, tu oferta fue la más barata en <b>' + fmt(ganeBarato.filter(Boolean).length) + ' de ' + fmt(ganeBarato.length) + '</b> licitaciones.</p>';
+      if (mayores.length) h += '<h3>Tus mayores adjudicaciones</h3><div class="tabla-m"><table><thead><tr><th>Mes</th><th>Licitación</th><th class="n">Ofertas</th><th class="n">Adjudicado</th></tr></thead><tbody>'
+        + mayores.map((p) => '<tr><td class="num" style="white-space:nowrap">' + mesCorto(meses[p[0]]) + '</td><td><a href="' + ficha(p[1]) + '" target="_blank" rel="noopener">' + esc(p[2]) + '</a><span class="s">' + esc(capital(D.P.org[p[3]])) + ' · ' + esc(p[1]) + '</span></td><td class="n">' + p[7] + '</td><td class="n"><b>' + plata(p[5]) + '</b></td></tr>').join('') + '</tbody></table></div>';
+      h += '</section>';
+
+      // ---------- 03 competencia
+      h += '<section class="hoja"><p class="ant">03 · Competencia</p><h2>Contra quién compites</h2>';
+      if (porPoco.length) h += '<h3>Las que perdiste por poco</h3><p style="font-size:12.5px;color:var(--texto-2)">Tu precio quedó a menos de 5% del ganador. Revisa el acta de evaluación de cada una: con un pequeño ajuste de precio o de oferta técnica, podrían haber sido tuyas.</p>'
+        + '<div class="tabla-m"><table><thead><tr><th>Licitación</th><th class="n">Tu oferta</th><th>Ganó</th><th class="n">Diferencia</th></tr></thead><tbody>'
+        + porPoco.slice(0, 6).map((c) => '<tr><td><a href="' + ficha(c.d.p[1]) + '" target="_blank" rel="noopener">' + esc(c.d.p[2]) + '</a><span class="s">' + esc(capital(c.d.org)) + ' · ' + mesCorto(c.d.mes) + '</span></td><td class="n">' + plata(c.d.yo.m) + '</td><td>' + (c.g.rut ? esc(bonito(c.g.nombre)) : '<span class="ap">Persona natural</span>') + '<span class="s">' + plata(c.g.m) + '</span></td><td class="n"><b>+' + (Math.round((c.r - 1) * 1000) / 10).toLocaleString('es-CL') + '%</b></td></tr>').join('') + '</tbody></table></div>';
+      const rivTabla = rivalesL.filter((r) => r.n >= 2).slice(0, 8);
+      h += '<h3>Tus rivales más frecuentes</h3>' + (rivTabla.length
+        ? '<p style="font-size:12.5px;color:var(--texto-2)">Empresas que ofertaron en las mismas licitaciones que tú en los últimos 12 meses.</p><div class="tabla-m"><table><thead><tr><th>Empresa</th><th class="n">Coincidieron</th><th class="n">Ganó esa empresa</th><th class="n">Ganaste tú</th></tr></thead><tbody>'
+          + rivTabla.map((r) => '<tr><td>' + esc(bonito(r.nombre)) + '</td><td class="n">' + fmt(r.n) + '</td><td class="n">' + fmt(r.elGano) + '</td><td class="n">' + fmt(r.yoGane) + '</td></tr>').join('') + '</tbody></table></div>'
+        : '<p class="vacio">Ninguna empresa coincidió contigo en más de una licitación.</p>');
+      if (misRubL.length) h += '<h3>Dónde ofertas</h3><div class="tabla-m"><table><thead><tr><th>Rubro</th><th class="n">Ofertas</th><th class="n">Ganadas</th><th class="n">Tasa de éxito</th></tr></thead><tbody>'
+        + misRubL.slice(0, 5).map(([r, x]) => '<tr><td>' + esc(capital(r)) + '</td><td class="n">' + fmt(x.n) + '</td><td class="n">' + fmt(x.g) + '</td><td class="n">' + pct(x.g / x.n) + '</td></tr>').join('') + '</tbody></table></div>';
+      h += '<p class="s" style="margin-top:8px">Las personas naturales que ofertaron no se nombran, por privacidad.</p></section>';
+    }
+
+    // ---------- 04 mercado del rubro principal
+    if (M && M.n >= 10) {
+      const B = [['Hasta 4 ofertas', M.b[0]], ['De 5 a 9', M.b[1]], ['10 o más', M.b[2]]].filter(([, v]) => v.length >= 5);
+      const ganM = [...M.gan.entries()].sort((a, b) => b[1].m - a[1].m).slice(0, 7);
+      const compM = [...M.comp.entries()].sort((a, b) => b[1] - a[1]).slice(0, 7);
+      h += '<section class="hoja"><p class="ant">04 · Tu mercado</p><h2>' + esc(capital(rubPpal)) + '</h2>'
+        + '<p class="lead">Tu rubro con más ofertas en los últimos 12 meses. Todo el Estado publicó ' + fmt(M.n) + ' licitaciones en él: ' + fmt(M.adj) + ' adjudicadas y ' + pct(M.des / M.n) + ' desiertas. Cada una recibió, en la mediana, ' + fmt(med(M.ofs)) + ' ofertas.</p>'
+        + (B.length ? '<h3>Con más competencia, precios más bajos</h3><p style="font-size:12.5px;color:var(--texto-2)">Precio adjudicado como % del monto estimado por el organismo, según cuántas ofertas llegaron (mediana):</p><div class="pns">' + B.map(([t, v]) => '<div class="pn"><span>' + t + '</span><b>' + pct(med(v)) + '</b><small>' + fmt(v.length) + ' licitaciones</small></div>').join('') + '</div>' : '')
+        + '<div class="dos"><div><h3>Quiénes ganan más</h3><table><thead><tr><th>Empresa</th><th class="n">Ganadas</th><th class="n">Monto</th></tr></thead><tbody>'
+        + ganM.map(([r, g]) => '<tr' + (r === RUT ? ' style="background:#FBF6EC"' : '') + '><td>' + esc(bonito(g.nombre)) + (r === RUT ? ' <span class="marca">(tú)</span>' : '') + '</td><td class="n">' + fmt(g.n) + '</td><td class="n">' + plata(g.m) + '</td></tr>').join('') + '</tbody></table></div>'
+        + '<div><h3>Quiénes compran más</h3><table><thead><tr><th>Organismo</th><th class="n">Licitaciones</th></tr></thead><tbody>'
+        + compM.map(([o, n]) => '<tr><td>' + esc(capital(o)) + '</td><td class="n">' + fmt(n) + '</td></tr>').join('') + '</tbody></table></div></div>'
+        + '<p class="s" style="margin-top:8px">El rubro es el que informa el organismo para cada licitación. Montos en pesos; las personas naturales no se muestran.</p></section>';
+    }
+
+    // ---------- 05 recomendaciones y oportunidades
+    const recos = [];
+    if (comp.length >= 3 && masCaro.length / comp.length >= 0.5) recos.push(['Revisa tu estrategia de precio', 'En ' + pct(masCaro.length / comp.length) + ' de las licitaciones que perdiste, tu oferta era más cara que la ganadora' + (rMed > 1.01 ? ' (en la mediana, ' + pct(rMed - 1) + ' más)' : '') + '. Antes de ofertar, calcula cuántos puntos de precio pierdes con cada peso adicional según la fórmula de las bases, y cuántas ofertas suelen llegar.']);
+    if (comp.length >= 3 && masBarato.length / comp.length >= 0.25) recos.push(['Refuerza la parte técnica', 'En ' + fmt(masBarato.length) + ' licitaciones perdiste aunque tu precio era menor: ahí decidieron la oferta técnica, la experiencia, los plazos u otros criterios. Revisa qué puntaje obtuviste en cada uno.']);
+    if (porPoco.length) recos.push(['Recupera las que perdiste por poco', fmt(porPoco.length) + ' licitaciones se te fueron por menos de 5% de precio. El acta de evaluación, que se publica en la ficha de cada licitación, muestra los puntajes de todos los oferentes: úsala para ajustar tu próxima oferta.']);
+    if (ps.length >= 20 && decididas && res.G / decididas < 0.25) recos.push(['Elige mejor dónde ofertar', 'Ganas ' + pct(res.G / decididas) + ' de las licitaciones ya adjudicadas. Concentra tu esfuerzo en los rubros y organismos donde ya ganas' + (misRubL.length ? ' (tu mejor tasa de éxito es en ' + esc(capital([...misRubL].filter(([, x]) => x.n >= 5).sort((a, b) => b[1].g / b[1].n - a[1].g / a[1].n)[0]?.[0] || misRubL[0][0])) + ')' : '') + ' y en licitaciones con menos competidores.']);
+    if (res.D + res.R >= 3) recos.push(['Ojo con las licitaciones que se caen', fmt(res.D + res.R) + ' licitaciones en que ofertaste terminaron desiertas o revocadas. Revisa las bases con tiempo y haz preguntas en el foro cuando algo no esté claro.']);
+    recos.push(['Cuida los requisitos formales', 'Muchas ofertas quedan fuera por un anexo mal firmado, una garantía mal emitida o una declaración jurada incompleta, antes de evaluar el precio. Un programa de integridad también suma puntos en cada vez más licitaciones.']);
+    h += '<section class="hoja"><p class="ant">05 · Recomendaciones</p><h2>Cómo mejorar tus posibilidades</h2><ol class="reco">' + recos.slice(0, 5).map(([t, x]) => '<li><b class="t">' + t + '</b>' + x + '</li>').join('') + '</ol>';
+    if (opos.length) h += '<h3>Licitaciones abiertas en tus rubros</h3><p style="font-size:12.5px;color:var(--texto-2)">' + fmt(oposTot) + ' abiertas' + (AB.generado ? ' al ' + (+AB.generado.slice(8, 10)) + ' de ' + MESES_L[+AB.generado.slice(5, 7) - 1] : '') + ', ordenadas por parecido con lo que sueles ofertar' + (opos.some((o) => o.cli) ? '. Las marcadas <span class="cli">Ya te ha comprado</span> son de organismos que ya te adjudicaron alguna licitación (desde 2007): suben en la lista, porque una relación previa con el comprador es una ventaja' : '') + '. Confirma plazos y bases en la ficha.</p>'
+      + '<div class="tabla-m"><table class="t-opo"><thead><tr><th>Licitación</th><th>Cierra</th><th class="n">Monto estimado</th><th class="n">Referencia de precio</th><th class="n">Peso del precio</th></tr></thead><tbody>'
+      + opos.slice(0, 6).map(({ l, cli }) => { const pp = pesoPrecio(l), rf = refPrecio(l); return '<tr><td><a href="' + ficha(l.i) + '" target="_blank" rel="noopener">' + esc(l.n) + '</a><span class="s">' + esc(capital(String(l.o || '').toLowerCase())) + ' · ' + esc(l.r || '') + ' · ' + esc(l.t || '') + (cli ? ' <span class="cli">Ya te ha comprado</span>' : '') + '</span></td><td class="num" style="white-space:nowrap">' + (+l.c.slice(8, 10)) + ' ' + MESES[+l.c.slice(5, 7) - 1] + '</td><td class="n" data-l="monto estimado">' + (l.m && l.mo === 'CLP' ? plata(l.m) : '<span class="ap">no publicado</span>') + '</td><td class="n" data-l="referencia de precio">' + (rf ? '<b style="white-space:nowrap">' + rf.t + '</b><span class="s">' + rf.por + '</span>' : '<span class="ap">–</span>') + '</td><td class="n" data-l="peso del precio">' + (pp != null ? fmt(pp) + '%' : '–') + '</td></tr>'; }).join('') + '</tbody></table></div>'
+      + '<div class="nota-opo"><p><b>Referencia de precio:</b> si el organismo publicó el monto estimado, es el rango en que se adjudicó la mitad de las licitaciones parecidas de los últimos 3 años, llevado a ese monto. Si no lo publicó, es el tramo legal de su tipo (UTM de noviembre de 2026). No es un precio recomendado: revisa el presupuesto en las bases.</p>'
+      + '<p><b>Peso del precio:</b> cuántos de los 100 puntos de la evaluación dependen del precio; el resto, la oferta técnica, la experiencia y otros criterios. Gana la oferta con más puntos, no la más barata: con la fórmula habitual (precio más bajo ÷ tu precio), si el precio pesa 30%, ofertar 10% más caro resta unos 2,7 puntos.</p></div>'
+      + (oposTot > 6 ? '<p class="s">Ve las ' + fmt(oposTot) + ' en verticelegal.cl/mercado-publico, filtrando por tu rubro.</p>' : '');
+    h += '<div class="cta"><div><b>¿Revisamos tu próxima oferta?</b><br><span>Bases, anexos, declaraciones juradas, programa de integridad y estrategia de precio.</span></div><a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-informe">Agenda en verticelegal.cl →</a></div>'
+      + '<p class="fuentes"><b>Fuentes y método.</b> Datos abiertos de ChileCompra (archivos mensuales de licitaciones desde 2007) y buscador de Mercado Público para las licitaciones abiertas. Montos históricos ajustados por UF (promedio anual del SII). Los montos con errores de digitación evidentes se excluyen (ver "Sobre los datos" en verticelegal.cl/mercado-publico). Las ofertas de $10 o menos son montos simbólicos y no se comparan. No incluye Compra Ágil, tratos directos ni convenios marco. Las personas naturales no se identifican. Informe generado el ' + hoyTxt + ' con datos públicos; no es asesoría legal ni una recomendación de precio.</p></section>';
+
+    $('informe').innerHTML = h;
+    $('informe').hidden = false;
+    $('estado').hidden = true;
+    $('b-pdf').disabled = false;
+  }
+
+  $('b-pdf').addEventListener('click', () => window.print());
+  main().catch((e) => { console.error(e); falla('No se pudo armar el informe. Intenta de nuevo en unos minutos.'); });
+})();
+</script>
+</body>
+</html>

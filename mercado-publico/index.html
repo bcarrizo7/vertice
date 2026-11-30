@@ -1,0 +1,2054 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<title>Licitaciones del Estado: busca, compara y mira quién gana | Vértice Legal</title>
+<meta name="description" content="Todas las licitaciones abiertas de Mercado Público en un buscador rápido, con lo que nadie te muestra: cuántas empresas compiten en tu rubro, quién suele ganar, cuánto ofertan y cuánto tarda cada organismo en adjudicar. Datos oficiales de ChileCompra.">
+<meta property="og:title" content="Licitaciones del Estado: busca, compara y mira quién gana | Vértice Legal">
+<meta property="og:description" content="Licitaciones abiertas de Mercado Público, con quién compite y quién gana en cada rubro. Datos oficiales de ChileCompra.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://verticelegal.cl/mercado-publico/">
+<meta property="og:image" content="https://verticelegal.cl/mercado-publico/imagen-compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://verticelegal.cl/mercado-publico/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#0E4D40; --verde-osc:#0A3B31; --verde-claro:#E7F0EC; --borde:#D3DFDA; --borde-2:#B8C9C3;
+    --fondo:#F7F9F8; --texto:#13211D; --texto-2:#44544F; --apagado:#6B7A75;
+    --oro:#A88449; --oro-claro:#D9C08F; --crema:#FBF6EC; --grilla:#E6EDEA; --rojo:#8A3B2E; --rojo-claro:#F5E6E2;
+    --tinta:#14344A; --tinta-osc:#0D2536; --tinta-claro:#E6EEF3;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--fondo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.5}
+  a{color:var(--verde)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  button,select,input{font-family:var(--sans);font-size:15px}
+  :focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+  .num{font-variant-numeric:tabular-nums lining-nums}
+
+  .top{background:#fff;border-bottom:1px solid var(--borde)}
+  .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
+  .logo b{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1}
+  .logo span{font-family:var(--serif);font-size:25px;font-weight:600}
+  .logo i{font-style:normal;color:var(--oro)}
+  .menu{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+  .menu a{text-decoration:none;color:var(--texto-2);font-size:16px}
+  .menu a.btn{background:var(--verde);color:#fff;padding:10px 18px;border-radius:6px;font-weight:500}
+  .menu a.btn:hover{background:var(--verde-osc)}
+
+  /* portada */
+  .portada{background:var(--tinta-osc);color:#fff;padding:42px 0 36px;position:relative;overflow:hidden}
+  .portada::before{content:"";position:absolute;inset:14px;border:1px solid rgba(217,192,143,.16);pointer-events:none}
+  .portada .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+  .eyebrow{margin:0 0 10px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  h1{margin:0 0 12px;font-family:var(--serif);font-size:52px;line-height:1.02;font-weight:700}
+  .portada p.sub{margin:0 0 20px;color:#D4E0E8;font-size:18px;max-width:660px}
+  .accesos{display:flex;flex-wrap:wrap;gap:10px}
+  .accesos a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--oro-claro);border-radius:2px;padding:13px 18px;color:#fff}
+  .accesos a.a1{background:var(--oro-claro);color:var(--tinta-osc)}
+  .accesos a::after{content:"\2193"}
+  .fuente-hero{margin:16px 0 0;font-size:13px;color:#A9BCC9}
+  .fuente-hero a{color:var(--oro-claro);text-decoration:underline;text-underline-offset:2px}
+  .golpe{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .golpe div{position:relative;border:1px solid rgba(217,192,143,.4);background:rgba(255,255,255,.04);padding:18px 18px 14px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+  .golpe div::after{content:"";position:absolute;top:0;right:0;width:14px;height:14px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--oro-claro) calc(50% + .6px))}
+  .golpe b{display:block;font-family:var(--serif);font-size:42px;font-weight:700;line-height:.95}
+  .golpe span{display:block;margin-top:8px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#B9CAD5}
+
+  main{padding:0 0 40px}
+  /* pestañas */
+  .pestanas{position:sticky;top:0;z-index:15;background:rgba(247,249,248,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borde);margin:0 0 22px}
+  .pestanas .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  .pestanas button{flex:none;border:0;background:none;padding:15px 14px 13px;font-size:15px;font-weight:600;color:var(--texto-2);border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap}
+  .pestanas button span{font-family:var(--serif);font-size:18px;color:var(--oro);margin-right:6px}
+  .pestanas button[aria-selected="true"]{color:var(--texto);border-bottom-color:var(--oro)}
+  .titulo-sec{margin:6px 0 4px;font-family:var(--serif);font-size:36px;line-height:1.1;font-weight:700}
+  .bajada-sec{margin:0 0 16px;color:var(--texto-2);max-width:860px}
+
+  /* filtros */
+  .filtros{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:10px;margin-bottom:10px}
+  .filtros label{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado);font-weight:600;margin-bottom:4px}
+  .filtros input,.filtros select{width:100%;height:44px;border:1px solid var(--borde-2);border-radius:2px;background:#fff;padding:0 12px;font-size:15px;color:var(--texto)}
+  .filtros input:focus,.filtros select:focus{border-color:var(--oro);outline:none;box-shadow:0 0 0 3px rgba(168,132,73,.15)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 14px}
+  .chip{border:1px solid var(--borde-2);background:#fff;border-radius:999px;padding:6px 12px;font-size:13.5px;color:var(--texto-2);cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+  .chips .orden{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--apagado)}
+  .chips .orden select{height:34px;border:1px solid var(--borde-2);border-radius:2px;background:#fff;padding:0 8px}
+  .temas{margin:2px 0 12px;background:var(--crema);border:1px solid #EADFC8;border-left:3px solid var(--oro);padding:12px 14px}
+  .temas-cab{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;margin-bottom:10px}
+  .temas-t{margin:0;font-family:var(--serif);font-size:21px;font-weight:600;color:var(--tinta);line-height:1.2}
+  .temas-t span{color:var(--oro)}
+  .temas-sub{margin:0;font-size:13px;color:var(--texto-2);flex:1 1 320px}
+  .temas-chips{display:flex;flex-wrap:wrap;gap:7px}
+  .tema{display:inline-flex;align-items:center;gap:7px;border:1px solid #DCCBA6;background:#fff;border-radius:999px;padding:5px 5px 5px 12px;font-size:13.5px;color:var(--texto);cursor:pointer;line-height:1.3}
+  .tema .n{min-width:24px;text-align:center;font-size:12px;font-weight:600;border-radius:999px;background:var(--crema);color:#7A5E2E;padding:1px 7px;font-variant-numeric:tabular-nums lining-nums}
+  .tema:hover{border-color:var(--oro)}
+  .tema[aria-pressed="true"]{background:var(--verde);border-color:var(--verde);color:#fff}
+  .tema[aria-pressed="true"] .n{background:rgba(255,255,255,.2);color:#fff}
+  .tema.cero:not([aria-pressed="true"]){color:var(--apagado);border-color:var(--grilla)}
+  .tema.cero:not([aria-pressed="true"]) .n{background:#F2F4F3;color:var(--apagado)}
+  .tema.todos{font-weight:600}
+  .tema-mas{border:1px dashed var(--oro);background:transparent;border-radius:999px;padding:5px 13px;font-size:13.5px;color:#7A5E2E;cursor:pointer;font-weight:600}
+  .tema-mas:hover{background:#fff}
+  .tema-limpiar{border:0;background:transparent;padding:5px 6px;font-size:13.5px;color:var(--texto-2);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+  .lic-meta .tag-tema{color:#7A5E2E;background:var(--crema);border:1px solid #EADFC8;border-radius:2px;padding:1px 7px;letter-spacing:.02em;text-transform:none;font-size:12.5px}
+  .conteo{margin:0 0 12px;font-size:14.5px;color:var(--texto-2)}
+  .conteo b{color:var(--texto)}
+
+  /* tarjeta de licitación */
+  .lic{position:relative;background:#fff;border:1px solid var(--borde);margin-bottom:10px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+  .lic::after{content:"";position:absolute;top:0;right:0;width:18px;height:18px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--c,var(--oro-claro)) calc(50% + .6px))}
+  .lic.urgente{--c:var(--rojo)}
+  .lic-cab{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:14px;padding:16px 26px 14px 18px;cursor:pointer}
+  .lic-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-bottom:6px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--apagado);font-weight:600}
+  .lic-meta .rub{color:var(--tinta);background:var(--tinta-claro);border-radius:2px;padding:2px 7px;letter-spacing:.03em;text-transform:none;font-size:12.5px}
+  .lic-meta .rub.est::after{content:" · estimado";font-weight:500;color:var(--apagado)}
+  .lic h3{margin:0 0 4px;font-size:17px;font-weight:600;line-height:1.35}
+  .lic .org{margin:0;font-size:14px;color:var(--texto-2)}
+  .lic-der{text-align:right}
+  .lic-der .monto{font-family:var(--serif);font-size:26px;font-weight:700;line-height:1}
+  .lic-der .monto.np{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--apagado)}
+  .lic-der .cierra{margin-top:8px;font-size:13px;color:var(--texto-2)}
+  .lic-der .cierra b{display:inline-block;margin-left:4px;border-radius:999px;padding:1px 8px;font-size:12px;background:var(--fondo);border:1px solid var(--borde)}
+  .lic.urgente .lic-der .cierra b{background:var(--rojo-claro);border-color:#E8CFC8;color:var(--rojo)}
+  .lic-det{border-top:1px dashed var(--borde);padding:16px 18px 18px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px 28px}
+  .lic-det h4{margin:0 0 8px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro);font-weight:600}
+  .lic-det p{margin:0 0 10px;font-size:14.5px;color:var(--texto-2)}
+  .lic-det ul{margin:0 0 12px;padding-left:18px;font-size:14px;color:var(--texto-2)}
+  .crit{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+  .crit div{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px;font-size:13.5px;align-items:center}
+  .crit i{grid-column:1/-1;height:6px;background:var(--grilla);display:block;position:relative}
+  .crit i::after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--p);background:var(--oro)}
+  .crit b{text-align:right;font-weight:600}
+  .dato-org{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+  .dato-org div{border:1px solid var(--borde);padding:10px 12px}
+  .dato-org b{display:block;font-family:var(--serif);font-size:26px;line-height:1}
+  .dato-org span{font-size:12px;color:var(--apagado)}
+  .dato-org .mal b{color:var(--rojo)}
+  .compet{background:var(--crema);border:1px solid #EADFC8;padding:12px 14px;margin-bottom:12px;font-size:14px;color:var(--texto-2)}
+  .compet ol{margin:6px 0 0;padding-left:20px}
+  .acc-lic{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+  .bt{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--verde);color:var(--verde);background:#fff;text-decoration:none;border-radius:2px;padding:9px 14px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+  .bt.lleno{background:var(--verde);color:#fff}
+  .bt:hover{background:var(--verde-osc);color:#fff;border-color:var(--verde-osc)}
+  .mas{display:block;margin:14px auto 0}
+  .vacio{background:#fff;border:1px dashed var(--borde-2);padding:20px;color:var(--texto-2);text-align:center}
+  .cargando{padding:30px;text-align:center;color:var(--apagado)}
+
+  /* quién gana */
+  .tabla-cont{overflow-x:auto;background:#fff;border:1px solid var(--borde)}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado);font-weight:600;border-bottom:1px solid var(--borde-2);padding:10px;white-space:nowrap;background:#fff}
+  th.n,td.n{text-align:right}
+  td{border-bottom:1px solid var(--grilla);padding:10px;vertical-align:top}
+  tr.fila-rub{cursor:pointer}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  td.c-ojo,th.c-ojo{width:56px;text-align:center;padding-left:4px;padding-right:10px}
+  .ojo{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid var(--borde-2);border-radius:50%;background:#fff;color:var(--texto-2);cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
+  tr.fila-rub:hover .ojo,.ojo:hover{border-color:var(--oro);color:var(--oro)}
+  .ojo[aria-expanded="true"]{background:var(--oro);border-color:var(--oro);color:#fff}
+  /* ofertas: ver quiénes compitieron */
+  .ver-of{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--borde-2);border-radius:999px;background:#fff;padding:3px 8px 3px 11px;font:inherit;font-size:14px;color:var(--texto);cursor:pointer}
+  .ver-of svg{width:16px;height:16px;color:var(--apagado)}
+  .ver-of:hover,.ver-of[aria-expanded="true"]{border-color:var(--oro)}
+  .ver-of[aria-expanded="true"]{background:var(--oro);color:#fff}
+  .ver-of[aria-expanded="true"] svg{color:#fff}
+  tr.compite > td{background:var(--crema);padding:12px 16px 16px}
+  tr.compite .ofertas th{background:transparent;padding:6px 8px}
+  .compite-t{margin:0 0 6px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro);font-weight:600}
+  .ofertas tr.yo td{background:#F1E7D2}
+  .ofertas .emp{border:0;background:none;padding:0;font:inherit;color:var(--verde);text-decoration:underline;text-underline-offset:2px;cursor:pointer;text-align:left}
+  tr.fila-rub:hover td{background:#FBFCFB}
+  tr.det td{background:var(--crema)}
+  td .s{display:block;font-size:12.5px;color:var(--apagado)}
+  .barra{display:inline-block;height:6px;background:var(--oro);vertical-align:middle;margin-right:6px}
+  .top-t{margin:2px 0 6px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro);font-weight:600}
+  .top5{display:flex;flex-direction:column}
+  .top5-f{display:grid;grid-template-columns:30px minmax(0,1fr) 120px 120px 140px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #EADFC8;font-size:14px}
+  .top5-f:last-child{border-bottom:0}
+  .top5-f .pos{font-family:var(--serif);font-size:18px;font-weight:700;color:var(--oro)}
+  .top5-f b{font-weight:600}
+  .top5-f .m{text-align:right;font-weight:600}
+  .top5-f .c{text-align:right;color:var(--apagado);font-size:13px}
+  .top5-f .chip{justify-self:end;white-space:nowrap}
+  td.n{white-space:nowrap}
+  .filtro-res{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
+  .filtro-res label{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado);font-weight:600}
+  .filtro-res select{height:40px;border:1px solid var(--borde-2);border-radius:2px;background:#fff;padding:0 10px;min-width:240px}
+  .leyenda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;margin:16px 0 0;padding:16px 18px;background:#fff;border:1px solid var(--borde);border-top:2px solid var(--oro-claro)}
+  .leyenda div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;align-items:baseline}
+  .leyenda dt{margin:0}
+  .leyenda dd{margin:0;font-size:13.5px;color:var(--texto-2)}
+  @media (max-width:760px){
+    /* rubros: la tabla pasa a tarjetas */
+    #p-ganan .tabla-cont{overflow:visible}
+    #p-ganan table,#p-ganan tbody{display:block}
+    #p-ganan thead{display:none}
+    #p-ganan tr.fila-rub{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:14px 62px 14px 14px;border-bottom:1px solid var(--grilla)}
+    #p-ganan tr.fila-rub td{display:block;border:0;padding:0;text-align:left;font-size:13.5px}
+    #p-ganan tr.fila-rub td:first-child{flex:1 1 100%;font-size:15px;margin-bottom:2px}
+    #p-ganan tr.fila-rub td[data-l]::after{content:" " attr(data-l);color:var(--apagado)}
+    #p-ganan tr.fila-rub .barra{display:none}
+    #p-ganan tr.fila-rub td.mas-adj{flex:1 1 100%;margin-top:4px;color:var(--texto-2)}
+    #p-ganan tr.fila-rub td.mas-adj::before{content:"Más adjudicado: ";color:var(--apagado)}
+    #p-ganan tr.fila-rub td.mas-adj .s{display:inline;margin-left:4px}
+    #p-ganan tr.fila-rub td.c-ojo{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:auto;padding:0}
+    #p-ganan tr.det{display:block}
+    #p-ganan tr.det td{display:block;padding:12px 14px}
+    /* filtros de "Quién gana" y "Pasadas": sin columnas apretadas */
+    #p-ganan .filtros{grid-template-columns:1fr !important}
+    #p-pasadas .filtros{grid-template-columns:1fr 1fr !important}
+    #p-pasadas .filtros > div:nth-child(-n+2){grid-column:1/-1}
+    /* empresa: cada licitación como tarjeta */
+    .kpis .vl-dato .v{font-size:24px}
+    .t-emp,.t-emp > tbody{display:block}
+    .t-emp > thead{display:none}
+    .t-emp > tbody > tr:not(.compite){display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 14px;border-bottom:1px solid var(--grilla)}
+    .t-emp > tbody > tr:not(.compite) > td{display:block;border:0;padding:0;text-align:left}
+    .t-emp > tbody > tr:not(.compite) > td:nth-child(1){flex:1 1 100%;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado)}
+    .t-emp > tbody > tr:not(.compite) > td:nth-child(2){flex:1 1 100%;margin-bottom:2px}
+    .t-emp > tbody > tr:not(.compite) > td:nth-child(3)::before{content:"Ofertó ";color:var(--apagado);font-size:13px}
+    .t-emp > tbody > tr:not(.compite) > td:nth-child(5){margin-left:auto}
+    .t-emp > tbody > tr.compite{display:block}
+    .t-emp > tbody > tr.compite > td{display:block;padding:12px 12px 14px}
+    /* tablas de ofertas: el RUT bajo el nombre */
+    .ofertas th,.ofertas td{padding:6px 4px}
+    .ofertas td:first-child span{display:block;margin-top:1px}
+    /* pestañas: las 4 a la vista, en 2 x 2 */
+    .pestanas{position:static}
+    .pestanas .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:visible;padding:0 8px}
+    .pestanas button{white-space:normal;text-align:left;padding:11px 8px 10px;font-size:13.5px;line-height:1.25}
+    .pestanas button span{font-size:16px}
+    .pestanas button:last-child:nth-child(odd){grid-column:1/-1}
+    .top5-f{grid-template-columns:26px minmax(0,1fr) auto}
+    .top5-f .c{display:none}
+    .top5-f .chip{grid-column:2/-1;justify-self:start}
+    .leyenda{grid-template-columns:1fr}
+    .leyenda div{grid-template-columns:1fr;gap:4px}
+  }
+
+  /* empresa */
+  .busca-emp{display:flex;gap:10px;margin-bottom:12px}
+  .busca-emp input{flex:1;height:48px;border:1px solid var(--borde-2);border-radius:2px;padding:0 14px;font-size:16px}
+  .sugerencias{list-style:none;margin:0 0 16px;padding:0;background:#fff;border:1px solid var(--borde)}
+  .sugerencias li button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--grilla);background:none;padding:12px 14px;cursor:pointer;font-size:15px}
+  .sugerencias li button:hover{background:var(--fondo)}
+  .sugerencias span{color:var(--apagado);font-size:13px;white-space:nowrap}
+  .perfil-cab{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end;margin-bottom:14px}
+  .perfil-cab h3{margin:0;font-family:var(--serif);font-size:32px;line-height:1.05}
+  .perfil-cab p{margin:4px 0 0;color:var(--apagado);font-size:14px}
+  .btn-inf{display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 14px;border-radius:12px;background:var(--verde);color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:1.2;box-shadow:0 2px 8px rgba(14,77,64,.18)}
+  .btn-inf:hover{background:var(--verde-osc)}
+  .btn-inf:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+  .btn-inf small{display:block;font-weight:400;font-size:12px;color:var(--oro-claro);margin-top:2px}
+  .btn-inf svg{flex:none}
+  .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+  .res{font-size:12px;font-weight:600;border-radius:999px;padding:1px 8px;white-space:nowrap}
+  .res.g{background:var(--verde-claro);color:var(--verde)} .res.p{background:var(--fondo);color:var(--apagado);border:1px solid var(--borde)}
+  .res.d{background:var(--rojo-claro);color:var(--rojo)}
+  /* ¿cuánto ofertar? */
+  .cuanto{grid-column:1/-1;border-top:1px dashed var(--borde);padding-top:16px;min-width:0}
+  .cuanto .h4-pp{margin-top:18px}
+  .pp-t{margin:0 0 4px !important;font-size:14.5px;color:var(--texto) !important}
+  .pp{margin:14px 0 6px;padding-top:12px;border-top:1px solid var(--grilla)}
+  .caja-b{position:relative;margin:2px 0 4px}
+  .caja-b svg{display:block;width:100%;overflow:visible}
+  .caja-b text{font-family:var(--sans);font-size:12.5px;fill:var(--texto-2)}
+  .caja-b .mv{font-weight:600;fill:var(--texto)}
+  .caja-b .lv{font-weight:600;fill:var(--tinta)}
+  .caja-b .ev{fill:var(--oro);font-weight:600}
+  .caja-b .big{stroke:var(--tinta);stroke-width:1.5}
+  .caja-b .cj{fill:var(--tinta-claro);stroke:var(--tinta);stroke-width:1}
+  .caja-b .md{stroke:var(--tinta);stroke-width:3}
+  .caja-b .es{stroke:var(--oro);stroke-width:2}
+  .caja-ley{display:flex;flex-wrap:wrap;gap:4px 16px;margin:2px 0 10px;font-size:12.5px;color:var(--apagado)}
+  .caja-ley i{display:inline-block;vertical-align:-1px;margin-right:6px}
+  .k-caja{width:18px;height:10px;background:var(--tinta-claro);border:1px solid var(--tinta);border-radius:2px}
+  .k-big{width:18px;height:10px;background:linear-gradient(var(--tinta),var(--tinta)) center/100% 1.5px no-repeat,linear-gradient(var(--tinta),var(--tinta)) left center/1.5px 10px no-repeat,linear-gradient(var(--tinta),var(--tinta)) right center/1.5px 10px no-repeat}
+  .k-med{width:3px;height:13px;background:var(--tinta)}
+  .k-est{width:2px;height:13px;background:var(--oro)}
+  .cuanto .tabla-cont{margin:6px 0 4px}
+  .ej{font-size:13.5px}
+  .ej th,.ej td{padding:7px 9px}
+  .aviso-p{font-size:12.5px !important;color:var(--apagado) !important;margin-top:12px !important}
+  @media (max-width:760px){
+    .ej,.ej tbody{display:block}
+    .ej thead{display:none}
+    .ej tr{display:flex;flex-wrap:wrap;gap:2px 12px;padding:10px 12px;border-bottom:1px solid var(--grilla)}
+    .ej td{display:block;border:0;padding:0;text-align:left !important}
+    .ej td:nth-child(1){flex:1 1 100%;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado)}
+    .ej td:nth-child(2){flex:1 1 100%;margin-bottom:2px}
+    .ej td[data-l]::before{content:attr(data-l) ": ";color:var(--apagado);font-size:12.5px}
+  }
+
+  /* 20 años */
+  .h-filtros{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:flex-end;margin-bottom:16px}
+  .h-filtros label,.h-et{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado);font-weight:600;margin-bottom:4px}
+  .h-que select{width:min(420px,100%);min-width:280px;height:44px;border:1px solid var(--borde-2);border-radius:2px;background:#fff;padding:0 12px;font-size:15px;color:var(--texto)}
+  .seg-bt{display:inline-flex;border:1px solid var(--borde-2);border-radius:2px;background:#fff;overflow:hidden}
+  .seg-bt button{border:0;background:none;height:42px;padding:0 14px;font-size:14px;color:var(--texto-2);cursor:pointer}
+  .seg-bt button + button{border-left:1px solid var(--borde-2)}
+  .seg-bt button[aria-pressed="true"]{background:var(--tinta);color:#fff}
+  .h-graf{background:#fff;border:1px solid var(--borde);padding:18px 18px 14px;margin-bottom:16px;min-width:0}
+  .h-graf h3{margin:0 0 2px;font-family:var(--serif);font-size:25px;line-height:1.15;font-weight:700}
+  .h-sub{margin:0 0 12px;font-size:14px;color:var(--texto-2)}
+  .metricas{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+  .graf{position:relative;min-height:120px}
+  .graf svg{display:block;width:100%;overflow:visible}
+  .graf svg:focus-visible{outline:2px solid var(--oro);outline-offset:4px}
+  .graf .tk{font-size:12px;fill:var(--apagado);font-family:var(--sans)}
+  .graf .vl{font-size:12.5px;fill:var(--texto-2);font-weight:600;font-family:var(--sans)}
+  .graf .gl{stroke:var(--grilla);stroke-width:1}
+  .graf .base{stroke:var(--borde-2);stroke-width:1}
+  .graf .b{fill:var(--tinta);transition:fill .12s}
+  .graf .b.act{fill:var(--oro)}
+  .graf .hit{fill:transparent;cursor:default}
+  .globo-h{position:absolute;z-index:5;pointer-events:none;background:#fff;border:1px solid var(--borde-2);box-shadow:0 6px 18px rgba(19,33,29,.12);padding:8px 11px;font-size:12.5px;line-height:1.35;color:var(--texto-2);white-space:nowrap;transform:translate(-50%,calc(-100% - 10px))}
+  .globo-h b{display:block;font-size:16px;color:var(--texto)}
+  .h-nota{margin:8px 0 0;font-size:12.5px;color:var(--apagado)}
+  .h-nota svg{vertical-align:-2px;margin-right:4px}
+  .h-tabla{margin-top:12px}
+  .h-tabla summary{cursor:pointer;font-size:14px;color:var(--verde);font-weight:500}
+  .h-tabla .tabla-cont{margin:10px 0}
+  .h-tabla table{font-size:13.5px}
+  .h-tabla td,.h-tabla th{padding:7px 9px}
+  .h-dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px}
+  .h-dos .h-graf{margin-bottom:0}
+  .h-dos.uno{grid-template-columns:1fr}
+  #h-rank .top5-f{grid-template-columns:30px minmax(0,1fr) 110px 120px}
+  #h-rank .top5-f .c{display:none}
+  #h-rank .top5-f .s{display:block;margin-top:2px;font-size:12.5px;color:var(--apagado)}
+  .h-dos{align-items:start}
+  .emp-hist{margin:4px 0 18px}
+  .emp-hist .kpis{margin-bottom:12px}
+  .t-sec{margin:20px 0 8px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro);font-weight:600}
+  @media (max-width:860px){ .h-dos{grid-template-columns:1fr} }
+  @media (max-width:560px){
+    .h-que select{min-width:0;width:100%}
+    .h-filtros > div{flex:1 1 100%}
+    .seg-bt{display:flex}
+    .seg-bt button{flex:1}
+    .h-graf{padding:14px 12px 12px}
+    .h-graf h3{font-size:22px}
+    #h-rank .top5-f{grid-template-columns:26px minmax(0,1fr) auto}
+    #h-rank .top5-f .chip{grid-column:2/-1;justify-self:start}
+  }
+
+  /* pasadas */
+  .ofertas{width:100%;border-collapse:collapse;margin-top:6px;font-size:14px}
+  .ofertas td{padding:6px 8px;border-bottom:1px solid #EADFC8}
+  .ofertas tr.gana td{font-weight:600;color:var(--verde)}
+  /* oferta de $1: botón que abre una explicación */
+  .simb-b{display:inline-flex;flex-direction:column;align-items:flex-end;gap:3px;margin:-4px -6px;padding:4px 6px;border:0;border-radius:8px;background:none;color:inherit;font:inherit;cursor:pointer;text-align:right}
+  .simb-b:hover,.simb-b[aria-expanded="true"]{background:var(--crema)}
+  .simb-b:focus-visible{outline:2px solid var(--oro);outline-offset:1px}
+  .simb-n{font-weight:inherit}
+  .simb{display:inline-flex;align-items:center;gap:5px;padding:2px 4px 2px 9px;border:1px solid var(--oro-claro);border-radius:999px;background:#FFF;font-size:12px;font-weight:600;color:#7A5E2E;white-space:nowrap}
+  .simb i{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--oro);color:#FFF;font-style:normal;font-size:11px;font-weight:700;line-height:1}
+  @media (max-width:600px){ .ofertas .simb-m{display:none} .ofertas .simb-b{margin-right:-4px} }
+  .simb-b:hover .simb,.simb-b[aria-expanded="true"] .simb{border-color:var(--oro);background:#FFF8EA}
+  .pop{position:fixed;z-index:60;width:min(420px,calc(100vw - 32px));box-sizing:border-box;padding:18px 20px 16px;background:#FFF;border:1px solid var(--borde);border-top:4px solid var(--oro);border-radius:14px;box-shadow:0 18px 44px rgba(19,33,29,.22),0 2px 6px rgba(19,33,29,.08);color:var(--texto);font-size:15px;line-height:1.5;text-align:left;font-weight:400;animation:pop-in .14s ease-out}
+  .pop[hidden]{display:none}
+  .pop.suelta::before{display:none}
+  .pop::before{content:"";position:absolute;left:var(--fx,50%);width:12px;height:12px;margin-left:-6px;transform:rotate(45deg)}
+  .pop.abajo::before{top:-10px;background:var(--oro)}
+  .pop.arriba::before{bottom:-7px;background:#FFF;border-right:1px solid var(--borde);border-bottom:1px solid var(--borde)}
+  .pop h5{display:flex;align-items:center;gap:10px;margin:0 30px 10px 0;font-family:var(--serif);font-size:21px;line-height:1.2;color:var(--verde-osc);font-variant-numeric:lining-nums}
+  .pop h5 span{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--crema);border:1px solid var(--oro-claro);font-family:var(--sans);font-size:15px;font-weight:700;color:#7A5E2E}
+  .pop p{margin:0 0 9px;color:var(--texto-2)}
+  .pop p b{color:var(--texto)}
+  .pop .pop-dato{display:flex;gap:12px;align-items:center;margin:12px 0;padding:10px 12px;border-radius:10px;background:var(--crema);font-size:14px;line-height:1.4;color:var(--texto-2)}
+  .pop .pop-dato b{flex:none;font-size:22px;font-weight:700;line-height:1;color:var(--verde);white-space:nowrap}
+  .pop a{display:inline-block;margin-top:2px;font-weight:600;color:var(--verde)}
+  .pop-x{position:absolute;top:8px;right:8px;width:32px;height:32px;border:0;border-radius:50%;background:none;color:var(--apagado);font-size:22px;line-height:1;cursor:pointer}
+  .pop-x:hover{background:var(--fondo);color:var(--texto)}
+  @keyframes pop-in{from{transform:translateY(var(--dy,6px)) scale(.98)}to{transform:none}}
+  @media (prefers-reduced-motion:reduce){ .pop{animation:none} }
+
+  .cta{background:var(--verde-osc);color:#fff;border-radius:2px;padding:34px 30px;margin:34px 0 22px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+  .cta .et{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .cta h2{margin:0 0 8px;font-family:var(--serif);font-size:34px;line-height:1.1;font-weight:700}
+  .cta p{margin:0;color:#D6E4DF}
+  .cta .acc{display:flex;flex-direction:column;gap:10px}
+  .cta a{display:block;text-align:center;text-decoration:none;border-radius:2px;padding:14px 18px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13.5px}
+  .cta a.a1{background:var(--oro-claro);color:var(--verde-osc)}
+  .cta a.a2{border:1px solid rgba(255,255,255,.5);color:#fff}
+  .notas{background:#fff;border:1px solid var(--borde);padding:18px;font-size:14.5px;color:var(--texto-2)}
+  .notas h2{font-size:19px;margin:0 0 8px;color:var(--texto)}
+  .notas ul{padding-left:18px;margin:6px 0}
+  .notas li{margin-bottom:6px}
+
+  @media (max-width:1050px){ .portada .wrap{grid-template-columns:1fr} .filtros{grid-template-columns:1fr 1fr} .filtros .f-texto{grid-column:1/-1} }
+  @media (max-width:860px){ .lic-det,.cta{grid-template-columns:1fr} .kpis{grid-template-columns:1fr 1fr} }
+  @media (max-width:560px){
+    .wrap{padding:0 16px}
+    .menu a:not(.btn){display:none}
+    h1{font-size:38px}
+    .golpe b{font-size:32px}
+    .titulo-sec{font-size:29px}
+    .lic-cab{grid-template-columns:1fr;padding-right:22px}
+    .lic-der{text-align:left;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+    .lic-der .cierra{margin:0}
+    .chips .orden{margin-left:0;width:100%}
+    .cta{padding:26px 20px}
+    .cta h2{font-size:28px}
+    .perfil-cab{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+</style>
+<style id="pie-comun">
+/* Pie de página común de verticelegal.cl (se edita en sitio-comun/pie.css y se aplica con aplicar_pie.py) */
+.pie{background:#0B3A30;color:#C3D4CD;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;line-height:1.6;text-align:left;margin:0}
+.pie *{box-sizing:border-box}
+.pie a{color:#fff;text-decoration:none}
+.pie a:hover{text-decoration:underline;text-underline-offset:3px}
+.pie a:focus-visible{outline:2px solid #C9A563;outline-offset:2px;border-radius:2px}
+.pie .pie-wrap{max-width:1240px;margin:0 auto;padding:56px 24px 36px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.35fr);gap:36px 40px}
+.pie .pie-logo{display:inline-block;font-family:'Cormorant Garamond',Garamond,'Times New Roman',Georgia,serif;font-size:30px;font-weight:700;line-height:1.1;color:#fff}
+.pie .pie-logo:hover{text-decoration:none}
+.pie .pie-logo i{font-style:normal;color:#C9A563}
+.pie .pie-marca p{margin:12px 0 16px;max-width:330px;font-size:14.5px;color:#C3D4CD}
+.pie .pie-red{display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.pie .pie-t{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A563}
+.pie ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.pie li{margin:0;padding:0;font-size:15px}
+.pie address{font-style:normal}
+.pie .pie-legal{max-width:1240px;margin:0 auto;padding:20px 24px 28px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal p{margin:0;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.pie .pie-legal a{color:#D7E3DE}
+@media (max-width:980px){.pie .pie-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:600px){
+  .pie .pie-wrap{grid-template-columns:minmax(0,1fr);padding:44px 20px 28px;gap:30px}
+  .pie .pie-legal{flex-direction:column;align-items:flex-start;padding:18px 20px 26px}
+}
+</style>
+<style id="menu-movil">
+/* Menú móvil común de verticelegal.cl (se edita en sitio-comun/menu-movil.css y se aplica con aplicar_pie.py) */
+.mm-boton{align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 12px;margin:0;border:1px solid #D3DFDA;border-radius:2px;background:#fff;color:#0E4D40;font:600 12px/1 'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-boton:focus-visible,.mm-cerrar:focus-visible{outline:2px solid #A88449;outline-offset:2px}
+.mm-lineas{position:relative;display:block;width:20px;height:14px}
+.mm-lineas i{position:absolute;left:0;width:100%;height:1.6px;background:currentColor;transition:transform .25s,opacity .2s}
+.mm-lineas i:nth-child(1){top:0}.mm-lineas i:nth-child(2){top:6px;width:70%}.mm-lineas i:nth-child(3){top:12px}
+/* páginas de herramientas: en celular, logo + "Agendar" + botón de menú en una sola línea */
+.top .mm-boton{display:none}
+@media (max-width:560px){
+  .top.mm-top .wrap{gap:8px;flex-wrap:nowrap}
+  .top.mm-top .menu{margin-left:auto;flex-wrap:nowrap}
+  .top.mm-top .menu a.btn{padding:10px 14px;font-size:0;white-space:nowrap}
+  .top.mm-top .menu a.btn::after{content:"Agendar";font-size:15px}
+  .top .mm-boton{display:inline-flex;flex:none;padding:0}
+  .top .mm-boton > span:not(.mm-lineas){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+}
+/* portada y fichas del equipo: el ícono de tres líneas existente pasa a ser el botón del menú */
+.menu-toggle.mm-boton{border:0;background:transparent;padding:0;min-width:44px}
+.menu-toggle.mm-boton .mm-lineas{width:24px;height:16px;margin:0 auto}
+.menu-toggle.mm-boton .mm-lineas i:nth-child(2){top:7px}.menu-toggle.mm-boton .mm-lineas i:nth-child(3){top:14px}
+
+.mm-hoja{position:fixed;inset:0;z-index:3000;display:flex;flex-direction:column;background:#0A2F28;color:#fff;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.mm-hoja.abierta{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+.mm-hoja::before{content:"";position:fixed;inset:10px;border:1px solid rgba(217,192,143,.22);pointer-events:none}
+.mm-cab{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 8px 26px}
+.mm-logo{font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:26px;font-weight:700;color:#fff;text-decoration:none}
+.mm-logo span{color:#D9C08F}
+.mm-cerrar{position:relative;width:44px;height:44px;border:1px solid rgba(217,192,143,.45);border-radius:2px;background:transparent;color:#D9C08F;cursor:pointer}
+.mm-cerrar::before,.mm-cerrar::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:1.6px;background:currentColor;transform:rotate(45deg)}
+.mm-cerrar::after{transform:rotate(-45deg)}
+.mm-cuerpo{padding:8px 30px 34px}
+.mm-t{margin:18px 0 6px;font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#D9C08F}
+.mm-lista{list-style:none;margin:0;padding:0}
+.mm-principal a{display:flex;align-items:baseline;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(217,192,143,.16);font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:27px;font-weight:700;line-height:1.15;color:#fff;text-decoration:none}
+.mm-principal a::after{content:"\2192";font-family:'Outfit',system-ui,sans-serif;font-size:15px;color:rgba(217,192,143,.7)}
+.mm-herr a{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15.5px;font-weight:500;line-height:1.35;color:#E4EEEA;text-decoration:none}
+.mm-herr a span{flex:none;width:22px;font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:18px;font-weight:700;color:#D9C08F;font-variant-numeric:lining-nums}
+.mm-lista a[aria-current="page"]{color:#D9C08F}
+.mm-lista a[aria-current="page"]::after{content:"Estás aquí";font-family:'Outfit',system-ui,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D9C08F;margin-left:auto}
+.mm-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;padding:15px 20px;border:1px solid #D9C08F;border-radius:2px;background:#D9C08F;color:#0A2F28;font-size:13.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.mm-cta::after{content:"\2192";font-size:16px}
+.mm-pie{margin:18px 0 0;font-size:13px;color:#9DB8AF}
+.mm-pie a{color:#E4EEEA}
+html.mm-bloqueo,html.mm-bloqueo body{overflow:hidden}
+@media (prefers-reduced-motion:reduce){ .mm-hoja,.mm-hoja.abierta{transition:none;transform:none} }
+@media (min-width:1191px){ .mm-hoja{display:none} }
+.mm-hoja[hidden]{display:none}
+/* el desplegable antiguo de la portada y del equipo queda reemplazado por esta hoja */
+.navbar .nav-links.show{display:none!important}
+</style>
+<style id="componentes-vl">
+/* Componentes Vértice Legal: cláusulas (checklist), plazos (línea procesal), fichas y citas a pie.
+   Firma visual: esquina doblada (el "vértice" de la hoja), numeración de cláusula en serif dorada,
+   sello de estado tipo timbre y citas como notas al pie con §. Editar aquí y correr aplicar_componentes.py */
+.vl-grupo{display:flex;align-items:center;gap:12px;margin:26px 0 12px;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.15;color:var(--vl-acento,var(--verde))}
+.vl-grupo:first-child{margin-top:0}
+.vl-grupo .vl-gn{flex:none;font-size:14px;letter-spacing:.08em;color:var(--oro);border:1px solid var(--oro-claro);border-radius:2px;padding:3px 7px 2px;line-height:1}
+.vl-grupo::after{content:"";flex:1 1 auto;min-width:24px;height:1px;background:linear-gradient(90deg,var(--oro-claro),rgba(217,192,143,0))}
+
+.vl-clausula{--vl-e:var(--borde-2);position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);background:#fff;border:1px solid var(--borde);margin-bottom:12px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);transition:border-color .2s,background-color .2s}
+.vl-clausula::after{content:"";position:absolute;top:0;right:0;width:22px;height:22px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));box-shadow:-1px 1px 0 rgba(19,33,29,.06);transition:background .2s}
+.vl-clausula[data-estado="si"]{--vl-e:var(--verde);border-color:#BCD3CA}
+.vl-clausula[data-estado="no"]{--vl-e:var(--rojo);border-color:#E2C3BB}
+.vl-clausula[data-estado="ns"]{--vl-e:var(--oro);border-color:var(--oro-claro)}
+.vl-clausula[data-estado="na"]{--vl-e:var(--borde-2);background:#FAFBFA}
+.vl-clausula[data-estado="na"] .vl-q{color:var(--apagado)}
+.vl-num{padding:16px 0 0;text-align:center;border-right:1px solid var(--grilla,#E6EDEA);background:linear-gradient(180deg,var(--crema,#FBF6EC),rgba(251,246,236,0) 120px)}
+.vl-num span{display:block;font-family:var(--serif);font-size:27px;font-weight:700;line-height:1;color:var(--oro);font-variant-numeric:lining-nums}
+.vl-num small{display:block;margin-top:4px;font-family:var(--serif);font-size:15px;color:var(--oro-claro)}
+.vl-cuerpo{padding:15px 30px 14px 18px;min-width:0}
+.vl-q{margin:0 0 11px;font-size:15.5px;font-weight:500;line-height:1.45;color:var(--texto)}
+.vl-fila{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.vl-resp{display:flex;flex-wrap:wrap;gap:6px}
+.vl-resp button{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:14px;line-height:1;color:var(--texto-2);background:#fff;border:1px solid var(--borde-2);border-radius:999px;padding:5px 13px 5px 5px;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.vl-resp button i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1.5px solid currentColor;font-style:normal;font-size:11px;font-weight:700;color:var(--apagado)}
+.vl-resp button:hover{border-color:var(--oro);color:var(--texto)}
+.vl-resp button:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-resp button[aria-pressed="true"]{color:#fff;border-color:transparent}
+.vl-resp button[aria-pressed="true"] i{background:#fff;border-color:#fff}
+.vl-resp button[aria-pressed="true"][data-r="si"]{background:var(--verde)} .vl-resp button[aria-pressed="true"][data-r="si"] i{color:var(--verde)}
+.vl-resp button[aria-pressed="true"][data-r="no"]{background:var(--rojo)} .vl-resp button[aria-pressed="true"][data-r="no"] i{color:var(--rojo)}
+.vl-resp button[aria-pressed="true"][data-r="ns"]{background:var(--oro)} .vl-resp button[aria-pressed="true"][data-r="ns"] i{color:var(--oro)}
+.vl-resp button[aria-pressed="true"][data-r="na"]{background:var(--apagado)} .vl-resp button[aria-pressed="true"][data-r="na"] i{color:var(--apagado)}
+.vl-sello{display:none;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1;padding:4px 7px 3px;border:1.5px solid currentColor;border-radius:3px;box-shadow:0 0 0 2px #fff,0 0 0 3px currentColor;transform:rotate(-3deg);white-space:nowrap}
+.vl-clausula[data-estado] .vl-sello{display:inline-block;color:var(--vl-e)}
+.vl-clausula[data-estado="na"] .vl-sello{color:var(--apagado)}
+@media (prefers-reduced-motion:no-preference){ .vl-clausula[data-estado] .vl-sello{animation:vl-timbre .28s ease-out} }
+@keyframes vl-timbre{from{transform:rotate(-9deg) scale(1.35)}to{transform:rotate(-3deg) scale(1)}}
+.vl-notas{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:12px;padding-top:9px;border-top:1px dashed var(--borde)}
+
+/* cita como nota al pie */
+.vl-ref{display:inline;font-size:13px;line-height:1.5;color:var(--texto-2);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px;transition:color .15s,background-size .15s}
+.vl-ref:hover{color:var(--verde);background-size:100% 2px}
+.vl-ref:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-ref .vl-s{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--oro);margin-right:4px}
+.vl-ref .vl-f{font-size:11px;color:var(--oro);margin-left:3px}
+
+/* texto oficial */
+.vl-texto{margin-top:6px}
+.vl-texto summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-size:13px;color:var(--apagado);width:max-content;max-width:100%}
+.vl-texto summary::-webkit-details-marker{display:none}
+.vl-texto summary::before{content:"\201C";font-family:var(--serif);font-size:24px;font-weight:700;line-height:.6;color:var(--oro);margin-top:6px}
+.vl-texto summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-left:2px}
+.vl-texto[open] summary::after{transform:rotate(45deg)}
+.vl-texto summary:hover{color:var(--verde)}
+.vl-texto blockquote{position:relative;margin:8px 0 2px;padding:12px 16px 12px 38px;background:var(--crema,#FBF6EC);border-left:2px solid var(--oro);font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.45;color:var(--texto)}
+.vl-texto blockquote::before{content:"\201C";position:absolute;left:10px;top:4px;font-family:var(--serif);font-size:46px;font-weight:700;line-height:1;color:var(--oro-claro)}
+.vl-texto blockquote small,.vl-texto blockquote .pub{display:block;margin-top:6px;font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--apagado)}
+.vl-texto blockquote mark{background:#F1DFB6;color:var(--texto);padding:0 2px}
+
+/* plazos: línea procesal */
+.vl-plazos{--vl-alto:58px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--vl-n,4),minmax(0,1fr));gap:0 22px}
+.vl-plazo{position:relative;min-width:0}
+.vl-plazo:not(:last-child)::before{content:"";position:absolute;left:10px;width:calc(100% + 22px);top:calc(var(--vl-alto) + 18px);height:2px;background:linear-gradient(90deg,var(--oro),var(--oro-claro))}
+.vl-cuando{height:var(--vl-alto);display:flex;align-items:flex-end;gap:5px;color:var(--vl-acento,var(--verde));line-height:1}
+.vl-cuando b{font-family:var(--serif);font-size:52px;font-weight:700;line-height:.82;font-variant-numeric:lining-nums}
+.vl-cuando sup{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--oro);align-self:flex-start;margin:6px -4px 0 0}
+.vl-cuando span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--texto-2);padding-bottom:2px}
+.vl-cuando span.vl-pre{order:-1}
+.vl-cuando.vl-txt b{font-family:var(--sans);font-size:20px;font-weight:600;line-height:1.1}
+.vl-nodo{position:relative;z-index:1;display:block;width:14px;height:14px;margin:12px 0 16px 3px;background:#fff;border:2px solid var(--oro);transform:rotate(45deg)}
+.vl-plazo:first-child .vl-nodo,.vl-plazo:last-child .vl-nodo{background:var(--oro)}
+.vl-plazo p{margin:0 0 8px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+@media (max-width:760px){
+  .vl-plazos{grid-template-columns:1fr;gap:20px;padding-left:30px}
+  .vl-plazo:not(:last-child)::before{left:-22px;top:21px;bottom:-41px;width:2px;height:auto;background:linear-gradient(180deg,var(--oro),var(--oro-claro))}
+  .vl-cuando{height:auto}
+  .vl-cuando b{font-size:42px}
+  .vl-nodo{position:absolute;left:-28px;top:14px;margin:0}
+  .vl-plazo p{margin-top:8px}
+}
+
+@media (max-width:560px){
+  .vl-clausula{grid-template-columns:40px minmax(0,1fr)}
+  .vl-num{padding-top:14px}
+  .vl-num span{font-size:22px}
+  .vl-cuerpo{padding:13px 22px 12px 14px}
+  .vl-grupo{font-size:21px}
+}
+
+/* hoja: cualquier tarjeta con la esquina doblada; el color sale de --c de la tarjeta (o dorado) */
+.vl-hoja{--vl-e:var(--c,var(--oro,#A88449));position:relative;border:1px solid var(--borde,#D3DFDA);border-radius:2px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%);transition:border-color .2s}
+.vl-hoja::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));pointer-events:none}
+a.vl-hoja:hover,a.vl-hoja:focus-visible{border-color:var(--vl-e);box-shadow:none}
+
+/* dato: tarjeta de cifra (KPI) */
+.vl-dato{background:#fff}
+.vl-dato::before{content:"";display:block;width:24px;height:2px;margin-bottom:11px;background:var(--vl-e)}
+.vl-dato .v{font-family:var(--serif,'Cormorant Garamond',Georgia,serif);font-weight:700;font-size:clamp(30px,2.4vw,36px);line-height:1;letter-spacing:-.005em;font-variant-numeric:lining-nums;color:var(--texto,#13211D)}
+.vl-dato .v small{font-family:var(--sans,system-ui,sans-serif)}
+.vl-dato .max{border-top:1px dashed var(--borde,#D3DFDA)}
+@media (max-width:560px){ .vl-dato .v{font-size:32px} }
+
+/* fichas: hoja con esquina doblada */
+.vl-ficha{--vl-e:var(--oro);position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--borde);padding:18px 20px 16px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}
+.vl-ficha::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px))}
+.vl-ficha h3{margin:0 0 10px;padding-right:12px;font-family:var(--serif);font-size:22px;font-weight:700;line-height:1.15;color:var(--texto)}
+.vl-ficha h3::after{content:"";display:block;width:28px;height:2px;margin-top:9px;background:var(--oro)}
+.vl-ficha p{margin:0 0 12px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+.vl-ficha > .vl-ref,.vl-ficha > a:last-child{margin-top:auto;align-self:flex-start}
+.vl-ficha > a:not(.vl-ref){align-self:flex-start;font-size:13.5px;font-weight:500;color:var(--verde);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px}
+.vl-ficha > a:not(.vl-ref):hover{background-size:100% 2px}
+.vl-ficha.vl-destacada{--vl-e:var(--verde);background:var(--verde-claro);border-color:#C5DBD2}
+
+/* pantallas táctiles: más área para tocar sin cambiar el diseño */
+@media (pointer:coarse){
+  .vl-ref,.vl-ficha > a:not(.vl-ref){display:inline-block;padding:7px 0;background-origin:content-box}
+  .vl-texto summary{padding:6px 0}
+}
+</style>
+<script id="componentes-vl-js">
+/* Componentes Vértice Legal (ver componentes.css). Editar aquí y correr aplicar_componentes.py */
+window.VL = (function () {
+  'use strict';
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
+  const ICONO = { si: '✓', no: '✕', ns: '?', na: '–' };
+  const SELLO = { si: 'Cumple', no: 'Brecha', ns: 'Por revisar', na: 'No aplica' };
+  const OPCIONES = [['si', 'Sí'], ['no', 'No'], ['ns', 'No sé']];
+
+  // Cita como nota al pie: § Ley, artículo ↗
+  function ref(f) {
+    return '<a class="vl-ref" href="' + esc(f.url) + '" target="_blank" rel="noopener" data-evento="fuente">'
+      + '<span class="vl-s" aria-hidden="true">§</span>' + esc(f.ley) + ', ' + esc(f.donde)
+      + '<span class="vl-f" aria-hidden="true">↗</span></a>';
+  }
+
+  function texto(fuentes) {
+    return '<details class="vl-texto"><summary>Texto oficial</summary>'
+      + fuentes.map((f) => '<blockquote>' + esc(f.cita) + '<small>' + esc(f.ley + ', ' + f.donde) + '</small></blockquote>').join('')
+      + '</details>';
+  }
+
+  // Checklist: cada obligación es una cláusula numerada. opciones(o) devuelve [[clave, etiqueta], ...]
+  function clausulas(cont, lista, R, opciones) {
+    let html = '', grupo = null, g = 0;
+    lista.forEach((o, i) => {
+      if (o.grupo && o.grupo !== grupo) {
+        grupo = o.grupo;
+        html += '<p class="vl-grupo"><span class="vl-gn">' + (ROM[g] || g + 1) + '</span>' + esc(grupo) + '</p>';
+        g++;
+      }
+      const r = R[o.id] || '';
+      const ops = opciones ? opciones(o) : OPCIONES;
+      html += '<article class="vl-clausula" data-id="' + esc(o.id) + '"' + (r ? ' data-estado="' + r + '"' : '') + '>'
+        + '<div class="vl-num" aria-hidden="true"><span>' + String(i + 1).padStart(2, '0') + '</span><small>§</small></div>'
+        + '<div class="vl-cuerpo"><p class="vl-q">' + esc(o.texto) + '</p>'
+        + '<div class="vl-fila"><div class="vl-resp" role="group" aria-label="Respuesta">'
+        + ops.map(([k, l]) => '<button type="button" data-r="' + k + '" aria-pressed="' + (r === k) + '"><i aria-hidden="true">' + ICONO[k] + '</i>' + esc(l) + '</button>').join('')
+        + '</div><span class="vl-sello" aria-hidden="true">' + (SELLO[r] || '') + '</span></div>'
+        + '<div class="vl-notas">' + o.fuentes.map(ref).join('') + '</div>'
+        + texto(o.fuentes)
+        + '</div></article>';
+    });
+    cont.innerHTML = html;
+  }
+
+  // alElegir(id, clave) guarda y devuelve el estado nuevo ('' si se desmarcó)
+  function enlazar(cont, alElegir) {
+    cont.addEventListener('click', (ev) => {
+      const b = ev.target.closest('.vl-resp button'); if (!b) return;
+      const it = b.closest('.vl-clausula');
+      const r = alElegir(it.dataset.id, b.dataset.r) || '';
+      if (r) it.dataset.estado = r; else delete it.dataset.estado;
+      it.querySelector('.vl-sello').textContent = SELLO[r] || '';
+      it.querySelectorAll('.vl-resp button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.r === r));
+    });
+  }
+
+  // "Día 0" → Día 0 · "3 días" → 3 días · "+30 días" → +30 días · "72 horas"
+  function cuando(s) {
+    const t = String(s).trim();
+    let m = t.match(/^(d[ií]a)\s+(\d+)$/i);
+    if (m) return '<div class="vl-cuando"><span class="vl-pre">' + esc(m[1]) + '</span><b>' + m[2] + '</b></div>';
+    m = t.match(/^(\+)?\s*(\d+(?:[.,]\d+)?)\s*(.*)$/);
+    if (m) return '<div class="vl-cuando">' + (m[1] ? '<sup>+</sup>' : '') + '<b>' + m[2] + '</b>' + (m[3] ? '<span>' + esc(m[3]) + '</span>' : '') + '</div>';
+    return '<div class="vl-cuando vl-txt"><b>' + esc(t) + '</b></div>';
+  }
+
+  // Plazos: lista de {cuando, texto, fuente}
+  function plazos(cont, lista) {
+    cont.innerHTML = '<ol class="vl-plazos" style="--vl-n:' + lista.length + '">'
+      + lista.map((p) => '<li class="vl-plazo">' + cuando(p.cuando) + '<i class="vl-nodo" aria-hidden="true"></i><p>' + esc(p.texto) + '</p>' + (p.fuente ? ref(p.fuente) : '') + '</li>').join('')
+      + '</ol>';
+  }
+
+  // Fichas: lista de {titulo, texto, fuente, destacada}; se insertan directo en la grilla del contenedor
+  function fichas(cont, lista) {
+    cont.innerHTML = lista.map((a) => '<article class="vl-ficha' + (a.destacada ? ' vl-destacada' : '') + '"><h3>' + esc(a.titulo) + '</h3><p>' + esc(a.texto) + '</p>' + (a.fuente ? ref(a.fuente) : '') + '</article>').join('');
+  }
+
+  return { esc, ref, texto, clausulas, enlazar, plazos, fichas };
+})();
+</script>
+<script type="application/ld+json" id="datos-estructurados">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "name": "Licitaciones del Estado: busca, compara y mira quién gana",
+ "description": "Licitaciones abiertas de Mercado Público con filtros por rubro, región, plazo y monto, y con datos de los últimos 12 meses: cuántas empresas compiten, quién gana en cada rubro y cuánto tarda cada organismo en adjudicar.",
+ "url": "https://verticelegal.cl/mercado-publico/",
+ "publisher": {
+  "@type": "LegalService",
+  "@id": "https://verticelegal.cl/#estudio",
+  "name": "Vértice Legal"
+ },
+ "isBasedOn": [
+  "https://www.mercadopublico.cl/Home/BusquedaLicitacion",
+  "https://datos-abiertos.chilecompra.cl/descargas"
+ ],
+ "inLanguage": "es-CL",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "licitaciones públicas"
+  },
+  {
+   "@type": "Thing",
+   "name": "Mercado Público"
+  },
+  {
+   "@type": "Thing",
+   "name": "ChileCompra"
+  },
+  {
+   "@type": "Thing",
+   "name": "compras públicas"
+  },
+  {
+   "@type": "Thing",
+   "name": "proveedores del Estado"
+  }
+ ],
+ "dateModified": "2026-11-25"
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><b>§</b><span>Vértice <i>|</i> Legal</span></a>
+    <nav class="menu" aria-label="Navegación">
+      <a href="/">Inicio</a>
+      <a href="/proveedores-del-estado/">¿Puedes venderle al Estado?</a>
+      <a class="btn" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    </nav>
+  </div>
+</header>
+
+<section class="portada">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Mercado Público · Datos oficiales de ChileCompra</p>
+      <h1>Las licitaciones del Estado, por fin claras</h1>
+      <p class="sub" id="sub">Todas las licitaciones abiertas en un buscador rápido, con lo que Mercado Público no te muestra: cuántas empresas compiten en tu rubro, quién suele ganar, cuánto ofertan, cuánto tarda cada organismo en adjudicar y 20 años de historia.</p>
+      <div class="accesos">
+        <a class="a1" href="#herramienta" data-ir="abiertas">Buscar licitaciones abiertas</a>
+        <a href="#herramienta" data-ir="ganan">Ver quién gana en mi rubro</a>
+      </div>
+      <p class="fuente-hero" id="fuente-hero"></p>
+    </div>
+    <aside class="golpe" aria-label="Cifras">
+      <div><b class="num" id="g1">–</b><span id="g1t">licitaciones abiertas hoy</span></div>
+      <div><b class="num" id="g2">–</b><span id="g2t">cierran en los próximos 7 días</span></div>
+      <div><b class="num" id="g3">–</b><span id="g3t">adjudicado en 12 meses</span></div>
+      <div><b class="num" id="g4">–</b><span id="g4t">ofertas por licitación (mediana)</span></div>
+    </aside>
+  </div>
+</section>
+
+<main id="contenido">
+  <nav class="pestanas" id="herramienta" aria-label="Secciones">
+    <div class="wrap" role="tablist">
+      <button type="button" role="tab" id="tab-abiertas" aria-controls="p-abiertas" aria-selected="true"><span>01</span>Abiertas hoy</button>
+      <button type="button" role="tab" id="tab-ganan" aria-controls="p-ganan" aria-selected="false"><span>02</span>Quién gana en cada rubro</button>
+      <button type="button" role="tab" id="tab-empresa" aria-controls="p-empresa" aria-selected="false"><span>03</span>Buscar una empresa</button>
+      <button type="button" role="tab" id="tab-pasadas" aria-controls="p-pasadas" aria-selected="false"><span>04</span>Licitaciones pasadas</button>
+      <button type="button" role="tab" id="tab-historia" aria-controls="p-historia" aria-selected="false"><span>05</span>20 años de compras</button>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <!-- 01 abiertas -->
+    <section role="tabpanel" id="p-abiertas" aria-labelledby="tab-abiertas">
+      <h2 class="titulo-sec">Licitaciones abiertas para ofertar</h2>
+      <p class="bajada-sec">Filtra por palabra, rubro, región, plazo o monto. Abre cualquier licitación para ver sus criterios de evaluación, cómo se comporta el organismo y quién ha ganado antes en ese producto.</p>
+      <div class="filtros">
+        <div class="f-texto"><label for="q">Buscar</label><input type="search" id="q" placeholder="Ej.: aseo, software, ambulancia, 1458-2-LE26" autocomplete="off"></div>
+        <div><label for="f-rub">Rubro</label><select id="f-rub"><option value="">Todos los rubros</option></select></div>
+        <div><label for="f-reg">Región</label><select id="f-reg"><option value="">Todo Chile</option></select></div>
+        <div><label for="f-cie">Cierra</label><select id="f-cie"><option value="">Cuando sea</option><option value="2">Hoy o mañana</option><option value="7">En 7 días</option><option value="15">En 15 días</option><option value="30">En 30 días</option></select></div>
+        <div><label for="f-mon">Monto</label><select id="f-mon"><option value="">Cualquiera</option><option value="pub">Con monto publicado</option><option value="10">Hasta $10 millones</option><option value="100">$10 a $100 millones</option><option value="1000">$100 a $1.000 millones</option><option value="mas">Más de $1.000 millones</option></select></div>
+      </div>
+      <div class="temas" role="group" aria-labelledby="temas-t">
+        <div class="temas-cab"><p class="temas-t" id="temas-t"><span aria-hidden="true">§</span> Temas legales</p><p class="temas-sub">Para abogados y consultores: servicios jurídicos, capacitación legal y cumplimiento, buscados en el nombre y la descripción de cada licitación, no solo en su rubro.</p></div>
+        <div class="temas-chips" id="temas-chips"></div>
+      </div>
+      <div class="chips" id="chips">
+        <button type="button" class="chip" data-chip="servicios" aria-pressed="false">Solo servicios</button>
+        <button type="button" class="chip" data-chip="nuevas" aria-pressed="false">Publicadas esta semana</button>
+        <button type="button" class="chip" data-chip="pagan" aria-pressed="false">Organismos sin reclamos de pago</button>
+        <span class="orden"><label for="f-ord">Ordenar</label><select id="f-ord"><option value="cierre">Cierran primero</option><option value="nuevas">Más recientes</option><option value="monto">Mayor monto</option></select></span>
+      </div>
+      <p class="conteo" id="conteo" aria-live="polite"></p>
+      <div id="lista"><p class="cargando">Cargando licitaciones…</p></div>
+      <button type="button" class="bt mas" id="ver-mas" hidden>Ver más</button>
+    </section>
+
+    <!-- 02 quién gana -->
+    <section role="tabpanel" id="p-ganan" aria-labelledby="tab-ganan" hidden>
+      <h2 class="titulo-sec">Quién gana en cada rubro</h2>
+      <p class="bajada-sec" id="ganan-bajada"></p>
+      <div class="filtros" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)">
+        <div><label for="q-rub">Buscar rubro</label><input type="search" id="q-rub" placeholder="Ej.: medicamentos, construcción, informática" autocomplete="off"></div>
+        <div><label for="ord-rub">Ordenar por</label><select id="ord-rub"><option value="adjudicado">Monto adjudicado</option><option value="n">N.º de licitaciones</option><option value="ofertas">Menos competencia</option><option value="desiertas">Más desiertas</option></select></div>
+      </div>
+      <div class="tabla-cont"><table>
+        <thead><tr><th>Rubro</th><th class="n">Licitaciones</th><th class="n">Adjudicado</th><th class="n">Ofertas (mediana)</th><th class="n">Desiertas</th><th>Empresa con más adjudicado</th><th class="c-ojo"><span class="sr">Ver detalle</span></th></tr></thead>
+        <tbody id="t-rub"></tbody>
+      </table></div>
+    </section>
+
+    <!-- 03 empresa -->
+    <section role="tabpanel" id="p-empresa" aria-labelledby="tab-empresa" hidden>
+      <h2 class="titulo-sec">Buscar una empresa</h2>
+      <p class="bajada-sec">Escribe el nombre o el RUT de una empresa (la tuya o tu competencia) para ver en qué licitaciones ofertó durante los últimos 12 meses, cuánto ofertó y cuáles ganó, y su historia desde 2007. Haz clic en el número de ofertas para ver contra quién compitió. Solo se muestran personas jurídicas.</p>
+      <div class="busca-emp"><input type="search" id="q-emp" placeholder="Ej.: Sodexo, 96.556.940-5 o 96556940" autocomplete="off" aria-label="Nombre o RUT de la empresa"></div>
+      <ul class="sugerencias" id="sug" hidden></ul>
+      <div id="perfil"></div>
+    </section>
+
+    <!-- 04 pasadas -->
+    <section role="tabpanel" id="p-pasadas" aria-labelledby="tab-pasadas" hidden>
+      <h2 class="titulo-sec">Licitaciones pasadas: quién ofertó y quién ganó</h2>
+      <p class="bajada-sec">Elige el mes de publicación y busca. Cada licitación muestra todas las ofertas recibidas, su monto y la empresa adjudicada.</p>
+      <div class="filtros" style="grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr))">
+        <div class="f-texto"><label for="q-pas">Buscar</label><input type="search" id="q-pas" placeholder="Nombre, organismo o ID" autocomplete="off"></div>
+        <div><label for="f-mes">Mes de publicación</label><select id="f-mes"></select></div>
+        <div><label for="f-reg2">Región</label><select id="f-reg2"><option value="">Todo Chile</option></select></div>
+        <div><label for="f-est">Resultado</label><select id="f-est"><option value="">Todas</option><option value="A">Adjudicadas</option><option value="D">Desiertas</option><option value="C">Cerradas sin adjudicar aún</option><option value="R">Revocadas</option></select></div>
+      </div>
+      <div class="temas" role="group" aria-labelledby="temas-t2">
+        <div class="temas-cab"><p class="temas-t" id="temas-t2"><span aria-hidden="true">§</span> Temas legales</p><p class="temas-sub">Quién se adjudicó las asesorías jurídicas, las capacitaciones legales y los demás servicios para abogados, y a qué precio. Al elegir un tema se busca en los últimos 12 meses; en «Mes de publicación» puedes volver a un mes puntual.</p></div>
+        <div class="temas-chips" id="temas-chips2"></div>
+      </div>
+      <p class="conteo" id="conteo2" aria-live="polite"></p>
+      <div id="lista2"></div>
+      <button type="button" class="bt mas" id="ver-mas2" hidden>Ver más</button>
+    </section>
+
+    <!-- 05 historia -->
+    <section role="tabpanel" id="p-historia" aria-labelledby="tab-historia" hidden>
+      <h2 class="titulo-sec">20 años de compras públicas</h2>
+      <p class="bajada-sec" id="h-bajada">Todas las licitaciones publicadas en Mercado Público desde enero de 2007: cuántas hubo, cuánto se adjudicó, cuánta competencia tuvieron y quién ganó. Elige el Estado completo, un rubro o una región.</p>
+      <div class="h-filtros">
+        <div class="h-que"><label for="h-sel">Mirar</label><select id="h-sel"></select></div>
+        <div><span class="h-et" id="h-pesos-t">Montos en</span><div class="seg-bt" role="group" aria-labelledby="h-pesos-t"><button type="button" data-pesos="hoy" aria-pressed="true" id="h-pesos-hoy">Pesos de hoy</button><button type="button" data-pesos="nom" aria-pressed="false">Pesos de cada año</button></div></div>
+      </div>
+      <div class="kpis" id="h-kpis"></div>
+      <div class="h-graf">
+        <h3 id="h-g-t">Por año</h3>
+        <p class="h-sub" id="h-g-sub"></p>
+        <div class="metricas" id="h-met" role="group" aria-label="Qué medir"></div>
+        <div class="graf" id="h-graf"></div>
+        <p class="h-nota" id="h-g-nota"></p>
+        <details class="h-tabla"><summary>Ver los datos en tabla</summary><div class="tabla-cont" id="h-tabla"></div><button type="button" class="bt" id="h-csv">Descargar CSV</button></details>
+      </div>
+      <div class="h-dos">
+        <div class="h-graf" id="h-estac-caja">
+          <h3>¿En qué meses se publica más?</h3>
+          <p class="h-sub" id="h-estac-sub"></p>
+          <div class="graf" id="h-estac"></div>
+        </div>
+        <div class="h-graf">
+          <h3 id="h-rank-t">Quién más se ha adjudicado</h3>
+          <p class="h-sub" id="h-rank-sub"></p>
+          <div class="top5" id="h-rank"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-t">
+      <div>
+        <p class="et">Vértice Legal · Compras públicas</p>
+        <h2 id="cta-t">¿Vas a postular? Que tu oferta no se caiga por un papel</h2>
+        <p>Revisamos las bases, los anexos y las declaraciones juradas antes de que ofertes, y preparamos el programa de integridad que hoy suma puntos en la evaluación. Si pierdes, evaluamos si procede reclamar o impugnar ante el Tribunal de Contratación Pública.</p>
+      </div>
+      <div class="acc">
+        <a class="a1" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-mp">Agendar una reunión</a>
+        <a class="a2" href="/proveedores-del-estado/">¿Puedes venderle al Estado? Revisa los requisitos</a>
+      </div>
+    </section>
+
+    <section class="notas" id="metodologia">
+      <h2>Sobre los datos</h2>
+      <ul id="notas"></ul>
+    </section>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const fmt = (n) => n == null ? '–' : Math.round(n).toLocaleString('es-CL');
+  const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const MESES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  function plata(n, mo) {
+    if (n == null) return '–';
+    const pre = mo && mo !== 'CLP' ? (mo + ' ') : '$';
+    if (mo && mo !== 'CLP') return pre + fmt(n);
+    if (n >= 1e12) return '$' + (n / 1e12).toLocaleString('es-CL', { maximumFractionDigits: 1 }) + ' billones';
+    if (n >= 1e9) return '$' + (n / 1e9).toLocaleString('es-CL', { maximumFractionDigits: n >= 1e10 ? 0 : 1 }) + ' mil MM';
+    if (n >= 1e6) return '$' + (n / 1e6).toLocaleString('es-CL', { maximumFractionDigits: n >= 1e8 ? 0 : 1 }) + ' MM';
+    return '$' + fmt(n);
+  }
+  const plataLarga = (n) => n == null ? '–' : '$' + fmt(n);
+  // oferta de $1 (o unos pocos pesos): la plataforma exige un precio y hay proveedores que anotan $1 porque el precio
+  // real va en los documentos de su oferta (convenios de suministro, concesiones). Botón que abre una explicación
+  const ofertado = (n, mo, id) => n == null ? 's/i' : (!mo || mo === 'CLP') && n > 0 && n <= 10
+    ? '<button type="button" class="simb-b" data-id="' + esc(id || '') + '" aria-haspopup="dialog" aria-expanded="false">'
+      + '<span class="simb-n">$' + fmt(n) + '</span><span class="simb"><span class="simb-m">monto </span>simbólico <i aria-hidden="true">?</i></span></button>'
+    : plata(n, mo);
+  function fechaCorta(s) { if (!s) return '–'; const [a, m, d] = s.slice(0, 10).split('-'); return +d + ' ' + MESES[+m - 1] + ' ' + a; }
+  const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+  function diasA(s) { if (!s) return null; const d = new Date(s.slice(0, 10) + 'T00:00:00'); return Math.round((d - hoy) / 864e5); }
+  const json = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
+  // ventana de "monto simbólico": se abre al pasar el mouse, con el teclado (Enter) o al tocar en el celular
+  const POP = document.createElement('div');
+  POP.className = 'pop'; POP.id = 'pop-simb'; POP.hidden = true;
+  POP.setAttribute('role', 'dialog'); POP.setAttribute('aria-labelledby', 'pop-simb-t');
+  document.body.appendChild(POP);
+  let popDe = null, popTimer = 0;
+  function abrirPop(b) {
+    clearTimeout(popTimer);
+    if (popDe === b && !POP.hidden) return;
+    if (popDe) popDe.setAttribute('aria-expanded', 'false');
+    popDe = b; b.setAttribute('aria-expanded', 'true');
+    const id = b.dataset.id;
+    POP.innerHTML = '<button type="button" class="pop-x" aria-label="Cerrar">×</button>'
+      + '<h5 id="pop-simb-t"><span aria-hidden="true">$1</span>¿Por qué aparece $1?</h5>'
+      + '<p><b>No es el precio real.</b> Mercado Público obliga a escribir un precio en el formulario, y algunos proveedores anotan $1 porque su precio va en los documentos que adjuntan a la oferta.</p>'
+      + '<div class="pop-dato"><b>13 mil</b><span>líneas se ganaron con $1 en los últimos 2 años, sobre todo en convenios de suministro y concesiones.</span></div>'
+      + '<p>Por eso no lo sumamos como monto adjudicado ni lo usamos en las referencias de precio. El valor del contrato está en los documentos de la licitación.</p>'
+      + (id ? '<a href="' + ficha(id) + '" target="_blank" rel="noopener">Ver la licitación en Mercado Público →</a>' : '');
+    POP.hidden = false;
+    const r = b.getBoundingClientRect(), w = POP.offsetWidth, h = POP.offsetHeight;
+    const left = Math.max(16, Math.min(innerWidth - w - 16, r.left + r.width / 2 - w / 2));
+    // abajo si cabe; si no, arriba; si no cabe en ninguno, del lado con más espacio y sin flecha (ajustada a la pantalla)
+    const cabeAbajo = r.bottom + 12 + h <= innerHeight - 8, cabeArriba = r.top - 12 - h >= 8;
+    const abajo = cabeAbajo || (!cabeArriba && innerHeight - r.bottom >= r.top);
+    let top = abajo ? r.bottom + 12 : r.top - 12 - h;
+    const suelta = !cabeAbajo && !cabeArriba;
+    if (suelta) top = Math.max(8, Math.min(innerHeight - h - 8, top));
+    POP.className = 'pop ' + (abajo ? 'abajo' : 'arriba') + (suelta ? ' suelta' : '');
+    POP.style.left = left + 'px';
+    POP.style.top = top + 'px';
+    POP.style.setProperty('--fx', Math.max(22, Math.min(w - 22, r.left + r.width / 2 - left)) + 'px');
+    POP.style.setProperty('--dy', abajo ? '6px' : '-6px');
+  }
+  function cerrarPop(foco) {
+    clearTimeout(popTimer);
+    if (POP.hidden) return;
+    POP.hidden = true;
+    if (popDe) { popDe.setAttribute('aria-expanded', 'false'); if (foco) popDe.focus(); }
+    popDe = null;
+  }
+  const conMouse = matchMedia('(hover:hover) and (pointer:fine)');
+  document.addEventListener('mouseover', (e) => {
+    if (!conMouse.matches) return;
+    const b = e.target.closest('.simb-b');
+    if (b) abrirPop(b); else if (e.target.closest('.pop')) clearTimeout(popTimer);
+  });
+  document.addEventListener('mouseout', (e) => {
+    if (!conMouse.matches || POP.hidden) return;
+    const hacia = e.relatedTarget && e.relatedTarget.closest ? e.relatedTarget.closest('.simb-b, .pop') : null;
+    if (e.target.closest('.simb-b, .pop') && !hacia) { clearTimeout(popTimer); popTimer = setTimeout(() => cerrarPop(), 250); }
+  });
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.simb-b');
+    if (b) { if (popDe === b && !POP.hidden && !conMouse.matches) cerrarPop(); else abrirPop(b); return; }
+    if (e.target.closest('.pop-x')) { cerrarPop(true); return; }
+    if (!POP.hidden && !POP.contains(e.target)) cerrarPop();
+  }, true);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !POP.hidden) cerrarPop(true); });
+  addEventListener('scroll', () => cerrarPop(), { passive: true });
+  addEventListener('resize', () => cerrarPop());
+  const ficha = (id) => 'https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=' + encodeURIComponent(id);
+
+  let A = null, R = null, ONU = null, ORG = null;
+  const SEG = {};
+
+  // ---------- pestañas
+  const TABS = ['abiertas', 'ganan', 'empresa', 'pasadas', 'historia'];
+  function abrir(t, foco) {
+    TABS.forEach((x) => { $('tab-' + x).setAttribute('aria-selected', x === t); $('p-' + x).hidden = x !== t; });
+    if (t === 'ganan') rubros();
+    if (t === 'pasadas') pasadas();
+    if (t === 'historia') historiaTab();
+    if (t === 'empresa' && foco) $('q-emp').focus();
+    try { history.replaceState(null, '', '#' + t); } catch (e) { /* sin historial */ }
+  }
+  TABS.forEach((x) => $('tab-' + x).addEventListener('click', () => abrir(x, true)));
+  document.querySelectorAll('[data-ir]').forEach((a) => a.addEventListener('click', () => abrir(a.dataset.ir)));
+
+  // ---------- carga inicial
+  Promise.all([json('datos/abiertas.json'), json('datos/resumen.json'), json('datos/onu.json')]).then(([a, r, o]) => {
+    A = a; R = r; ONU = o;
+    Object.assign(SEG, o.seg);
+    portada();
+    llenarFiltros();
+    filtrar();
+    notas();
+    const h = location.hash.slice(1);
+    if (h.startsWith('l=')) { $('q').value = decodeURIComponent(h.slice(2)); filtrar(); }
+    else if (h.startsWith('tema=') || h.startsWith('pasadas/tema=')) temasDeHash(h);
+    else if (TABS.includes(h)) abrir(h);
+  }).catch(() => { $('lista').innerHTML = '<p class="vacio">No se pudieron cargar los datos. Recarga la página.</p>'; });
+  const orgs = () => ORG ? Promise.resolve(ORG) : json('datos/organismos.json').then((o) => (ORG = o));
+
+  function portada() {
+    const L = A.lic;
+    const semana = L.filter((l) => { const d = diasA(l.c); return d != null && d >= 0 && d <= 7; }).length;
+    $('g1').textContent = fmt(L.length);
+    $('g2').textContent = fmt(semana);
+    $('g3').textContent = plata(R.total.adjudicado);
+    $('g4').textContent = R.total.ofertas_mediana;
+    const [ma, mm] = A.generado.slice(0, 7).split('-');
+    $('fuente-hero').innerHTML = 'Fuente: <a href="https://www.mercadopublico.cl/Home/BusquedaLicitacion" target="_blank" rel="noopener">buscador de Mercado Público ↗</a> (abiertas, al ' + fechaCorta(A.generado) + ') y <a href="https://datos-abiertos.chilecompra.cl/descargas" target="_blank" rel="noopener">datos abiertos de ChileCompra ↗</a> (ofertas y adjudicaciones, ' + MESES_L[+R.meses[0].slice(5) - 1] + ' ' + R.meses[0].slice(0, 4) + ' a ' + MESES_L[+R.meses[R.meses.length - 1].slice(5) - 1] + ' ' + R.meses[R.meses.length - 1].slice(0, 4) + ').';
+  }
+
+  // ---------- 01 abiertas
+  const REGS = ['Arica y Parinacota', 'Tarapacá', 'Antofagasta', 'Atacama', 'Coquimbo', 'Valparaíso', 'Metropolitana', "O'Higgins", 'Maule', 'Ñuble', 'Biobío', 'Araucanía', 'Los Ríos', 'Los Lagos', 'Aysén', 'Magallanes'];
+  function llenarFiltros() {
+    const cuenta = {};
+    A.lic.forEach((l) => { if (l.s) cuenta[l.s] = (cuenta[l.s] || 0) + 1; });
+    $('f-rub').innerHTML += Object.keys(cuenta).sort((a, b) => cuenta[b] - cuenta[a])
+      .map((s) => '<option value="' + s + '">' + esc(SEG[s] || s) + ' (' + cuenta[s] + ')</option>').join('');
+    const cr = {};
+    A.lic.forEach((l) => { cr[l.r] = (cr[l.r] || 0) + 1; });
+    $('f-reg').innerHTML += REGS.filter((r) => cr[r]).map((r) => '<option value="' + esc(r) + '">' + esc(r) + ' (' + cr[r] + ')</option>').join('');
+    $('f-reg2').innerHTML += REGS.map((r) => '<option>' + esc(r) + '</option>').join('');
+    A.lic.forEach((l) => { l._b = norm([l.i, l.n, l.d, l.o, l.u, l.cm].join(' ')); l._t = temasDe(l); });
+  }
+  const chip = {};
+  document.querySelectorAll('#chips .chip').forEach((b) => b.addEventListener('click', () => {
+    chip[b.dataset.chip] = !chip[b.dataset.chip];
+    b.setAttribute('aria-pressed', !!chip[b.dataset.chip]);
+    filtrar();
+  }));
+  ['q', 'f-rub', 'f-reg', 'f-cie', 'f-mon', 'f-ord'].forEach((id) => $(id).addEventListener(id === 'q' ? 'input' : 'change', () => filtrar()));
+  let F = [], mostrados = 0;
+  const POR_PAGINA = 25;
+  // ---------- temas legales (filtro para abogados)
+  // Reglas probadas contra las 82.791 licitaciones publicadas entre enero y noviembre de 2026 (ver README, "Temas legales").
+  // n: se busca en el nombre · d: en la descripción, solo si el nombre calza con nd · no: nombre que descarta el tema
+  // y: además el nombre debe ser de una capacitación (o sus productos, códigos yo) · onu: códigos de producto que bastan solos
+  // a: cuántas hubo en 2026 (para el mensaje cuando no hay abiertas). Los primeros TEMAS_VISIBLES se ven siempre.
+  const RUIDO_N = /ley (n.? ?)?18\.?834|ley (n.? ?)?19\.?518|medico legal|franquicia tributaria|ministerio de justicia y derechos humanos|subsecretaria de derechos humanos|servicio nacional de proteccion especializada/g;
+  const RUIDO_D = /ley (n.? ?)?18\.?834|personas? (naturales? (y|o|u) )?juridicas?( (y|o|u) naturales?)?|representantes? legal(es)?|normativa (legal|vigente)|plazos? legal(es)?|requisitos? legal(es)?|disposiciones legales|legalmente|domicilio legal|en conformidad a la ley|segun (la )?ley|ley (n.? ?)?19\.?886|ley (n.? ?)?19\.?518|ley de compras|pacto de integridad|franquicia tributaria|medico legal/g;
+  const TEMAS = [
+    { id: 'juridicos', nombre: 'Asesoría jurídica y juicios', a: 88, onu: ['8012', '80111710'], n: /abogad|asesorias? (juridica|legal)|asesor(es)? (juridico|legal)|servicios? (juridico|legal)(es)?|apoyo (juridico|legal)|asistencia (juridica|legal)|orientacion (juridica|legal)|consultoria (juridica|legal)|patrocinio (judicial|legal|de causas)|representacion (judicial|juridica)|defensa (judicial|juridica|legal)|litigio|litigacion|tramitacion de (causas|juicios)|causas judiciales|informes? en derecho|personal juridico|estudio juridico/, no: /bibliografic|libros|grafico|sistema informatico|software|mantencion|mantenimiento|conservacion|mejoramiento|remodelacion|construccion|electrogeno|sistema|programa de administracion|sala de/ },
+    { id: 'capacitacion', nombre: 'Capacitación legal', a: 64, y: /\b(capacitacion|curso|taller|seminario|diplomado|charla|formacion|jornada|perfeccionamiento|postitulo|magister|relatoria|relator|docencia)/, yo: ['86', '80111504'], n: /\bderecho (administrativo|laboral|penal|civil|ambiental|minero|tributario|procesal|constitucional|de familia|del trabajo|indigena|sanitario|municipal|publico|comercial|internacional)|derechos de los ninos|poder judicial|juridic|\bley (n.? ?)?(karin|\d)|leyes|legislacion|legislativ|normativ|probidad|estatuto administrativo|sumario|procedimiento administrativo|compras publicas|contratacion publica|transparencia|lobby|datos personales|proteccion de datos|ciberseguridad|acoso|violencia de genero|violencia contra|maltrato laboral|buen trato laboral|compliance|cumplimiento normativo|responsabilidad penal|litigacion|\bmediacion\b|derechos humanos|sernameg|fiscales y actuarios/, d: /derecho (administrativo|laboral|penal|civil|ambiental|minero|tributario|procesal|constitucional|de familia|del trabajo|indigena)|derechos humanos|ley karin|ley (n.? ?)?(21\.?643|19\.?628|21\.?719|20\.?393|21\.?595|20\.?285|20\.?730|21\.?663|21\.?675)|probidad|sumarios? administrativ|procedimiento administrativo|lobby|datos personales|acoso (laboral|sexual)|violencia (de genero|contra (la|las) mujer|laboral)|compliance|responsabilidad penal|litigacion|legislacion/, no: /catering|coffee|alimentacion|arriendo|salon|impresion|material|insumos|equipamiento|equipos?\b|elementos|plataforma|licenci|maquinaria|mantenci|produccion|logistic|taller mecanico|otic|organismo tecnico intermedio|franquicia|remodelacion|construccion|obras?\b|habilitacion|reparacion|transporte|cafeteria|colacion|pintura|teatral|presentaciones|miss\b|pedagogic/ },
+    { id: 'datos', nombre: 'Datos personales', a: 9, n: /datos personales|privacidad|ley (n.? ?)?19\.?628|ley (n.? ?)?21\.?719|delegado de proteccion|proteccion de datos/, d: /datos personales|ley (n.? ?)?19\.?628|ley (n.? ?)?21\.?719|agencia de proteccion de datos/, nd: /asesoria|consultoria|capacitacion|curso|diagnostico|auditoria|brechas|proteccion|privacidad|cumplimiento|juridic|legal/, no: /cortina|almacenamiento|respaldo|almac/ },
+    { id: 'compliance', nombre: 'Compliance y probidad', a: 9, n: /compliance|cumplimiento normativo|modelo de prevencion|prevencion de delitos|ley (n.? ?)?20\.?393|ley (n.? ?)?21\.?595|delitos economicos|(programa|sistema|plan|politica) de integridad|integridad (publica|institucional)|probidad|canal de denuncias|codigo de etica|lavado de activos|conflictos? de interes|anticorrupcion|lobby|debida diligencia|transparencia (activa|pasiva)|acceso a la informacion publica|ley (n.? ?)?20\.?285/, d: /compliance|modelo de prevencion de delitos|ley (n.? ?)?20\.?393|ley (n.? ?)?21\.?595|delitos economicos|canal de denuncias|anticorrupcion/, nd: /asesoria|consultoria|capacitacion|curso|diagnostico|implementacion de (un|el) (modelo|programa|sistema)|auditoria/, no: /cuadrilla/ },
+    { id: 'laboral', nombre: 'Laboral y Ley Karin', a: 17, n: /ley karin|ley (n.? ?)?21\.?643|acoso (laboral|sexual)|violencia (en el trabajo|en los espacios de trabajo|laboral)|maltrato laboral|buen trato laboral|sumarios? administrativ|investigaci(on|ones) sumaria|fiscal (instructor|investigador)|relaciones laborales|negociacion colectiva|derecho laboral|derecho del trabajo|asesoria laboral|litigacion laboral|conflictos? laboral|ante denuncias|denuncias de acoso|prevencion del conflicto|riesgos? psicosocial/, d: /ley karin|ley (n.? ?)?21\.?643|acoso laboral|acoso sexual|investigaci(on|ones) sumaria|sumarios? administrativ/, nd: /asesoria|consultoria|capacitacion|curso|taller|charla|diagnostico|investigacion|psicosocial/, no: /insumos|materiales|adquisicion|arriendo|vehiculo|familias/ },
+    { id: 'mineria', nombre: 'Minería', a: 6, n: /\bminer(ia|o|os)\b|\bmineras?\b|concesion(es)? minera|pertenencias? minera|relaves?|faena minera|pirquin|\benami\b|cochilco|yacimiento|catastro minero|pasivos ambientales mineros/, d: /concesion(es)? minera|pertenencias? minera|faena minera|pasivos ambientales mineros|relaves|pequena mineria/, nd: /estudio|asesoria|consultoria|programa|catastro|diagnostico|capacitacion|evaluacion/, no: /subsecretaria|seremi|ministerio de mineria|servicio nacional de geologia y mineria|sernageomin|kit minero|estandar minero|villa minera|plaza|royalty|adquisicion|equipamiento|equipos?\b|maquinas|construccion|mejoramiento|transporte|encarpado|coloquio|medios|aseo|camaras|carrera|liceo|horas maquina|excavadora|vehiculo|traslado|pasajeros/ },
+    { id: 'ciber', nombre: 'Ciberseguridad', a: 16, n: /ciber ?seguridad|seguridad (de la )?informacion|seguridad informatica|ley (n.? ?)?21\.?663|iso ?27001|ethical hacking|hacking etico|pentest|test de penetracion|vulnerabilidades|ciberataque|centro de operaciones de seguridad|\bsgsi\b|\bcsirt\b/, no: /licencia|firewall|equipo|hardware|appliance|almacenamiento|adquisicion|equipamiento|solucion|plataforma|mantencion|soporte|infraestructura|conectividad|diagramacion|piezas graficas|\bxdr\b|telecomunicaciones|desarrollo|herramienta|sistema/ },
+    { id: 'ambiente', nombre: 'Medio ambiente y permisos', a: 18, n: /impacto ambiental|\bseia\b|\brca\b|calificacion ambiental|permisos? (ambiental|sectorial)|consulta indigena|consulta previa|linea de base|plan de cumplimiento|normativa ambiental|derecho ambiental|cumplimiento ambiental|tramitacion ambiental|pertinencia ambiental|plan de cierre|estudio ambiental|evaluacion ambiental|gestor ambiental|auditoria ambiental|huella de carbono|ley rep\b|responsabilidad extendida|\beia\b/, d: /estudio de impacto ambiental|declaracion de impacto ambiental|\bseia\b|consulta indigena|pertinencia ambiental|permisos ambientales sectoriales/, nd: /estudio|diseno|consultoria|asesoria/, no: /equipos?\b|adquisicion|construccion|insumos/ },
+    { id: 'inmobiliario', nombre: 'Propiedad y títulos', a: 18, n: /estudios? de titulos?|saneamiento (de titulos|de la propiedad|legal|de dominio)|regularizacion (de )?(titulos|la propiedad|dominio|propiedad|terrenos|inmuebles)|titulos de dominio|inscripcion(es)? (de dominio|en el conservador)|conservador de bienes raices|\bdl ?2\.?695|decreto ley 2\.?695|expropiacion|servidumbres?|posesion efectiva|deslindes/, d: /estudios? de titulos|saneamiento de titulos|expropiaciones/, nd: /estudio|consultoria|asesoria/, no: /camino de servidumbre|mecanica de suelos/ },
+    { id: 'penal', nombre: 'Defensa penal y víctimas', a: 29, onu: ['801215'], n: /defensa (penal|indigena|penitenciaria|general\b|rpa|juvenil)|querellas?|derecho penal|penal adolescente|litigacion penal|(asistencia|apoyo|atencion|representacion)( juridica| integral)? a (las )?victimas|victimas de delitos|libertad vigilada|justicia juvenil/, no: /material|insumos|adquisicion|libros|construccion|medicos|matrona|curso|taller|capacitacion/ },
+    { id: 'cobranza', nombre: 'Cobranza', a: 33, n: /cobranzas?|recuperacion de (deudas|cartera|creditos)|deudores morosos|cobro (judicial|de deudas)|protesto/, no: /sistema|software|erp|plataforma|solucion tecnologica/ },
+    { id: 'genero', nombre: 'Género y derechos humanos', a: 29, n: /violencia de genero|violencia contra (la|las) mujer|enfoque de genero|igualdad de genero|equidad de genero|perspectiva de genero|derechos humanos|no discriminacion|diversidad sexual|interseccional/, d: /violencia de genero|violencia contra (la|las) mujer|derechos humanos|enfoque de genero|perspectiva de genero/, nd: /seminario|capacitacion|curso|taller|jornada|charla|estudio|asesoria|consultoria|diagnostico/, no: /adquisicion|equipamiento|equipo|construccion|produc|transporte|alimentacion|suministro|eventos?\b|pileta|paseo|habilitacion|reparacion|oficina/ },
+    { id: 'regulatorio', nombre: 'Estudios normativos', a: 7, n: /estudio normativo|analisis normativo|propuesta normativa|marco normativo|marco regulatorio|regulatori|(elaboracion|redaccion|actualizacion) de (un |una |nuevo |nueva )?(reglamento|ordenanza|normativa)|nuevo reglamento|ordenanzas?|proyecto de ley|anteproyecto de ley|legislacion|legislativ|\bdigesto\b/, no: /curso|capacitacion|taller|seminario|diplomado|equipo|adquisicion|construccion|conservacion|reposicion|mantencion|insumos|libros|espejos|proyectos sanitarios/ },
+    { id: 'pi', nombre: 'Propiedad intelectual', a: 9, onu: ['80121604'], n: /propiedad intelectual|propiedad industrial|registro de marcas?|marcas? comerciales?|patentamiento|patentes? (de invencion|industrial)|registro de patentes?|solicitud(es)? de patentes?|estudios? de patentes?|derechos? de autor|\binapi\b|transferencia tecnologica/, no: /produccion|eventos?\b/ },
+  ];
+  const TEMAS_VISIBLES = 5;
+  const TN = {}; TEMAS.forEach((t) => { TN[t.id] = t; });
+  function temasDe(l) {
+    const nom = norm(l.n).replace(RUIDO_N, ' ');
+    const onus = (l.pr || []).map((p) => String(p[0] || ''));
+    const tiene = (cods) => onus.some((o) => cods.some((c) => o.startsWith(c)));
+    let des = null;
+    const r = [];
+    for (const t of TEMAS) {
+      if (t.no && t.no.test(nom)) continue;
+      if (t.y && !(t.y.test(nom) || tiene(t.yo))) continue;
+      let ok = (t.onu && tiene(t.onu)) || t.n.test(nom);
+      if (!ok && t.d && (!t.nd || t.nd.test(nom))) { if (des == null) des = norm(l.d).replace(RUIDO_D, ' '); ok = t.d.test(des); }
+      if (ok) r.push(t.id);
+    }
+    return r;
+  }
+  // caja de temas (la misma en "Abiertas hoy" y en "Pasadas"): sel = temas marcados, abierto = se ven los 14.
+  // unidad(n) nombra lo que se cuenta; alCambiar(cambioTema) se llama tras cada clic.
+  function cajaTemas(id, unidad, alCambiar) {
+    const c = { sel: new Set(), abierto: false, el: $(id) };
+    const chipT = (t, i) => '<button type="button" class="tema" data-tema="' + t.id + '" aria-pressed="false"' + (i >= TEMAS_VISIBLES ? ' data-mas hidden' : '') + '>' + esc(t.nombre) + '<span class="n"></span></button>';
+    c.el.innerHTML = '<button type="button" class="tema todos" data-tema="todos" aria-pressed="false">Todo lo legal<span class="n"></span></button>'
+      + TEMAS.map(chipT).join('')
+      + '<button type="button" class="tema-mas" aria-expanded="false"></button><button type="button" class="tema-limpiar" hidden>Quitar temas</button>';
+    c.actualizar = (cuenta) => {
+      c.el.querySelectorAll('.tema').forEach((b) => {
+        const t = b.dataset.tema, n = cuenta[t] || 0, on = c.sel.has(t);
+        b.querySelector('.n').textContent = fmt(n);
+        b.classList.toggle('cero', !n);
+        b.setAttribute('aria-pressed', on);
+        b.setAttribute('aria-label', (t === 'todos' ? 'Todos los temas legales' : TN[t].nombre) + ': ' + n + ' ' + unidad(n));
+        if (b.hasAttribute('data-mas')) b.hidden = !c.abierto && !on;
+      });
+      const ocultos = c.el.querySelectorAll('.tema[data-mas][hidden]').length;
+      const mas = c.el.querySelector('.tema-mas');
+      mas.hidden = !c.abierto && !ocultos;
+      mas.textContent = c.abierto ? 'Ver menos temas' : '+ ' + ocultos + ' temas más';
+      mas.setAttribute('aria-expanded', c.abierto);
+      c.el.querySelector('.tema-limpiar').hidden = !c.sel.size;
+    };
+    // lee "datos,laboral" (de un enlace)
+    c.leer = (lista) => {
+      c.sel.clear();
+      lista.split(',').forEach((t) => { if (t === 'todos' || TN[t]) c.sel.add(t); });
+      if ([...c.sel].some((t) => TEMAS.findIndex((x) => x.id === t) >= TEMAS_VISIBLES)) c.abierto = true;
+    };
+    // ¿la licitación (con sus temas ts) pasa el filtro?
+    c.pasa = (ts) => !c.sel.size || (c.sel.has('todos') ? ts.length > 0 : ts.some((t) => c.sel.has(t)));
+    c.el.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      let tema = true;
+      if (b.classList.contains('tema-mas')) { c.abierto = !c.abierto; tema = false; }
+      else if (b.classList.contains('tema-limpiar')) c.sel.clear();
+      else {
+        const t = b.dataset.tema;
+        if (c.sel.has(t)) c.sel.delete(t);
+        else { if (t === 'todos') c.sel.clear(); else c.sel.delete('todos'); c.sel.add(t); }
+      }
+      alCambiar(tema);
+    });
+    return c;
+  }
+  const marcarHash = (h) => { try { history.replaceState(null, '', '#' + h); } catch (e) { /* sin historial */ } };
+  const TA = cajaTemas('temas-chips', (n) => n === 1 ? 'licitación abierta' : 'licitaciones abiertas', (tema) => {
+    if (tema) marcarHash(TA.sel.size ? 'tema=' + [...TA.sel].join(',') : 'abiertas');
+    filtrar();
+  });
+  // enlaces compartibles: #tema=datos,laboral (abiertas) y #pasadas/tema=datos (últimos 12 meses)
+  function temasDeHash(h) {
+    if (h.startsWith('pasadas/tema=')) { TP.leer(h.slice(13)); mesPendiente = '12m'; abrir('pasadas'); marcarHash(h); if (mesCargado && mesCargado !== '12m') { $('f-mes').value = '12m'; cargarMes(); } else filtrar2(); return; }
+    TA.leer(h.slice(5));
+    if ($('tab-abiertas').getAttribute('aria-selected') !== 'true') { abrir('abiertas'); marcarHash(h); }
+    filtrar();
+  }
+  addEventListener('hashchange', () => { const h = location.hash.slice(1); if (A && (h.startsWith('tema=') || h.startsWith('pasadas/tema='))) temasDeHash(h); });
+  function filtrar() {
+    if (!A) return;
+    const q = norm($('q').value.trim()), rub = $('f-rub').value, reg = $('f-reg').value, cie = $('f-cie').value, mon = $('f-mon').value;
+    const palabras = q.split(/\s+/).filter(Boolean);
+    const base = A.lic.filter((l) => {
+      const dc = diasA(l.c);
+      if (dc != null && dc < 0) return false;          // venció después de la última actualización
+      if (palabras.length && !palabras.every((p) => l._b.includes(p))) return false;
+      if (rub && l.s !== rub) return false;
+      if (reg && l.r !== reg) return false;
+      if (cie) { const d = diasA(l.c); if (d == null || d < 0 || d > +cie) return false; }
+      if (mon) {
+        const m = l.mo === 'CLP' ? l.m : null;
+        if (mon === 'pub' && !l.m) return false;
+        if (mon === '10' && !(m && m <= 1e7)) return false;
+        if (mon === '100' && !(m && m > 1e7 && m <= 1e8)) return false;
+        if (mon === '1000' && !(m && m > 1e8 && m <= 1e9)) return false;
+        if (mon === 'mas' && !(m && m > 1e9)) return false;
+      }
+      if (chip.servicios && !(l.s && +l.s >= 70)) return false;
+      if (chip.nuevas) { const d = diasA(l.p); if (d == null || d < -7) return false; }
+      if (chip.pagan && l.rc !== 0) return false;
+      return true;
+    });
+    const cuenta = { todos: 0 };
+    for (const l of base) { if (l._t.length) cuenta.todos++; for (const t of l._t) cuenta[t] = (cuenta[t] || 0) + 1; }
+    TA.actualizar(cuenta);
+    F = base.filter((l) => TA.pasa(l._t));
+    const ord = $('f-ord').value;
+    if (ord === 'nuevas') F.sort((a, b) => (b.p || '').localeCompare(a.p || ''));
+    else if (ord === 'monto') F.sort((a, b) => ((b.mo === 'CLP' ? b.m : 0) || 0) - ((a.mo === 'CLP' ? a.m : 0) || 0));
+    else F.sort((a, b) => (a.c || '9999').localeCompare(b.c || '9999'));
+    const suma = F.reduce((s, l) => s + (l.mo === 'CLP' && l.m ? l.m : 0), 0);
+    $('conteo').innerHTML = '<b>' + fmt(F.length) + '</b> ' + (F.length === 1 ? 'licitación abierta' : 'licitaciones abiertas') + (suma ? ' · <b>' + plata(suma) + '</b> en montos publicados' : '');
+    mostrados = 0;
+    $('lista').innerHTML = F.length ? '' : '<p class="vacio">' + vacioTxt(base.length) + '</p>';
+    pintar();
+  }
+  function vacioTxt(nBase) {
+    const ts = [...TA.sel].filter((t) => TN[t]);
+    if (!ts.length) return 'No hay licitaciones abiertas con esos filtros. Prueba con menos palabras o quita un filtro.';
+    const otros = ['q', 'f-rub', 'f-reg', 'f-cie', 'f-mon'].some((id) => $(id).value.trim()) || Object.values(chip).some(Boolean);
+    const anual = ts.reduce((s, t) => s + TN[t].a, 0);
+    return 'Ahora no hay licitaciones abiertas de ' + ts.map((t) => '«' + esc(TN[t].nombre) + '»').join(' ni de ') + (otros ? ' con los demás filtros que elegiste' : '') + '. '
+      + 'Aparecen pocas: entre enero y noviembre de 2026 se publicaron ' + fmt(anual) + ' en todo Chile' + (otros ? '. Prueba quitando la región, el monto o la palabra buscada.' : ', así que conviene volver a revisar en unos días.');
+  }
+  function pintar() {
+    const trozo = F.slice(mostrados, mostrados + POR_PAGINA);
+    $('lista').insertAdjacentHTML('beforeend', trozo.map(tarjeta).join(''));
+    mostrados += trozo.length;
+    $('ver-mas').hidden = mostrados >= F.length;
+    $('ver-mas').textContent = 'Ver ' + Math.min(POR_PAGINA, F.length - mostrados) + ' más de ' + fmt(F.length - mostrados);
+  }
+  $('ver-mas').addEventListener('click', pintar);
+  function cierreTxt(l) {
+    const d = diasA(l.c);
+    if (d == null) return 'Cierre: ver ficha';
+    const hora = l.c && l.c.length > 10 ? ' · ' + l.c.slice(11, 16) : '';
+    const cuando = d < 0 ? 'cerrada' : d === 0 ? 'hoy' : d === 1 ? 'mañana' : 'en ' + d + ' días';
+    return 'Cierra ' + fechaCorta(l.c) + hora + ' <b>' + cuando + '</b>';
+  }
+  function tarjeta(l) {
+    const d = diasA(l.c);
+    const urg = d != null && d <= 2;
+    return '<article class="lic' + (urg ? ' urgente' : '') + '" data-id="' + esc(l.i) + '">'
+      + '<div class="lic-cab" role="button" tabindex="0" aria-expanded="false">'
+      + '<div><p class="lic-meta">' + (l.s ? '<span class="rub' + (l.se ? ' est' : '') + '">' + esc(SEG[l.s] || '') + '</span>' : '') + (l._t || []).slice(0, 2).map((t) => '<span class="tag-tema">§ ' + esc(TN[t].nombre) + '</span>').join('') + '<span>' + esc(l.r) + '</span><span>' + esc(l.i) + '</span></p>'
+      + '<h3>' + esc(l.n) + '</h3><p class="org">' + esc(l.o) + (l.u ? ' · ' + esc(l.u) : '') + '</p></div>'
+      + '<div class="lic-der">' + (l.m ? '<div class="monto num">' + plata(l.m, l.mo) + '</div>' : '<div class="monto np">Monto no publicado</div>')
+      + '<div class="cierra">' + cierreTxt(l) + '</div></div></div>'
+      + '<div class="lic-det" hidden></div></article>';
+  }
+  // ---------- ¿cuánto ofertar? (datos/precios/): rango en pesos, precios de productos parecidos y descuento típico
+  let PIDX = null;
+  const PPAR = {};
+  const preciosIdx = () => PIDX ? Promise.resolve(PIDX) : json('datos/precios/indice.json').then((x) => (PIDX = x));
+  const parteLic = (id) => [...id].reduce((s, ch) => s + ch.charCodeAt(0), 0) % 10;
+  const preciosParte = (id) => { const p = parteLic(id); return PPAR[p] || (PPAR[p] = json('datos/precios/p' + p + '.json').catch((e) => { delete PPAR[p]; throw e; })); };
+  const pctP = (x) => Math.round(x * 100) + '%';
+  // cantidad con su unidad en plural ("50 unidades", "12 meses"); unidades de varias palabras: "50 · frasco ampolla"
+  const conUnidad = (n, u) => {
+    if (/\s/.test(u)) return fmt(n) + ' (' + u + ')';
+    return fmt(n) + ' ' + (n === 1 ? u : /[aeiouáéíóú]$/.test(u) ? u + 's' : /z$/.test(u) ? u.slice(0, -1) + 'ces' : u + 'es');
+  };
+  // caja con bigotes horizontal: se dibuja después de insertarla, con el ancho real del contenedor
+  const cajaHTML = (c) => '<div class="caja-b" data-c="' + esc(JSON.stringify(c)) + '" role="img" aria-label="' + esc(c.aria || '') + '"></div>';
+  function dibujarCaja(cont, c) {
+    const W = Math.max(260, cont.clientWidth), conEst = c.est != null, H = conEst ? 100 : 76;
+    const [a, b, md, d, e] = c.q;
+    const lo = Math.min(a, conEst ? c.est : a), hi = Math.max(e, conEst ? c.est : e);
+    const pad = (hi - lo) * 0.06 || hi * 0.1 || 1, m = 6;
+    const x = (v) => m + (W - 2 * m) * (v - (lo - pad)) / (hi + pad - (lo - pad));
+    const fv = c.unit ? (v) => '$' + fmt(v) : plata;
+    const ancho = (t) => t.length * 6.8;
+    const et = (t, cx, y, cls, pref) => {          // etiqueta que no se sale del dibujo
+      let anc = pref || 'middle', w = ancho(t), px = cx;
+      if (anc === 'middle' && cx - w / 2 < 0) { anc = 'start'; px = 0; }
+      if (anc === 'middle' && cx + w / 2 > W) { anc = 'end'; px = W; }
+      if (anc === 'end' && cx - w < 0) { anc = 'start'; px = 0; }
+      if (anc === 'start' && px + w > W) { anc = 'end'; px = W; }
+      return '<text class="' + cls + '" x="' + px + '" y="' + y + '" text-anchor="' + anc + '">' + esc(t) + '</text>';
+    };
+    const yb = 24, hb = 28, yc = yb + hb / 2;
+    let s = '<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true">';
+    s += '<line class="big" x1="' + x(a) + '" x2="' + x(e) + '" y1="' + yc + '" y2="' + yc + '"/>';
+    [a, e].forEach((v) => { s += '<line class="big" x1="' + x(v) + '" x2="' + x(v) + '" y1="' + (yc - 7) + '" y2="' + (yc + 7) + '"><title>' + (v === a ? '1 de cada 10 casos quedó bajo ' : '1 de cada 10 casos quedó sobre ') + esc(fv(v)) + '</title></line>'; });
+    s += '<rect class="cj" x="' + x(b) + '" y="' + yb + '" width="' + Math.max(2, x(d) - x(b)) + '" height="' + hb + '" rx="3"><title>La mitad de los casos: entre ' + esc(fv(b)) + ' y ' + esc(fv(d)) + '</title></rect>';
+    s += '<line class="md" x1="' + x(md) + '" x2="' + x(md) + '" y1="' + (yb - 3) + '" y2="' + (yb + hb + 3) + '"/>';
+    if (conEst) s += '<line class="es" x1="' + x(c.est) + '" x2="' + x(c.est) + '" y1="' + (yb - 6) + '" y2="' + (yb + hb + 26) + '"/>';
+    s += et('Caso del medio: ' + fv(md), x(md), 14, 'mv');
+    s += et(fv(b), x(b) - 4, yb + hb + 16, 'lv', 'end') + et(fv(d), x(d) + 4, yb + hb + 16, 'lv', 'start');
+    if (conEst) s += et('Monto estimado: ' + plata(c.est), x(c.est), H - 4, 'ev');
+    cont.innerHTML = s + '</svg>';
+  }
+  function pintarCajas(raiz) {
+    raiz.querySelectorAll('.caja-b').forEach((cont) => {
+      const c = JSON.parse(cont.dataset.c);
+      GRAFS.set(cont, () => dibujarCaja(cont, c));
+      dibujarCaja(cont, c);
+    });
+  }
+  const LEYENDA_CAJA = (est) => '<div class="caja-ley"><span><i class="k-caja"></i>La mitad de los casos</span><span><i class="k-big"></i>8 de cada 10 casos</span><span><i class="k-med"></i>El caso del medio</span>' + (est ? '<span><i class="k-est"></i>Monto estimado de esta licitación</span>' : '') + '</div>';
+  function cuantoHTML(l, PI, PP) {
+    if (PI === undefined) return '<div class="cuanto"><h4>¿Cuánto ofertar?</h4><p>Cargando referencias de precio…</p></div>';
+    const r = PI && l.mo === 'CLP' && l.m ? PI.rango[l.i] : null;
+    const prods = PP && PP[l.i];
+    const ds = PI && l.s ? PI.descuento[l.s] : null;
+    const cp = (l.cr || []).find((c) => /precio|econ[oó]mic/i.test(c[0] || ''));
+    if (!r && !prods && !ds) return '';
+    let h = '<div class="cuanto"><h4>¿Cuánto ofertar? · Referencias de precio</h4>';
+    if (r) {
+      const [niv, n, a, b, md, d, e, no, mo] = r;
+      const grupo = { os: 'de este mismo organismo y rubro', st: 'del mismo rubro y del mismo tipo de licitación (' + esc(l.t) + ')', s: 'del mismo rubro', t: 'del mismo tipo de licitación (' + esc(l.t) + ')' }[niv];
+      h += '<p class="pp-t">Cuánto se adjudicó en licitaciones parecidas, llevado al monto estimado de esta (' + plata(l.m) + ')</p>'
+        + cajaHTML({ q: [a, b, md, d, e].map((v) => v * l.m), est: l.m, aria: 'La mitad de las licitaciones parecidas se adjudicó entre ' + plata(b * l.m) + ' y ' + plata(d * l.m) })
+        + LEYENDA_CAJA(true)
+        + '<p>Comparamos con <b>' + fmt(n) + '</b> licitaciones adjudicadas ' + grupo + ' en los últimos 3 años. La mitad se adjudicó entre el <b>' + pctP(b) + ' y el ' + pctP(d) + '</b> de su monto estimado; el caso del medio, al ' + pctP(md) + ', y 8 de cada 10, entre el ' + pctP(a) + ' y el ' + pctP(e) + '. Para esta licitación, la mitad central es <b>entre ' + plata(b * l.m) + ' y ' + plata(d * l.m) + '</b>.'
+        + (no ? ' Este organismo, en sus ' + fmt(no) + ' licitaciones adjudicadas con monto publicado, adjudicó en la mediana al ' + pctP(mo) + ' del estimado.' : '') + '</p>';
+    }
+    if (cp && cp[1] != null) h += '<p>En esta licitación <b>el precio pesa ' + fmt(cp[1]) + '%</b> de la evaluación' + (cp[1] < 100 ? '; el resto depende de los otros criterios (ver "Cómo evalúan").' : '.') + '</p>';
+    if (ds) {
+      const [nd, q25, q50] = ds, baj = Math.round((1 - q50) * 100), baj25 = Math.round((1 - q25) * 100);
+      h += '<p>' + (baj >= 2 ? 'En este rubro, quien gana una línea ofertó, en la mediana, un <b>' + baj + '% bajo</b> el precio del medio de esa línea; en 1 de cada 4 casos, un ' + baj25 + '% o más abajo.' : 'En este rubro, quien gana suele ofertar cerca del precio del medio de su línea: entre los oferentes hay poca diferencia de precio.') + ' <span style="color:var(--apagado)">(' + fmt(nd) + ' líneas con 3 o más ofertas, últimos 2 años)</span></p>';
+    }
+    if (prods && prods.length) {
+      h += '<h4 class="h4-pp">Precios ganadores de productos parecidos</h4><p style="margin-bottom:4px">Líneas adjudicadas en los últimos 2 años con el mismo código de producto, la misma unidad y una descripción parecida a lo que pide esta licitación.</p>';
+      let leyenda = !r;
+      prods.forEach(([i, cant, uni, det, bx, ej]) => {
+        const u = (uni || 'unidad').toLowerCase();
+        h += '<div class="pp"><p class="pp-t"><b>' + esc(det) + '</b> · pide ' + esc(conUnidad(cant, u)) + '</p>';
+        if (bx) {
+          h += cajaHTML({ q: bx.slice(1), unit: 1, aria: 'La mitad de las líneas parecidas se adjudicó entre $' + fmt(bx[2]) + ' y $' + fmt(bx[4]) + ' por ' + u }) + (leyenda ? LEYENDA_CAJA(false) : '')
+            + '<p>Entre las ' + bx[0] + ' líneas más parecidas, la mitad se adjudicó entre <b>$' + fmt(bx[2]) + ' y $' + fmt(bx[4]) + '</b> por ' + esc(u) + ' (caso del medio: $' + fmt(bx[3]) + ').' + (cant > 1 ? ' A ese precio, ' + esc(conUnidad(cant, u)) + ' serían unos ' + plata(bx[3] * cant) + '.' : '') + '</p>';
+          leyenda = false;
+        } else h += '<p class="aviso-p">Las líneas parecidas tienen precios muy distintos entre sí (otros modelos, tamaños o formatos): compáralas una a una.</p>';
+        h += '<div class="tabla-cont"><table class="ej"><thead><tr><th>Fecha</th><th>Qué se compró</th><th class="n">Cantidad</th><th class="n">Precio unitario ganador</th><th class="n">Ofertas</th><th>Quién ganó</th></tr></thead><tbody>'
+          + ej.map((x) => '<tr><td class="num" style="white-space:nowrap">' + MESES[+x[0].slice(5) - 1] + ' ' + x[0].slice(2, 4) + '</td><td>' + esc(x[2]) + '<span class="s">' + esc(x[1]) + ' · <a href="' + ficha(x[6]) + '" target="_blank" rel="noopener">' + esc(x[6]) + '</a></span></td><td class="n num" data-l="cantidad">' + fmt(x[3]) + '</td><td class="n num"><b>$' + fmt(x[4]) + '</b></td><td class="n num" data-l="ofertas">' + x[5] + '</td><td data-l="ganó">' + esc(x[7]) + '</td></tr>').join('')
+          + '</tbody></table></div></div>';
+      });
+    }
+    h += '<p class="aviso-p">Son datos históricos de Mercado Público, no una recomendación de precio: el precio es solo uno de los criterios, el monto estimado puede incluir IVA aunque las ofertas no, y cada licitación tiene sus propias bases. ¿Quieres que revisemos tus bases o tu oferta? <a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-precio">Agenda una reunión con Vértice Legal →</a></p></div>';
+    return h;
+  }
+
+  function abrirLic(art) {
+    const det = art.querySelector('.lic-det'), cab = art.querySelector('.lic-cab');
+    const abierto = !det.hidden;
+    det.hidden = abierto;
+    cab.setAttribute('aria-expanded', !abierto);
+    if (abierto || det.dataset.listo) return;
+    det.dataset.listo = '1';
+    const l = A.lic.find((x) => x.i === art.dataset.id);
+    det.innerHTML = detalle(l, null) + cuantoHTML(l, undefined);
+    Promise.all([orgs(), preciosIdx().catch(() => null), preciosParte(l.i).catch(() => null)]).then(([O, PI, PP]) => {
+      det.innerHTML = detalle(l, O) + cuantoHTML(l, PI, PP);
+      pintarCajas(det);
+    });
+  }
+  $('lista').addEventListener('click', (e) => {
+    if (e.target.closest('a,button.copiar')) { if (e.target.closest('button.copiar')) copiar(e.target.closest('button.copiar')); return; }
+    const cab = e.target.closest('.lic-cab'); if (cab) abrirLic(cab.parentElement);
+  });
+  $('lista').addEventListener('keydown', (e) => {
+    const cab = e.target.closest('.lic-cab'); if (cab && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); abrirLic(cab.parentElement); }
+  });
+  function copiar(b) {
+    const url = location.origin + location.pathname + '#l=' + encodeURIComponent(b.dataset.id);
+    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => { b.textContent = 'Enlace copiado'; }, () => { b.textContent = url; });
+  }
+  function competencia(l) {
+    const cods = (l.pr || []).map((p) => p[0]).filter((c) => c && ONU.onu[c]);
+    if (cods.length) {
+      const c = ONU.onu[cods[0]];
+      const [nom, n, adj, med, ratio, top] = c;
+      return '<div class="compet"><b>' + esc(nom.charAt(0) + nom.slice(1).toLowerCase()) + '</b>: en los últimos 12 meses el Estado licitó este producto <b>' + fmt(n) + '</b> ' + (n === 1 ? 'vez' : 'veces') + ' y se adjudicó en ' + fmt(adj) + '.'
+        + (med ? ' Recibió una mediana de <b>' + med + '</b> ' + (med === 1 ? 'oferta' : 'ofertas') + '.' : '')
+        + (ratio ? ' El monto adjudicado fue, en la mediana, el <b>' + Math.round(ratio * 100) + '%</b> del monto estimado.' : '')
+        + (top && top.length ? '<br>Quién ganó más:<ol>' + top.map((t) => '<li>' + esc(t[0]) + ' · ' + plata(t[1]) + ' (' + t[2] + ')</li>').join('') + '</ol>' : '') + '</div>';
+    }
+    const r = l.s && R.rubros.find((x) => x.seg === l.s);
+    if (!r) return '';
+    return '<div class="compet">En el rubro <b>' + esc(r.nombre) + '</b>' + (l.se ? ' (estimado por el nombre de la licitación)' : '') + ' hubo ' + fmt(r.n) + ' licitaciones en 12 meses, con una mediana de <b>' + r.ofertas_mediana + '</b> ofertas; el ' + Math.round(r.desiertas / r.n * 100) + '% quedó desierta.'
+      + (r.top && r.top.length ? '<br>Quién ganó más:<ol>' + r.top.slice(0, 3).map((t) => '<li>' + esc(t[0]) + ' · ' + plata(t[2]) + '</li>').join('') + '</ol>' : '') + '</div>';
+  }
+  function detalle(l, O) {
+    let h = '<div>';
+    if (l.d) h += '<h4>Descripción</h4><p>' + esc(l.d) + '</p>';
+    if (l.pr && l.pr.length) h += '<h4>Qué compra</h4><ul>' + l.pr.map((p) => '<li>' + esc(p[1]) + (p[2] ? ' · ' + fmt(p[2]) + ' ' + esc((p[3] || '').toLowerCase()) : '') + (p[0] ? ' <span class="s" style="color:var(--apagado);font-size:12px">ONU ' + esc(p[0]) + '</span>' : '') + '</li>').join('') + '</ul>';
+    if (l.cr && l.cr.length) h += '<h4>Cómo evalúan</h4><div class="crit">' + l.cr.map((c) => '<div><span>' + esc(c[0]) + '</span><b>' + (c[1] != null ? fmt(c[1]) + '%' : '–') + '</b><i style="--p:' + (c[1] || 0) + '%"></i></div>').join('') + '</div>';
+    const fechas = [];
+    if (l.p) fechas.push('Publicada el ' + fechaCorta(l.p));
+    if (l.fp) fechas.push('preguntas hasta el ' + fechaCorta(l.fp));
+    if (l.fa) fechas.push('adjudicación estimada el ' + fechaCorta(l.fa));
+    if (fechas.length) h += '<h4>Plazos</h4><p>' + fechas.join(' · ') + '.</p>';
+    const extra = [];
+    if (l.du) extra.push('Duración del contrato: ' + esc(l.du));
+    (l.g || []).forEach((g) => extra.push(esc(g[0]) + (g[1] != null ? ': ' + fmt(g[1]) + (g[2] === '%' ? '%' : ' ' + esc(g[2] || '')) : '')));
+    if (extra.length) h += '<h4>Contrato y garantías</h4><ul>' + extra.map((x) => '<li>' + x + '</li>').join('') + '</ul>';
+    if (!l.f) h += '<p style="font-size:13px;color:var(--apagado)">Aún no leemos la ficha completa de esta licitación (productos, criterios y garantías). Revísala en Mercado Público.</p>';
+    h += '<div class="acc-lic"><a class="bt lleno" href="' + ficha(l.i) + '" target="_blank" rel="noopener">Ver en Mercado Público ↗</a><button type="button" class="bt copiar" data-id="' + esc(l.i) + '">Copiar enlace</button></div></div><div>';
+    h += '<h4>Tu competencia</h4>' + (competencia(l) || '<p>Sin historial suficiente para este producto.</p>');
+    h += '<h4>El organismo</h4>';
+    const o = O && l.oc ? O[l.oc] : null;
+    h += '<div class="dato-org">'
+      + '<div class="' + (l.rc > 20 ? 'mal' : '') + '"><b class="num">' + (l.rc != null ? fmt(l.rc) : '–') + '</b><span>reclamos por pago no oportuno (12 meses)</span></div>'
+      + (o ? '<div><b class="num">' + (o.dias_adjudicar != null ? Math.round(o.dias_adjudicar) : '–') + '</b><span>días tarda en adjudicar tras el cierre (mediana)</span></div>'
+        + '<div><b class="num">' + fmt(o.n) + '</b><span>licitaciones en 12 meses</span></div>'
+        + '<div class="' + (o.desiertas / o.n > 0.25 ? 'mal' : '') + '"><b class="num">' + Math.round(o.desiertas / Math.max(o.n, 1) * 100) + '%</b><span>quedaron desiertas</span></div>' : (O ? '<div><b>–</b><span>sin historial en 12 meses</span></div>' : '<div><b>…</b><span>cargando historial</span></div>'))
+      + '</div>';
+    if (o && o.top && o.top.length) h += '<p style="font-size:13.5px">Le ha adjudicado más a: ' + o.top.slice(0, 3).map((t) => esc(t[0])).join(' · ') + '.</p>';
+    return h + '</div>';
+  }
+
+  // ---------- 02 quién gana
+  let rubrosListos = false;
+  function rubros() {
+    if (!R || rubrosListos) return;
+    rubrosListos = true;
+    $('ganan-bajada').innerHTML = 'Las ' + fmt(R.total.n) + ' licitaciones publicadas entre ' + MESES_L[+R.meses[0].slice(5) - 1] + ' de ' + R.meses[0].slice(0, 4) + ' y ' + MESES_L[+R.meses.at(-1).slice(5) - 1] + ' de ' + R.meses.at(-1).slice(0, 4) + ', agrupadas por rubro. Haz clic en un rubro para ver las 5 empresas que más se adjudicaron.';
+    $('q-rub').addEventListener('input', tablaRubros);
+    $('ord-rub').addEventListener('change', tablaRubros);
+    $('t-rub').addEventListener('click', (e) => {
+      const tr = e.target.closest('tr.fila-rub'); if (!tr) return;
+      const sig = tr.nextElementSibling;
+      const ojo = tr.querySelector('.ojo');
+      if (sig && sig.classList.contains('det')) { sig.remove(); tr.setAttribute('aria-expanded', 'false'); ojo.setAttribute('aria-expanded', 'false'); return; }
+      const r = R.rubros.find((x) => x.seg === tr.dataset.seg);
+      tr.setAttribute('aria-expanded', 'true');
+      ojo.setAttribute('aria-expanded', 'true');
+      tr.insertAdjacentHTML('afterend', '<tr class="det"><td colspan="7"><p class="top-t">Las 5 empresas que más se adjudicaron</p>' + (r.top.length ? '<div class="top5">' + r.top.map((t, i) => '<div class="top5-f"><span class="pos">' + String(i + 1).padStart(2, '0') + '</span><b>' + esc(t[0]) + '</b><span class="num m">' + plata(t[2]) + '</span><span class="num c">' + t[3] + ' ' + (t[3] === 1 ? 'licitación' : 'licitaciones') + '</span><button type="button" class="chip" data-emp="' + t[1] + '">Ver empresa →</button></div>').join('') + '</div>' : '<p>Sin adjudicaciones a personas jurídicas.</p>')
+        + (r.ratio_estimado ? '<p style="margin:6px 0 0;font-size:13.5px;color:var(--texto-2)">El monto adjudicado fue, en la mediana, el ' + Math.round(r.ratio_estimado * 100) + '% del monto estimado publicado.</p>' : '') + '</td></tr>');
+    });
+    $('t-rub').addEventListener('click', (e) => { const b = e.target.closest('[data-emp]'); if (b) { e.stopPropagation(); verEmpresa(+b.dataset.emp); } }, true);
+    tablaRubros();
+  }
+  function tablaRubros() {
+    const q = norm($('q-rub').value.trim()), ord = $('ord-rub').value;
+    let rs = R.rubros.filter((r) => !q || norm(r.nombre).includes(q));
+    const k = { adjudicado: (r) => -r.adjudicado, n: (r) => -r.n, ofertas: (r) => r.ofertas_mediana, desiertas: (r) => -(r.desiertas / r.n) }[ord];
+    rs = rs.slice().sort((a, b) => k(a) - k(b));
+    const max = Math.max(...R.rubros.map((r) => r.adjudicado));
+    $('t-rub').innerHTML = rs.map((r) => '<tr class="fila-rub" data-seg="' + r.seg + '" aria-expanded="false"><td><b>' + esc(r.nombre) + '</b></td><td class="n num" data-l="licitaciones">' + fmt(r.n) + '</td><td class="n num" data-l="adjudicado"><span class="barra" style="width:' + Math.max(2, r.adjudicado / max * 80) + 'px"></span>' + plata(r.adjudicado) + '</td><td class="n num" data-l="ofertas (mediana)">' + (r.ofertas_mediana ?? '–') + '</td><td class="n num" data-l="desiertas">' + Math.round(r.desiertas / r.n * 100) + '%</td><td class="mas-adj">' + (r.top[0] ? esc(r.top[0][0]) + '<span class="s">' + plata(r.top[0][2]) + ' adjudicados</span>' : '–') + '</td>'
+      + '<td class="c-ojo"><button type="button" class="ojo" aria-expanded="false" aria-label="Ver las 5 empresas que más se adjudicaron en ' + esc(r.nombre) + '" title="Ver las 5 empresas que más se adjudicaron">' + OJO + '</button></td></tr>').join('');
+  }
+  const OJO = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+
+  // ---------- 03 empresa
+  let IDX = null;
+  const rutN = (s) => String(s || '').replace(/[.\s‐–-]/g, '').toLowerCase();
+  const parte = (rut) => String(rut).split('').reduce((s, d) => s + +d, 0) % 10;
+  $('q-emp').addEventListener('focus', () => { if (!IDX) json('datos/proveedores/indice.json').then((x) => { IDX = x.map((e) => [e, norm(e[0])]); sugerir(); }); }, { once: true });
+  $('q-emp').addEventListener('input', sugerir);
+  // empresas sin ofertas en 12 meses: se buscan en el índice histórico (desde 2007), que se baja solo si hace falta
+  let IDXH = null, cargandoH = false, SET12 = null;
+  function sugerir() {
+    if (!IDX) return;
+    const v = $('q-emp').value.trim();
+    if (v.length < 3) { $('sug').hidden = true; return; }
+    const r = rutN(v), esRut = /^\d{5,9}[0-9k]?$/.test(r);
+    const q = norm(v);
+    // con RUT: sirve con o sin puntos y guion, con o sin dígito verificador
+    const coincide = ([e, n]) => esRut ? (String(e[1]).startsWith(r) || String(e[1]) === r.slice(0, -1)) : q.split(/\s+/).every((p) => n.includes(p));
+    const res = IDX.filter(coincide).slice(0, 8);
+    let extra = [];
+    if (res.length < 8) {
+      if (IDXH) {
+        SET12 = SET12 || new Set(IDX.map(([e]) => e[1]));
+        extra = IDXH.filter((x) => !SET12.has(x[0][1]) && coincide(x)).slice(0, 8 - res.length);
+      } else if (!cargandoH) {
+        cargandoH = true;
+        json('datos/historia/empresas/indice.json').then((x) => { IDXH = x.map((e) => [e, norm(e[0])]); sugerir(); }).catch(() => { cargandoH = false; });
+      }
+    }
+    $('sug').hidden = false;
+    $('sug').innerHTML = res.length || extra.length
+      ? res.map(([e]) => '<li><button type="button" data-emp="' + e[1] + '"><b>' + esc(e[0]) + '</b><span>' + fmt(e[2]) + ' ofertas · ' + fmt(e[3]) + ' ganadas</span></button></li>').join('')
+        + extra.map(([e]) => '<li><button type="button" data-emp="' + e[1] + '"><b>' + esc(e[0]) + '</b><span>' + fmt(e[2]) + ' ofertas desde ' + e[5] + ' · la última en ' + e[6] + '</span></button></li>').join('')
+      : '<li style="padding:12px 14px;color:var(--apagado)">' + (IDXH ? 'No encontramos esa empresa entre quienes han ofertado desde 2007 (las personas naturales no se muestran).' : 'Buscando también entre las empresas que ofertaron desde 2007…') + '</li>';
+  }
+  $('sug').addEventListener('click', (e) => { const b = e.target.closest('[data-emp]'); if (b) verEmpresa(+b.dataset.emp); });
+  function verEmpresa(rut) {
+    abrir('empresa');
+    $('sug').hidden = true;
+    $('perfil').innerHTML = '<p class="cargando">Cargando…</p>';
+    const cargaIdx = IDX ? Promise.resolve() : json('datos/proveedores/indice.json').then((x) => { IDX = x.map((e) => [e, norm(e[0])]); });
+    const pr = parte(rut);
+    Promise.all([json('datos/proveedores/p' + pr + '.json'), cargaIdx, parteHist(pr).catch(() => ({})), historia().catch(() => null)]).then(([P, , PHp]) => {
+      const ps = P.p[String(rut)] || [];
+      const e = (IDX.find(([x]) => x[1] === rut) || [])[0];
+      const hh = HI ? PHp[String(rut)] : null;
+      if (!e && !hh) { $('perfil').innerHTML = '<p class="vacio">No encontramos esa empresa.</p>'; return; }
+      $('q-emp').value = e ? e[0] : hh.n;
+      const ganadas = ps.filter((p) => p[6]);
+      const tasa = ps.length ? Math.round(ganadas.length / ps.length * 100) : 0;
+      const porOrg = {};
+      ganadas.forEach((p) => { if (p.length === 9 && p[5]) porOrg[p[3]] = (porOrg[p[3]] || 0) + p[5]; });
+      const topOrg = Object.entries(porOrg).sort((a, b) => b[1] - a[1]).slice(0, 5);
+      const dv = (() => { let s = 0, m = 2; for (const d of String(rut).split('').reverse()) { s += +d * m; m = m === 7 ? 2 : m + 1; } const r = 11 - (s % 11); return r === 11 ? '0' : r === 10 ? 'K' : String(r); })();
+      const cab = '<div class="perfil-cab"><div><h3>' + esc(e ? e[0] : hh.n) + '</h3><p>RUT ' + fmt(rut) + '-' + dv + (hh ? ' · ha ofertado al Estado desde ' + hh.a[0][0] : '') + '</p></div>'
+        + '<a class="btn-inf" href="informe.html?rut=' + rut + '" target="_blank" rel="noopener" data-evento="informe-empresa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 12v6m0 0-3-3m3 3 3-3"/></svg><span>Descargar informe PDF<small>Gratis · historial, rivales y oportunidades</small></span></a></div>';
+      if (!e) {
+        $('perfil').innerHTML = cab + '<p class="compet">No ofertó en licitaciones publicadas en los últimos 12 meses. Su última oferta registrada es de ' + hh.a[hh.a.length - 1][0] + '.</p>' + bloqueHistEmp(hh);
+        pintarHistEmp(hh);
+        return;
+      }
+      $('perfil').innerHTML = cab + '<p class="t-sec" style="margin-top:0">Últimos 12 meses · ' + MESES_L[+P.meses[0].slice(5) - 1] + ' ' + P.meses[0].slice(0, 4) + ' a ' + MESES_L[+P.meses.at(-1).slice(5) - 1] + ' ' + P.meses.at(-1).slice(0, 4) + '</p>'
+        + '<div class="kpis">'
+        + '<div class="vl-hoja vl-dato" style="padding:16px"><p class="t" style="margin:0;font-size:13px;color:var(--texto-2)">Ofertas presentadas</p><p class="v num" style="margin:4px 0 0">' + fmt(ps.length) + '</p></div>'
+        + '<div class="vl-hoja vl-dato" style="padding:16px;--c:var(--verde)"><p class="t" style="margin:0;font-size:13px;color:var(--texto-2)">Licitaciones ganadas</p><p class="v num" style="margin:4px 0 0">' + fmt(ganadas.length) + '</p></div>'
+        + '<div class="vl-hoja vl-dato" style="padding:16px"><p class="t" style="margin:0;font-size:13px;color:var(--texto-2)">Tasa de éxito</p><p class="v num" style="margin:4px 0 0">' + tasa + '%</p></div>'
+        + '<div class="vl-hoja vl-dato" style="padding:16px"><p class="t" style="margin:0;font-size:13px;color:var(--texto-2)">Adjudicado (pesos)</p><p class="v num" style="margin:4px 0 0">' + plata(e[4]) + '</p></div></div>'
+        + (topOrg.length ? '<p style="font-size:14.5px;color:var(--texto-2)"><b style="color:var(--texto)">Sus principales clientes en 12 meses:</b> ' + topOrg.map(([o, m]) => esc(P.org[o]) + ' (' + plata(m) + ')').join(' · ') + '</p>' : '')
+        + (hh ? bloqueHistEmp(hh) : '')
+        + '<p class="t-sec">Licitación por licitación (12 meses)</p>'
+        + '<div class="filtro-res"><label for="f-res">Mostrar</label><select id="f-res">' + RES_ORDEN.filter((k) => !k || ps.some((p) => resDe(p) === k)).map((k) => '<option value="' + k + '">' + (k ? RES[k][0] : 'Todas sus ofertas') + ' (' + fmt(k ? ps.filter((p) => resDe(p) === k).length : ps.length) + ')</option>').join('') + '</select></div>'
+        + '<div class="tabla-cont"><table class="t-emp"><thead><tr><th>Mes</th><th>Licitación</th><th class="n">Ofertó</th><th class="n" title="Haz clic en el número para ver qué empresas ofertaron">Ofertas · ver quiénes</th><th>Resultado</th></tr></thead><tbody id="t-emp"></tbody></table></div>'
+        + '<p class="conteo" id="emp-mas"></p>'
+        + '<dl class="leyenda" aria-label="Qué significa cada resultado">' + RES_ORDEN.filter(Boolean).map((k) => '<div><dt><span class="res ' + RES[k][1] + '">' + RES[k][0] + '</span></dt><dd>' + RES[k][2] + '</dd></div>').join('') + '</dl>';
+      const filaEmp = (p) => { const mo = p.length > 9 ? p[9] : 'CLP'; const m = P.meses[p[0]]; const k = resDe(p); return '<tr><td class="num" style="white-space:nowrap">' + MESES[+m.slice(5) - 1] + ' ' + m.slice(2, 4) + '</td><td><a href="' + ficha(p[1]) + '" target="_blank" rel="noopener">' + esc(p[2]) + '</a><span class="s">' + esc(P.org[p[3]]) + ' · ' + esc(p[1]) + '</span></td><td class="n num">' + ofertado(p[4], mo, p[1]) + '</td><td class="n num"><button type="button" class="ver-of num" data-id="' + esc(p[1]) + '" data-mes="' + m + '" aria-expanded="false" aria-label="Ver las ' + p[7] + ' ofertas de esta licitación" title="Ver qué empresas ofertaron">' + p[7] + OJO.replace('width="20" height="20"', '') + '</button></td><td><span class="res ' + RES[k][1] + '">' + RES[k][0] + (k === 'G' && p[5] ? ' · ' + plata(p[5], mo) : '') + '</span></td></tr>'; };
+      const pintarEmp = () => {
+        const k = $('f-res').value, lista = k ? ps.filter((p) => resDe(p) === k) : ps;
+        $('t-emp').innerHTML = lista.slice(0, 300).map(filaEmp).join('') || '<tr><td colspan="5">Sin licitaciones con ese resultado.</td></tr>';
+        $('emp-mas').textContent = lista.length > 300 ? 'Se muestran las 300 más recientes de ' + fmt(lista.length) + '.' : '';
+      };
+      $('f-res').addEventListener('change', pintarEmp);
+      $('t-emp').addEventListener('click', (ev) => {
+        const em = ev.target.closest('.emp[data-emp]');
+        if (em) { verEmpresa(+em.dataset.emp); $('p-empresa').scrollIntoView({ block: 'start' }); return; }
+        const b = ev.target.closest('.ver-of'); if (!b) return;
+        const tr = b.closest('tr'), sig = tr.nextElementSibling;
+        if (sig && sig.classList.contains('compite')) { sig.remove(); b.setAttribute('aria-expanded', 'false'); return; }
+        b.setAttribute('aria-expanded', 'true');
+        tr.insertAdjacentHTML('afterend', '<tr class="compite"><td colspan="5"><p class="compite-t">Cargando las ofertas…</p></td></tr>');
+        const celda = tr.nextElementSibling.firstElementChild;
+        mesHist(b.dataset.mes).then((h) => {
+          const l = h.lic.find((x) => x[0] === b.dataset.id);
+          celda.innerHTML = l ? '<p class="compite-t">Las ' + l[12].length + ' ofertas que recibió esta licitación</p>' + tablaOfertas(h, l, rut)
+            : '<p class="compite-t">No encontramos el detalle de esta licitación.</p>';
+        }).catch(() => { celda.innerHTML = '<p class="compite-t">No se pudieron cargar las ofertas.</p>'; });
+      });
+      pintarEmp();
+      if (hh) pintarHistEmp(hh);
+    }).catch(() => { $('perfil').innerHTML = '<p class="vacio">No se pudo cargar la empresa.</p>'; });
+  }
+  // meses del histórico: se descargan una vez y se reutilizan (pestaña 03 y 04)
+  const HCACHE = {};
+  const mesHist = (m) => HCACHE[m] || (HCACHE[m] = json('datos/historico/' + m + '.json').catch((e) => { delete HCACHE[m]; throw e; }));
+  const rutDe = (s) => s ? parseInt(String(s).replace(/\./g, '').split('-')[0], 10) : null;
+  // tabla de todas las ofertas de una licitación; las empresas abren su ficha; `yo` resalta a la empresa consultada
+  function tablaOfertas(h, l, yo) {
+    const mo = (o) => o.length > 4 ? o[4] : 'CLP';
+    return '<table class="ofertas"><thead><tr><th>Empresa</th><th class="n">Ofertó</th><th class="n">Adjudicado</th></tr></thead><tbody>'
+      + l[12].map((o) => {
+        const [nombre, rutF] = h.prov[o[0]], r = rutDe(rutF), esYo = yo && r === yo;
+        const quien = !rutF ? '<span style="color:var(--apagado)">Persona natural</span>'
+          : esYo ? '<b>' + esc(nombre) + '</b> <span style="color:var(--apagado);font-weight:400;font-size:12px">(esta empresa)</span>'
+          : '<button type="button" class="emp" data-emp="' + r + '">' + esc(nombre) + '</button> <span style="color:var(--apagado);font-weight:400;font-size:12px">' + esc(rutF) + '</span>';
+        return '<tr class="' + (o[3] ? 'gana ' : '') + (esYo ? 'yo' : '') + '"><td>' + (o[3] ? '✓ ' : '') + quien + '</td><td class="n num">' + ofertado(o[1], mo(o), l[0]) + '</td><td class="n num">' + (o[3] ? (o[2] != null ? plata(o[2], mo(o)) : 's/i') : '') + '</td></tr>';
+      }).join('') + '</tbody></table>';
+  }
+  // resultado de una oferta para la empresa: G ganó, O ganó otra, y si no se adjudicó, el estado de la licitación
+  const RES = {
+    G: ['Ganó', 'g', 'La licitación se le adjudicó a esta empresa, total o parcialmente. Al lado, el monto adjudicado.'],
+    O: ['Ganó otra empresa', 'p', 'La licitación se adjudicó, pero a otra empresa.'],
+    C: ['Cerrada', 'p', 'Ya no recibe ofertas y aún no se publica el resultado: está en evaluación o el organismo no ha informado la adjudicación.'],
+    D: ['Desierta', 'd', 'No se adjudicó a nadie: no llegaron ofertas, no cumplían las bases o no resultaron convenientes para el organismo.'],
+    R: ['Revocada', 'd', 'El organismo dejó sin efecto la licitación antes de adjudicarla.'],
+    S: ['Suspendida', 'd', 'El proceso está suspendido, por ejemplo por orden del Tribunal de Contratación Pública.'],
+  };
+  const RES_ORDEN = ['', 'G', 'O', 'C', 'D', 'R', 'S'];
+  const resDe = (p) => p[6] ? 'G' : p[8] === 'A' ? 'O' : (RES[p[8]] ? p[8] : 'C');
+
+  // ---------- 04 pasadas
+  // "12m": últimos 12 meses, solo licitaciones con algún tema legal (datos/temas_legales.json, de temas_historico.py)
+  let H = null, mesCargado = null, F2 = [], mostrados2 = 0, mesPendiente = null, TL = null, temasPrevP = 0;
+  const mesL = (m) => MESES_L[+m.slice(5) - 1] + ' ' + m.slice(0, 4);
+  const TP = cajaTemas('temas-chips2', (n) => n === 1 ? 'licitación' : 'licitaciones', (tema) => {
+    if (tema) marcarHash(TP.sel.size ? 'pasadas/tema=' + [...TP.sel].join(',') : 'pasadas');
+    // al marcar el primer tema se pasa a los últimos 12 meses: en un solo mes suele haber muy pocas
+    if (tema && !temasPrevP && TP.sel.size && mesCargado && mesCargado !== '12m') { $('f-mes').value = '12m'; cargarMes(); }
+    else filtrar2();
+  });
+  function pasadas() {
+    if (!R) return;
+    if (!$('f-mes').options.length) {
+      $('f-mes').innerHTML = '<option value="12m">Últimos 12 meses · temas legales</option>'
+        + R.meses.slice().reverse().map((m) => '<option value="' + m + '">' + mesL(m) + '</option>').join('');
+      $('f-mes').value = mesPendiente || R.meses[R.meses.length - 1];
+      ['q-pas', 'f-reg2', 'f-est'].forEach((id) => $(id).addEventListener(id === 'q-pas' ? 'input' : 'change', filtrar2));
+      $('f-mes').addEventListener('change', cargarMes);
+      $('ver-mas2').addEventListener('click', pintar2);
+      $('lista2').addEventListener('click', (e) => {
+        if (e.target.closest('[data-12m]')) { $('f-mes').value = '12m'; cargarMes(); return; }
+        const em = e.target.closest('.emp[data-emp]');
+        if (em) { verEmpresa(+em.dataset.emp); $('p-empresa').scrollIntoView({ block: 'start' }); return; }
+        const cab = e.target.closest('.lic-cab'); if (!cab || e.target.closest('a')) return;
+        const det = cab.nextElementSibling; det.hidden = !det.hidden; cab.setAttribute('aria-expanded', !det.hidden);
+      });
+    }
+    if (mesCargado !== $('f-mes').value) cargarMes();
+  }
+  function cargarMes() {
+    const m = $('f-mes').value, doce = m === '12m';
+    $('lista2').innerHTML = '<p class="cargando">Cargando ' + (doce ? 'los últimos 12 meses' : MESES_L[+m.slice(5) - 1]) + '…</p>';
+    const datos = doce ? (TL || (TL = json('datos/temas_legales.json').catch((e) => { TL = null; throw e; }))) : mesHist(m);
+    datos.then((h) => {
+      if ($('f-mes').value !== m) return;            // se eligió otro mes mientras cargaba
+      H = h; mesCargado = m;
+      H.lic.forEach((l) => { if (!l._b) l._b = norm(l[0] + ' ' + l[1] + ' ' + H.org[l[2]]); });
+      filtrar2();
+    }).catch(() => { $('lista2').innerHTML = '<p class="vacio">No se pudieron cargar los datos. Recarga la página.</p>'; });
+  }
+  function filtrar2() {
+    if (!H) return;
+    const q = norm($('q-pas').value.trim()).split(/\s+/).filter(Boolean), reg = $('f-reg2').value, est = $('f-est').value;
+    const base = H.lic.filter((l) => (!q.length || q.every((p) => l._b.includes(p))) && (!reg || l[3] === reg) && (!est || l[5] === est));
+    const cuenta = { todos: 0 };
+    for (const l of base) { const ts = l[13] || []; if (ts.length) cuenta.todos++; for (const t of ts) cuenta[t] = (cuenta[t] || 0) + 1; }
+    TP.actualizar(cuenta);
+    temasPrevP = TP.sel.size;
+    F2 = base.filter((l) => TP.pasa(l[13] || []));
+    F2.sort((a, b) => ((b[12].find((o) => o[3]) || [0, 0, 0])[2] || 0) - ((a[12].find((o) => o[3]) || [0, 0, 0])[2] || 0));
+    const doce = mesCargado === '12m';
+    const cuando = doce ? 'entre ' + mesL(H.meses[0]) + ' y ' + mesL(H.meses[H.meses.length - 1]) : 'en ' + MESES_L[+mesCargado.slice(5) - 1] + ' de ' + mesCargado.slice(0, 4);
+    $('conteo2').innerHTML = '<b>' + fmt(F2.length) + '</b> ' + (F2.length === 1 ? 'licitación publicada ' : 'licitaciones publicadas ')
+      + (doce && !TP.sel.size ? 'con algún tema legal ' : '') + cuando + (F2.length > 1 ? ' (ordenadas por monto adjudicado)' : '');
+    mostrados2 = 0; $('lista2').innerHTML = F2.length ? '' : '<p class="vacio">' + vacioTxt2(doce) + '</p>';
+    pintar2();
+  }
+  function vacioTxt2(doce) {
+    const ts = [...TP.sel].filter((t) => TN[t]);
+    if (!TP.sel.size) return 'Sin resultados. Prueba con menos palabras o quita un filtro.';
+    const de = ts.length ? ts.map((t) => '«' + esc(TN[t].nombre) + '»').join(' ni de ') : 'temas legales';
+    if (doce) return 'No hubo licitaciones de ' + de + ' en los últimos 12 meses con los filtros que elegiste. Prueba quitando la región, el resultado o la palabra buscada.';
+    return 'No hubo licitaciones de ' + de + ' publicadas en ' + MESES_L[+mesCargado.slice(5) - 1] + ' de ' + mesCargado.slice(0, 4) + ' con esos filtros. <button type="button" class="tema-limpiar" data-12m style="padding:0">Ver los últimos 12 meses</button>';
+  }
+  function pintar2() {
+    const est = { A: 'Adjudicada', D: 'Desierta', C: 'Cerrada', R: 'Revocada', S: 'Suspendida' };
+    const trozo = F2.slice(mostrados2, mostrados2 + POR_PAGINA);
+    $('lista2').insertAdjacentHTML('beforeend', trozo.map((l) => {
+      const of = l[12], gan = of.filter((o) => o[3]);
+      const mo = (o) => o.length > 4 ? o[4] : 'CLP';
+      const adj = gan.reduce((s, o) => s + (o[2] || 0), 0);
+      return '<article class="lic' + (l[5] === 'D' ? ' urgente' : '') + '"><div class="lic-cab" role="button" tabindex="0" aria-expanded="false"><div><p class="lic-meta">' + (l[10] != null ? '<span class="rub">' + esc(H.rub[l[10]].charAt(0) + H.rub[l[10]].slice(1).toLowerCase()) + '</span>' : '') + (l[13] || []).slice(0, 2).map((t) => '<span class="tag-tema">§ ' + esc(TN[t].nombre) + '</span>').join('') + '<span>' + esc(l[3]) + '</span><span>' + esc(l[0]) + '</span>' + (l[14] ? '<span>' + mesL(l[14]) + '</span>' : '') + '<span>' + est[l[5]] + '</span></p><h3>' + esc(l[1]) + '</h3><p class="org">' + esc(H.org[l[2]]) + ' · ' + of.length + ' ' + (of.length === 1 ? 'oferta' : 'ofertas') + '</p></div>'
+        + '<div class="lic-der">' + (gan.length ? '<div class="monto num">' + plata(adj, mo(gan[0])) + '</div><div class="cierra">' + esc(gan.length === 1 ? H.prov[gan[0][0]][0] : gan.length + ' adjudicadas') + '</div>' : '<div class="monto np">' + (l[5] === 'D' ? 'Desierta' : 'Sin adjudicar') + '</div>') + '</div></div>'
+        + '<div class="lic-det" hidden style="display:block">' + tablaOfertas(H, l, null)
+        + '<p style="margin:10px 0 0;font-size:13.5px">' + (l[9] ? 'Monto estimado publicado: ' + plata(l[9], l[11]) + ' · ' : '') + 'Cierre: ' + fechaCorta(l[7]) + (l[8] ? ' · Adjudicada: ' + fechaCorta(l[8]) : '') + ' · <a href="' + ficha(l[0]) + '" target="_blank" rel="noopener">Ver en Mercado Público ↗</a></p></div></article>';
+    }).join(''));
+    mostrados2 += trozo.length;
+    $('ver-mas2').hidden = mostrados2 >= F2.length;
+  }
+
+  // ---------- gráfico de columnas (un solo dato por columna). Sin librerías: SVG del ancho real del contenedor.
+  // Pasar el mouse, tocar o usar las flechas del teclado muestra el valor; el mismo dato está en la tabla.
+  const GRAFS = new Map();
+  let nGraf = 0;
+  const pasoLindo = (x) => { const e = Math.pow(10, Math.floor(Math.log10(x || 1))); const f = x / e; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * e; };
+  function barras(cont, datos, o) {
+    const id = 'g' + (++nGraf);
+    let act = -1;
+    const dibujar = () => {
+      const W = Math.max(260, cont.clientWidth), H = o.alto || 260;
+      const vals = datos.map((d) => d.v).filter((v) => v != null);
+      const max = Math.max(0, ...vals) || 1;
+      const paso = pasoLindo(max / 4), tope = Math.ceil(max / paso) * paso;
+      const ticks = []; for (let t = 0; t <= tope + paso / 2; t += paso) ticks.push(t);
+      const izq = 10 + Math.max(...ticks.map((t) => o.tk(t).length)) * 6.4, der = 6, arr = 24, abj = 26;
+      const band = (W - izq - der) / datos.length, bw = Math.min(24, band * 0.62);
+      const y = (v) => arr + (H - arr - abj) * (1 - v / tope);
+      const cx = (i) => izq + band * i + band / 2;
+      const cadaX = Math.max(1, Math.ceil((o.anchoEt || 34) / band));
+      let s = '<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" tabindex="0" role="img" aria-label="' + esc(o.aria) + '. Usa las flechas para recorrer los valores.">'
+        + '<defs><pattern id="' + id + 'r" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--tinta-claro)"/><rect width="2.4" height="6" style="fill:var(--tinta)"/></pattern></defs>';
+      ticks.forEach((t) => { s += '<line class="' + (t ? 'gl' : 'base') + '" x1="' + izq + '" x2="' + (W - der) + '" y1="' + y(t) + '" y2="' + y(t) + '"/><text class="tk" x="' + (izq - 8) + '" y="' + (y(t) + 4) + '" text-anchor="end">' + esc(o.tk(t)) + '</text>'; });
+      const marcar = new Set(o.marcar ? o.marcar(datos) : []);
+      datos.forEach((d, i) => {
+        if (d.v != null && d.v > 0) {
+          const x = cx(i) - bw / 2, yt = y(d.v), h = y(0) - yt, r = Math.min(4, h, bw / 2);
+          s += '<path class="b' + (i === act ? ' act' : '') + '" data-i="' + i + '"' + (d.inc ? ' style="fill:url(#' + id + 'r)"' : '') + ' d="M' + x + ',' + y(0) + 'V' + (yt + r) + 'Q' + x + ',' + yt + ' ' + (x + r) + ',' + yt + 'H' + (x + bw - r) + 'Q' + (x + bw) + ',' + yt + ' ' + (x + bw) + ',' + (yt + r) + 'V' + y(0) + 'Z"/>';
+          if (marcar.has(i)) {
+            // la etiqueta no se sale del gráfico: cerca de los bordes se alinea hacia adentro
+            const et = o.tk(d.v), media = et.length * 3.6;
+            const anc = cx(i) + media > W - der ? 'end' : cx(i) - media < izq ? 'start' : 'middle';
+            const tx = anc === 'end' ? W - der : anc === 'start' ? izq : cx(i);
+            s += '<text class="vl" x="' + tx + '" y="' + (yt - 7) + '" text-anchor="' + anc + '">' + esc(et) + '</text>';
+          }
+        }
+        if (i % cadaX === 0 || i === datos.length - 1 && cadaX === 1) s += '<text class="tk" x="' + cx(i) + '" y="' + (H - 7) + '" text-anchor="middle">' + esc(d.etq != null ? d.etq : d.x) + '</text>';
+        s += '<rect class="hit" data-i="' + i + '" x="' + (izq + band * i) + '" y="' + arr + '" width="' + band + '" height="' + (H - arr - abj) + '"/>';
+      });
+      s += '</svg><div class="globo-h" hidden></div><p class="sr" aria-live="polite"></p>';
+      cont.innerHTML = s;
+      const svg = cont.querySelector('svg'), globo = cont.querySelector('.globo-h'), vivo = cont.querySelector('.sr');
+      const mostrar = (i) => {
+        act = i;
+        svg.querySelectorAll('.b').forEach((b) => b.classList.toggle('act', +b.dataset.i === i));
+        const d = datos[i];
+        if (i < 0 || !d) { globo.hidden = true; return; }
+        globo.innerHTML = '<b>' + (d.v == null ? 'sin datos' : esc(o.fv(d.v))) + '</b>' + esc(o.nombre ? o.nombre(d) : d.x) + (d.inc ? '<br>' + esc(d.inc) : '');
+        globo.hidden = false;
+        globo.style.left = Math.min(W - 80, Math.max(80, cx(i))) + 'px';
+        globo.style.top = (d.v != null && d.v > 0 ? y(d.v) : y(0)) + 'px';
+        vivo.textContent = (o.nombre ? o.nombre(d) : d.x) + ': ' + (d.v == null ? 'sin datos' : o.fv(d.v)) + (d.inc ? ' (' + d.inc + ')' : '');
+      };
+      svg.addEventListener('pointermove', (e) => { const h = e.target.closest('[data-i]'); if (h) mostrar(+h.dataset.i); });
+      svg.addEventListener('pointerleave', () => mostrar(-1));
+      svg.addEventListener('focus', () => mostrar(act >= 0 ? act : datos.length - 1));
+      svg.addEventListener('blur', () => mostrar(-1));
+      svg.addEventListener('keydown', (e) => {
+        const k = { ArrowLeft: -1, ArrowRight: 1, Home: -1e3, End: 1e3 }[e.key];
+        if (k == null) return;
+        e.preventDefault();
+        mostrar(Math.max(0, Math.min(datos.length - 1, (act < 0 ? datos.length - 1 : act) + k)));
+      });
+    };
+    GRAFS.set(cont, dibujar);
+    dibujar();
+  }
+  let tRes = null;
+  window.addEventListener('resize', () => {
+    clearTimeout(tRes);
+    tRes = setTimeout(() => GRAFS.forEach((f, c) => { if (!c.isConnected) GRAFS.delete(c); else if (c.offsetParent) f(); }), 150);
+  });
+  const RAYADO = '<svg width="14" height="12" aria-hidden="true"><defs><pattern id="ray-nota" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--tinta-claro)"/><rect width="2.4" height="6" style="fill:var(--tinta)"/></pattern></defs><rect width="14" height="12" rx="2" style="fill:url(#ray-nota)"/></svg>';
+  const plataCorta = (n) => n >= 1e12 ? '$' + (n / 1e12).toLocaleString('es-CL', { maximumFractionDigits: 1 }) + ' bill.' : n >= 1e9 ? '$' + (n / 1e9).toLocaleString('es-CL', { maximumFractionDigits: 1 }) + ' mil MM' : n >= 1e6 ? '$' + (n / 1e6).toLocaleString('es-CL', { maximumFractionDigits: 1 }) + ' MM' : '$' + fmt(n);
+  const cuentaCorta = (n) => n >= 1e6 ? (n / 1e6).toLocaleString('es-CL', { maximumFractionDigits: 1 }) + ' MM' : n >= 1e4 ? (n / 1e3).toLocaleString('es-CL', { maximumFractionDigits: 0 }) + ' mil' : fmt(n);
+  const pct = (x, d) => x == null ? '–' : x.toLocaleString('es-CL', { maximumFractionDigits: d == null ? 0 : d }) + '%';
+  const dec = (x) => x == null ? '–' : x.toLocaleString('es-CL', { maximumFractionDigits: 1 });
+
+  // ---------- 05 veinte años (datos/historia/)
+  let HI = null, hiListo = false, hiSel = 'T', hiMet = 'n', hiPesos = 'hoy';
+  const historia = () => HI ? Promise.resolve(HI) : json('datos/historia/anual.json').then((h) => (HI = h));
+  const factorUF = (a, siempre) => ((siempre || hiPesos === 'hoy') && HI.uf[a]) ? HI.uf[HI.uf_ref] / HI.uf[a] : 1;
+  // año incompleto: el que está en curso y los que tienen meses que la fuente no publicó
+  function incompleto(a) {
+    if (a === +HI.hasta.slice(0, 4) && +HI.hasta.slice(5) < 12) return 'Año en curso: hasta ' + MESES_L[+HI.hasta.slice(5) - 1];
+    const faltan = HI.meses_sin_datos.filter((m) => +m.slice(0, 4) === a);
+    if (faltan.length) return 'Sin ' + faltan.map((m) => MESES_L[+m.slice(5) - 1]).join(' ni ') + ': ChileCompra no publicó ' + (faltan.length === 1 ? 'ese mes' : 'esos meses');
+    return '';
+  }
+  const HMET = {
+    n: { b: 'Licitaciones', t: 'Licitaciones publicadas', v: (f) => f[0], fv: (x) => fmt(x) + ' licitaciones', tk: cuentaCorta, flujo: 1 },
+    adj: { b: 'Monto adjudicado', t: 'Monto adjudicado', v: (f, a) => f[3] * factorUF(a), fv: plata, tk: plataCorta, flujo: 1 },
+    of: { b: 'Ofertas por licitación', t: 'Ofertas por licitación (mediana)', v: (f) => f[4], fv: (x) => dec(x) + ' ofertas', tk: dec },
+    una: { b: 'Una sola oferta', t: 'Licitaciones con una sola oferta', v: (f) => f[6], fv: (x) => pct(x, 1), tk: (x) => pct(x) },
+    des: { b: 'Desiertas', t: 'Licitaciones que quedaron desiertas', v: (f) => f[0] ? f[2] / f[0] * 100 : null, fv: (x) => pct(x, 1), tk: (x) => pct(x) },
+    dias: { b: 'Días en adjudicar', t: 'Días entre el cierre y la adjudicación (mediana)', v: (f) => f[5], fv: (x) => fmt(x) + ' días', tk: fmt },
+    emp: { b: 'Proveedores', t: 'Proveedores distintos que ofertaron', v: (f) => f[7], fv: (x) => fmt(x) + ' proveedores', tk: cuentaCorta, flujo: 1 },
+  };
+  function hiSerie() {
+    if (hiSel === 'T') return HI.total;
+    const v = hiSel.slice(2);
+    const x = hiSel[0] === 'S' ? HI.rubros.find((r) => r.seg === v) : HI.regiones.find((r) => r.region === v);
+    return x ? x.serie : HI.total;
+  }
+  const hiNombre = () => hiSel === 'T' ? 'todo el Estado' : hiSel[0] === 'S' ? 'el rubro ' + (HI.rubros.find((r) => r.seg === hiSel.slice(2)) || {}).nombre : 'la región ' + (hiSel.slice(2) === 'Metropolitana' ? 'Metropolitana' : 'de ' + hiSel.slice(2));
+  function historiaTab() {
+    if (hiListo) return;
+    hiListo = true;
+    $('h-graf').innerHTML = '<p class="cargando">Cargando 20 años de licitaciones…</p>';
+    historia().then(() => {
+      const rubs = HI.rubros.slice().sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+      $('h-sel').innerHTML = '<option value="T">Todo el Estado</option><optgroup label="Un rubro">' + rubs.map((r) => '<option value="S:' + r.seg + '">' + esc(r.nombre) + '</option>').join('') + '</optgroup><optgroup label="Una región">'
+        + REGS.filter((r) => HI.regiones.some((x) => x.region === r)).map((r) => '<option value="R:' + esc(r) + '">' + esc(r) + '</option>').join('') + '</optgroup>';
+      $('h-met').innerHTML = Object.entries(HMET).map(([k, m]) => '<button type="button" class="chip" data-met="' + k + '" aria-pressed="' + (k === hiMet) + '">' + m.b + '</button>').join('');
+      $('h-met').addEventListener('click', (e) => { const b = e.target.closest('[data-met]'); if (!b) return; hiMet = b.dataset.met; $('h-met').querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', c === b)); pintarHistoria(); });
+      $('h-sel').addEventListener('change', () => { hiSel = $('h-sel').value; pintarHistoria(); });
+      document.querySelectorAll('[data-pesos]').forEach((b) => b.addEventListener('click', () => {
+        hiPesos = b.dataset.pesos;
+        document.querySelectorAll('[data-pesos]').forEach((x) => x.setAttribute('aria-pressed', x === b));
+        pintarHistoria();
+      }));
+      $('h-pesos-hoy').textContent = 'Pesos de ' + HI.uf_ref;
+      $('h-rank').addEventListener('click', (e) => { const b = e.target.closest('[data-emp]'); if (b) { verEmpresa(+b.dataset.emp); $('p-empresa').scrollIntoView({ block: 'start' }); } });
+      $('h-csv').addEventListener('click', descargarCSV);
+      $('h-bajada').textContent = 'Todas las licitaciones publicadas en Mercado Público desde ' + MESES_L[+HI.desde.slice(5) - 1] + ' de ' + HI.desde.slice(0, 4) + ' hasta ' + MESES_L[+HI.hasta.slice(5) - 1] + ' de ' + HI.hasta.slice(0, 4) + ': cuántas hubo, cuánto se adjudicó, cuánta competencia tuvieron y quién ganó. Mira el Estado completo, un rubro o una región.';
+      pintarHistoria();
+    }).catch(() => { hiListo = false; $('h-graf').innerHTML = '<p class="vacio">No se pudo cargar la historia. Recarga la página.</p>'; });
+  }
+  function pintarHistoria() {
+    const S = hiSerie(), A = HI.anios, m = HMET[hiMet];
+    const suma = (i, conv) => S.reduce((s, f, j) => s + (f ? (f[i] || 0) * (conv ? factorUF(A[j]) : 1) : 0), 0);
+    const n = suma(0), adj = suma(3, true), des = suma(2);
+    let iu = -1; A.forEach((a, j) => { if (S[j] && !incompleto(a)) iu = j; });
+    const dato = (t, v, c) => '<div class="vl-hoja vl-dato" style="padding:16px' + (c ? ';--c:' + c : '') + '"><p class="t" style="margin:0;font-size:13px;color:var(--texto-2)">' + t + '</p><p class="v num" style="margin:4px 0 0">' + v + '</p></div>';
+    $('h-kpis').innerHTML = dato('Licitaciones desde ' + A[0], fmt(n))
+      + dato('Adjudicado ' + (hiPesos === 'hoy' ? '(pesos de ' + HI.uf_ref + ')' : '(suma en pesos de cada año)'), plata(adj), 'var(--verde)')
+      + dato('Quedaron desiertas', pct(n ? des / n * 100 : null, 1), 'var(--rojo)')
+      + (iu >= 0 ? dato('Con una sola oferta en ' + A[iu], pct(S[iu][6], 1)) : '');
+    $('h-g-t').textContent = m.t + ' por año';
+    $('h-g-sub').textContent = 'En ' + hiNombre() + ', ' + A[0] + ' a ' + A[A.length - 1] + (hiMet === 'adj' ? (hiPesos === 'hoy' ? ', en pesos de ' + HI.uf_ref + ' (ajustados por la UF de cada año)' : ', en pesos de cada año (sin ajustar por inflación)') : '') + '.';
+    const datos = A.map((a, j) => ({ x: a, etq: String(a), v: S[j] ? m.v(S[j], a) : null, inc: incompleto(a) }));
+    barras($('h-graf'), datos, {
+      alto: 280, fv: m.fv, tk: m.tk, aria: m.t + ' por año en ' + hiNombre(),
+      marcar: (d) => { let im = 0, iuc = -1; d.forEach((x, i) => { if ((x.v || 0) > (d[im].v || 0)) im = i; if (x.v != null && !x.inc) iuc = i; }); return [im, iuc]; },
+    });
+    const incs = A.filter((a) => incompleto(a));
+    const ley = hiMet === 'n' && hiSel[0] !== 'S' && A.includes(2025) ? ' La caída de 2025 coincide con la entrada en vigencia de la reforma de la <a href="https://www.bcn.cl/leychile/navegar?idNorma=1198903" target="_blank" rel="noopener">Ley 21.634</a> (12 de diciembre de 2024): las licitaciones de menos de 100 UTM (tipo L1) bajaron de unas 56 mil en 2024 a unas 12 mil en 2025. Desde la reforma, los organismos pueden comprar hasta 100 UTM por Compra Ágil (art. 7 letra d de la Ley 19.886), que no forma parte de estos datos.' : '';
+    $('h-g-nota').innerHTML = (incs.length ? RAYADO + 'Año incompleto: ' + incs.map((a) => a + ' (' + incompleto(a).replace(/^Año en curso: /, '').replace(/: ChileCompra.*$/, '').toLowerCase() + ')').join(' y ') + (m.flujo ? '. No se compara con los demás años.' : '.') : '') + ley;
+    tablaHist(S);
+    // estacionalidad: qué parte de las licitaciones de un año se publica en cada mes (años completos, todo el Estado)
+    const est = $('h-estac-caja');
+    est.hidden = hiSel !== 'T';
+    est.parentElement.classList.toggle('uno', est.hidden);
+    if (!est.hidden) {
+      const tot = {}, porMes = {};
+      HI.meses.forEach(([mm, k]) => { const a = +mm.slice(0, 4); if (incompleto(a)) return; tot[a] = (tot[a] || 0) + k; (porMes[a] = porMes[a] || {})[+mm.slice(5) - 1] = k; });
+      const anios = Object.keys(tot);
+      const prom = MESES_L.map((_, k) => anios.reduce((s, a) => s + (porMes[a][k] || 0) / tot[a], 0) / anios.length * 100);
+      $('h-estac-sub').textContent = 'Qué parte de las licitaciones del año se publica en cada mes (promedio de ' + anios.length + ' años completos, ' + anios[0] + ' a ' + anios[anios.length - 1] + ').';
+      barras($('h-estac'), prom.map((v, k) => ({ x: MESES_L[k], etq: MESES[k], v })), {
+        alto: 220, fv: (x) => pct(x, 1) + ' del año', tk: (x) => pct(x, 1), aria: 'Parte de las licitaciones del año publicada en cada mes', anchoEt: 28,
+        nombre: (d) => d.x.charAt(0).toUpperCase() + d.x.slice(1),
+        marcar: (d) => { let a = 0, b = 0; d.forEach((x, i) => { if (x.v > d[a].v) a = i; if (x.v < d[b].v) b = i; }); return [a, b]; },
+      });
+    }
+    // quién más se ha adjudicado (siempre en pesos de hoy: suma de 20 años)
+    let filas;
+    if (hiSel[0] === 'S') {
+      const r = HI.rubros.find((x) => x.seg === hiSel.slice(2));
+      $('h-rank-t').textContent = 'Quién más se ha adjudicado en este rubro';
+      $('h-rank-sub').textContent = r.nombre + ', desde ' + A[0] + ', en pesos de ' + HI.uf_ref + '. Solo personas jurídicas.';
+      filas = r.top.map((t) => [t[0], t[1], t[2], fmt(t[3]) + ' ' + (t[3] === 1 ? 'licitación ganada' : 'licitaciones ganadas')]);
+    } else {
+      $('h-rank-t').textContent = 'Quién más se ha adjudicado desde ' + A[0];
+      $('h-rank-sub').textContent = 'En todo el Estado' + (hiSel[0] === 'R' ? ' (este ranking no se separa por región)' : '') + ', en pesos de ' + HI.uf_ref + '. Solo personas jurídicas.';
+      filas = HI.ranking.slice(0, 10).map((t) => [t[0], t[1], t[2], fmt(t[4]) + ' ganadas · ' + (t[5] === t[6] ? t[5] : t[5] + '–' + t[6])]);
+    }
+    $('h-rank').innerHTML = filas.length ? filas.map((t, i) => '<div class="top5-f"><span class="pos">' + String(i + 1).padStart(2, '0') + '</span><b>' + esc(t[0]) + '<span class="s" style="font-weight:400">' + t[3] + '</span></b><span class="num m">' + plata(t[2]) + '</span><button type="button" class="chip" data-emp="' + t[1] + '">Ver empresa →</button></div>').join('') : '<p>Sin adjudicaciones a personas jurídicas.</p>';
+  }
+  const H_COLS = ['Año', 'Licitaciones', 'Adjudicadas', 'Desiertas', 'Adjudicado', 'Ofertas por licitación (mediana)', 'Con una sola oferta', 'Días en adjudicar (mediana)', 'Proveedores distintos'];
+  function tablaHist(S) {
+    const A = HI.anios;
+    $('h-tabla').innerHTML = '<table><thead><tr>' + H_COLS.map((c, i) => '<th' + (i ? ' class="n"' : '') + '>' + (i === 4 ? c + (hiPesos === 'hoy' ? ' ($ de ' + HI.uf_ref + ')' : ' ($ de cada año)') : c) + '</th>').join('') + '</tr></thead><tbody>'
+      + A.map((a, j) => { const f = S[j]; if (!f) return ''; return '<tr><td class="num">' + a + (incompleto(a) ? '*' : '') + '</td><td class="n num">' + fmt(f[0]) + '</td><td class="n num">' + fmt(f[1]) + '</td><td class="n num">' + pct(f[0] ? f[2] / f[0] * 100 : null, 1) + '</td><td class="n num">' + plata(f[3] * factorUF(a)) + '</td><td class="n num">' + dec(f[4]) + '</td><td class="n num">' + pct(f[6], 1) + '</td><td class="n num">' + (f[5] == null ? '–' : fmt(f[5])) + '</td><td class="n num">' + fmt(f[7]) + '</td></tr>'; }).join('')
+      + '</tbody></table>';
+  }
+  function descargarCSV() {
+    const S = hiSerie(), A = HI.anios;
+    const filas = [['Año', 'Incompleto', 'Licitaciones', 'Adjudicadas', 'Desiertas', 'Revocadas', 'Adjudicado (pesos de cada año)', 'Adjudicado (pesos de ' + HI.uf_ref + ')', 'Ofertas por licitación (mediana)', 'Con una sola oferta (%)', 'Días en adjudicar (mediana)', 'Proveedores distintos', 'Empresas distintas']];
+    A.forEach((a, j) => { const f = S[j]; if (f) filas.push([a, incompleto(a), f[0], f[1], f[2], f[9], f[3], Math.round(f[3] * factorUF(a, true)), f[4], f[6], f[5], f[7], f[8]]); });
+    const csv = '﻿' + filas.map((r) => r.map((x) => x == null ? '' : typeof x === 'number' ? String(x).replace('.', ',') : '"' + String(x).replace(/"/g, '""') + '"').join(';')).join('\r\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    a.download = 'licitaciones-por-anio-' + norm(hiNombre()).replace(/[^a-z0-9]+/g, '-') + '.csv';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+
+  // historia de una empresa (bloque dentro de su perfil)
+  let ORGH = null;
+  const orgsHist = () => ORGH ? Promise.resolve(ORGH) : json('datos/historia/organismos.json').then((o) => (ORGH = o));
+  const PH = {};
+  const parteHist = (p) => PH[p] || (PH[p] = json('datos/historia/empresas/p' + p + '.json').catch((e) => { delete PH[p]; throw e; }));
+  function bloqueHistEmp(hh) {
+    const desde = hh.a[0][0];
+    let n = 0, g = 0, m = 0;
+    hh.a.forEach(([a, k, gg, mm]) => { n += k; g += gg; m += mm * factorUF(a, true); });
+    const dato = (t, v, c) => '<div class="vl-hoja vl-dato" style="padding:16px' + (c ? ';--c:' + c : '') + '"><p class="t" style="margin:0;font-size:13px;color:var(--texto-2)">' + t + '</p><p class="v num" style="margin:4px 0 0">' + v + '</p></div>';
+    return '<div class="emp-hist"><p class="t-sec">Su historia desde ' + desde + '</p>'
+      + '<div class="kpis">' + dato('Licitaciones en que ofertó', fmt(n)) + dato('Licitaciones ganadas', fmt(g), 'var(--verde)') + dato('Tasa de éxito', pct(n ? g / n * 100 : null)) + dato('Adjudicado (pesos de ' + HI.uf_ref + ')', plata(m)) + '</div>'
+      + '<div class="h-graf"><div class="metricas" id="eh-met" role="group" aria-label="Qué medir"><button type="button" class="chip" data-m="adj" aria-pressed="true">Adjudicado</button><button type="button" class="chip" data-m="n" aria-pressed="false">Licitaciones en que ofertó</button><button type="button" class="chip" data-m="tasa" aria-pressed="false">Tasa de éxito</button></div>'
+      + '<div class="graf" id="eh-graf"></div><p class="h-nota" id="eh-nota"></p></div>'
+      + '<p id="eh-clientes" style="font-size:14.5px;color:var(--texto-2)"></p></div>';
+  }
+  function pintarHistEmp(hh) {
+    const A = HI.anios.filter((a) => a >= hh.a[0][0]);
+    const por = {}; hh.a.forEach((f) => { por[f[0]] = f; });
+    const M = {
+      adj: { v: (f, a) => f ? f[3] * factorUF(a, true) : 0, fv: plata, tk: plataCorta, t: 'Adjudicado por año, en pesos de ' + HI.uf_ref },
+      n: { v: (f) => f ? f[1] : 0, fv: (x) => fmt(x) + ' licitaciones', tk: cuentaCorta, t: 'Licitaciones en que ofertó, por año' },
+      tasa: { v: (f) => f && f[1] ? f[2] / f[1] * 100 : null, fv: (x) => pct(x) + ' ganadas', tk: (x) => pct(x), t: 'Qué parte de sus ofertas ganó, por año' },
+    };
+    const dib = (k) => {
+      const m = M[k];
+      barras($('eh-graf'), A.map((a) => ({ x: a, etq: String(a), v: m.v(por[a], a), inc: incompleto(a) })), {
+        alto: 220, fv: m.fv, tk: m.tk, aria: m.t,
+        marcar: (d) => { let im = 0; d.forEach((x, i) => { if ((x.v || 0) > (d[im].v || 0)) im = i; }); return [im]; },
+      });
+      const incs = A.filter((a) => incompleto(a));
+      $('eh-nota').innerHTML = m.t + '.' + (incs.length ? ' ' + RAYADO + 'Año incompleto: ' + incs.join(' y ') + '.' : '');
+    };
+    $('eh-met').addEventListener('click', (e) => { const b = e.target.closest('[data-m]'); if (!b) return; $('eh-met').querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', c === b)); dib(b.dataset.m); });
+    dib('adj');
+    const rub = (hh.r || []).filter((r) => SEG[r[0]]).map((r) => esc(SEG[r[0]]));
+    orgsHist().then((O) => {
+      const cli = (hh.c || []).map(([c, mm]) => O[c] ? esc(O[c].n) + ' (' + plata(mm) + ')' : null).filter(Boolean);
+      $('eh-clientes').innerHTML = (cli.length ? '<b style="color:var(--texto)">Sus principales clientes desde ' + hh.a[0][0] + ':</b> ' + cli.join(' · ') + '.' : '') + (rub.length ? ' <b style="color:var(--texto)">Donde más gana:</b> ' + rub.join(' · ') + '.' : '');
+    }).catch(() => { $('eh-clientes').innerHTML = rub.length ? '<b style="color:var(--texto)">Donde más gana:</b> ' + rub.join(' · ') + '.' : ''; });
+  }
+
+  function notas() {
+    const ab = A.lic.length, conF = A.lic.filter((l) => l.f).length, est = A.lic.filter((l) => l.se).length;
+    $('notas').innerHTML = [
+      'Licitaciones abiertas: se leen del <a href="https://www.mercadopublico.cl/Home/BusquedaLicitacion" target="_blank" rel="noopener">buscador público de Mercado Público</a> el ' + fechaCorta(A.generado) + ' (' + fmt(ab) + ' en estado "publicada y disponible para ofertar"' + (A.vencidas ? '; omitimos otras ' + fmt(A.vencidas) + ' que el buscador sigue mostrando como publicadas aunque su plazo ya venció' : '') + '). De ' + fmt(conF) + ' ya leímos la ficha completa (productos, criterios y garantías); el resto se completa en las próximas actualizaciones. Antes de ofertar, revisa siempre la ficha oficial: el organismo puede modificar plazos y bases.',
+      'Rubro: sale del código de producto ONU de la ficha. Cuando aún no leemos la ficha, se estima a partir del nombre de la licitación con un modelo entrenado con las ' + fmt(R.total.n) + ' licitaciones de los últimos 12 meses, y se marca como "estimado" (' + fmt(est) + ' casos).',
+      'Temas legales: no dependen del rubro, que es demasiado amplio ("Servicios profesionales" mezcla asesorías jurídicas con personal temporal, servicios administrativos y consultorías de gestión). Cada tema busca frases específicas en el nombre de la licitación (por ejemplo "asesoría jurídica", "estudio de títulos" o "Ley 21.719") y, en algunos temas, en su descripción solo cuando el nombre es de una asesoría, consultoría o capacitación. Antes se descarta el texto de trámite de las bases, como "personas naturales o jurídicas" o "representante legal", que hacía pasar por legal un convenio de laboratorio dental. Revisamos las reglas a mano contra las ' + fmt(82791) + ' licitaciones publicadas entre enero y noviembre de 2026; aun así, algún caso puede quedar fuera o colarse. Cada tarjeta muestra hasta dos temas. En "Licitaciones pasadas" se aplican las mismas reglas a los últimos 12 meses (solo licitaciones ya cerradas).',
+      'Ofertas y adjudicaciones: <a href="https://datos-abiertos.chilecompra.cl/descargas" target="_blank" rel="noopener">datos abiertos de ChileCompra</a> (descarga masiva de licitaciones), ' + R.meses.length + ' meses por fecha de publicación. Una licitación aparece en el mes en que se publicó; las de los meses recientes pueden estar aún en evaluación. Se descartaron ' + fmt(R.filas_descartadas) + ' filas mal formadas del archivo original.',
+      '20 años de compras: la misma fuente, todos los meses desde enero de 2007. ChileCompra no publicó abril de 2014 (su archivo de ese mes trae una copia de marzo), por eso 2014 aparece incompleto. Cuando una licitación se readjudicó, se cuenta solo la nueva (código R1…) y no la original, porque trae las mismas ofertas; las filas de oferta repetidas en la fuente se cuentan una vez. "Pesos de hoy": el monto de cada año se lleva a pesos del último año con el valor promedio de la UF de ese año, según las <a href="https://www.sii.cl/valores_y_fechas/uf/uf' + new Date().getFullYear() + '.htm" target="_blank" rel="noopener">tablas de la UF del Servicio de Impuestos Internos</a>.',
+      'Montos: MM es millones de pesos y "mil MM" son miles de millones ($1 mil MM = $1.000.000.000), la abreviatura usual en Chile. Las sumas y medianas consideran solo ofertas en pesos. La fuente trae errores de digitación evidentes (por ejemplo, un notebook adjudicado en $161 mil millones), así que aplicamos cuatro controles y, si alguno falla, el monto queda "s/i" y no se suma: (1) lo adjudicado a una empresa no puede superar lo que ofertó; (2) lo adjudicado en una licitación no puede superar 100 veces el monto estimado por el organismo (cuando el estimado es de $1 millón o más: muchos organismos anotan $1 al no publicarlo); (3) una licitación de tipo L1 (menos de 100 UTM) o LE (menos de 1.000 UTM) no puede adjudicarse en más de 100 veces ese tope; (4) en cada línea de producto, el precio unitario ganador no puede superar 50 veces la mediana de los precios ofertados a esa línea (si hay 3 o más). En los últimos 12 meses esto dejó sin monto ' + fmt(R.montos_sospechosos || 0) + ' licitaciones. Las ofertas de $1 (o de unos pocos pesos) se muestran como "monto simbólico": la plataforma exige anotar un precio y, cuando el precio real va en un documento adjunto a la oferta (es habitual en convenios de suministro y concesiones), se suele anotar $1. En los últimos 2 años hay más de 13 mil líneas ganadas a $1 y menos de 100 a $2. Esas ofertas no se suman como adjudicado (quedan "s/i") ni entran a las referencias de "¿Cuánto ofertar?". El monto estimado solo se usa si el organismo lo publicó, y puede incluir IVA aunque las ofertas no.',
+      '¿Cuánto ofertar?: en cada licitación abierta con monto publicado comparamos con las licitaciones adjudicadas de los últimos 3 años del mismo organismo y rubro (si hay 20 o más), o del mismo rubro y tipo, o del mismo rubro (30 o más), y mostramos en qué porcentaje de su monto estimado se adjudicaron. La caja reúne la mitad central de los casos, los bigotes a 8 de cada 10 y la raya, el caso del medio. Los precios unitarios salen de líneas adjudicadas en los últimos 2 años con el mismo código de producto, la misma unidad y una descripción parecida; no se usan líneas "Global" (un paquete completo con un solo precio). Es información histórica, no una recomendación de precio.',
+      'Privacidad: las ofertas de personas naturales y de empresas individuales (EIRL) cuentan en los totales, pero se muestran como "Persona natural", sin nombre ni RUT. Tampoco publicamos los nombres ni correos de funcionarios que aparecen en las fichas.',
+      'Esta página es informativa y no constituye asesoría legal. No es un sitio de ChileCompra: para ofertar debes ingresar a Mercado Público.'
+    ].map((x) => '<li>' + x + '</li>').join('');
+  }
+})();
+</script>
+<!-- MENÚ MÓVIL -->
+<div class="mm-hoja" id="mm-hoja" role="dialog" aria-modal="true" aria-label="Menú de Vértice Legal" hidden>
+  <div class="mm-cab">
+    <a class="mm-logo" href="/">§ Vértice <span>|</span> Legal</a>
+    <button type="button" class="mm-cerrar" id="mm-cerrar" aria-label="Cerrar el menú"></button>
+  </div>
+  <nav class="mm-cuerpo" aria-label="Menú principal">
+    <p class="mm-t">El estudio</p>
+    <ul class="mm-lista mm-principal">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/#nosotros">Nosotras</a></li>
+      <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+      <li><a href="/#equipo">Equipo</a></li>
+      <li><a href="/#blog">Blog</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
+    </ul>
+    <p class="mm-t">Herramientas gratuitas</p>
+    <ul class="mm-lista mm-herr">
+      <li><a href="/mpd/"><span>01</span>Autodiagnóstico MPD (Ley 20.393)</a></li>
+      <li><a href="/estadisticas-delictuales/"><span>02</span>Estadísticas delictuales de Chile</a></li>
+      <li><a href="/calendario-regulatorio/"><span>03</span>Calendario regulatorio de compliance</a></li>
+      <li><a href="/datos-personales-chile/"><span>04</span>Datos personales en Chile</a></li>
+      <li><a href="/proteccion-de-datos/"><span>05</span>Multas por protección de datos</a></li>
+      <li><a href="/ciberseguridad/"><span>06</span>¿Eres operador de importancia vital?</a></li>
+      <li><a href="/proveedores-del-estado/"><span>07</span>¿Puedes venderle al Estado?</a></li>
+      <li><a href="/mercado-publico/"><span>08</span>Licitaciones abiertas del Estado</a></li>
+      <li><a href="/multas-empresas-chile/"><span>09</span>Multas a empresas en Chile</a></li>
+      <li><a href="/ley-karin/"><span>10</span>Ley Karin en cifras</a></li>
+    </ul>
+    <a class="mm-cta" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    <p class="mm-pie">o escríbenos al <a href="https://wa.me/56989029993" target="_blank" rel="noopener">+56 9 8902 9993</a></p>
+  </nav>
+</div>
+<script>
+(function () {
+  var hoja = document.getElementById('mm-hoja');
+  if (!hoja || hoja.dataset.listo) return;
+  hoja.dataset.listo = '1';
+  var cerrar = document.getElementById('mm-cerrar');
+  var raiz = document.documentElement;
+  var origen = null;
+  var lineas = '<span class="mm-lineas" aria-hidden="true"><i></i><i></i><i></i></span>';
+  var botones = [];
+
+  // 1) Portada y fichas del equipo: el ícono existente se reemplaza por un botón real (sin el menú antiguo)
+  document.querySelectorAll('.navbar .menu-toggle').forEach(function (viejo) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'menu-toggle mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas;
+    viejo.parentNode.replaceChild(b, viejo);
+    botones.push(b);
+  });
+  // 2) Páginas de herramientas: botón "Menú" junto al logo (visible solo en celular)
+  var cab = document.querySelector('.top .wrap');
+  if (cab && !document.querySelector('.top .menu a.link')) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas + '<span>Menú</span>';
+    cab.appendChild(b);
+    cab.closest('.top').classList.add('mm-top');
+    botones.push(b);
+  }
+
+  // Página actual
+  var aqui = location.pathname.replace(/index\.html$/, '');
+  hoja.querySelectorAll('.mm-herr a').forEach(function (a) {
+    if (a.getAttribute('href') === aqui) a.setAttribute('aria-current', 'page');
+  });
+  // En la portada los enlaces internos no recargan la página
+  if (aqui === '/') {
+    hoja.querySelectorAll('.mm-principal a[href^="/#"]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href').slice(1)); });
+  }
+
+  function abrir(b) {
+    origen = b;
+    hoja.hidden = false;
+    raiz.classList.add('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'true'); });
+    requestAnimationFrame(function () { hoja.classList.add('abierta'); cerrar.focus(); });
+  }
+  function ocultar(devolverFoco) {
+    if (hoja.hidden) return;
+    hoja.classList.remove('abierta');
+    raiz.classList.remove('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+    setTimeout(function () { if (!hoja.classList.contains('abierta')) hoja.hidden = true; }, 260);
+    if (devolverFoco && origen) origen.focus();
+  }
+  botones.forEach(function (b) {
+    b.setAttribute('aria-controls', 'mm-hoja');
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () { abrir(b); });
+  });
+  cerrar.addEventListener('click', function () { ocultar(true); });
+  hoja.addEventListener('click', function (e) { if (e.target.closest('a')) ocultar(false); });
+  document.addEventListener('keydown', function (e) {
+    if (hoja.hidden) return;
+    if (e.key === 'Escape') { ocultar(true); return; }
+    if (e.key === 'Tab') {
+      var f = hoja.querySelectorAll('a[href],button');
+      var primero = f[0], ultimo = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === primero) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
+    }
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1190) ocultar(false); });
+})();
+</script>
+<!-- /MENÚ MÓVIL -->
+<!-- PIE COMÚN -->
+<footer class="pie">
+  <div class="pie-wrap">
+    <div class="pie-marca">
+      <a class="pie-logo" href="/">§ Vértice <i>|</i> Legal</a>
+      <p>Estudio jurídico boutique especializado en protección de datos personales y compliance. Acompañamos a directorios y empresas en la gestión de sus riesgos más críticos.</p>
+      <a class="pie-red" href="https://www.linkedin.com/company/v%C3%A9rtice-legal/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    </div>
+    <nav class="pie-col" aria-label="El estudio">
+      <p class="pie-t">El estudio</p>
+      <ul>
+        <li><a href="/#nosotros">Nosotras</a></li>
+        <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+        <li><a href="/#equipo">Equipo</a></li>
+        <li><a href="/#blog">Blog</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <nav class="pie-col" aria-label="Herramientas gratuitas">
+      <p class="pie-t">Herramientas gratuitas</p>
+      <ul>
+        <li><a href="/mpd/">Autodiagnóstico MPD (Ley 20.393)</a></li>
+        <li><a href="/estadisticas-delictuales/">Estadísticas delictuales de Chile</a></li>
+        <li><a href="/calendario-regulatorio/">Calendario regulatorio de compliance</a></li>
+        <li><a href="/datos-personales-chile/">Datos personales en Chile</a></li>
+        <li><a href="/proteccion-de-datos/">Multas por protección de datos</a></li>
+        <li><a href="/ciberseguridad/">¿Eres operador de importancia vital?</a></li>
+        <li><a href="/proveedores-del-estado/">¿Puedes venderle al Estado?</a></li>
+        <li><a href="/mercado-publico/">Licitaciones abiertas del Estado</a></li>
+        <li><a href="/multas-empresas-chile/">Multas a empresas en Chile</a></li>
+        <li><a href="/ley-karin/">Ley Karin en cifras</a></li>
+      </ul>
+    </nav>
+    <div class="pie-col">
+      <p class="pie-t">Contacto</p>
+      <address>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Apoquindo%207935%2C%20Las%20Condes" target="_blank" rel="noopener">Av. Apoquindo N° 7935, oficina B 718<br>Las Condes, Santiago, Chile</a></li>
+          <li><a href="tel:+56989029993">+56 9 8902 9993</a></li>
+          <li><a href="mailto:contacto@verticelegal.cl">contacto@verticelegal.cl</a></li>
+          <li><a href="https://wa.me/56989029993" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener">Agendar reunión</a></li>
+        </ul>
+      </address>
+    </div>
+  </div>
+  <div class="pie-legal">
+    <p>© 2026 Vértice Legal</p>
+    <nav aria-label="Información legal">
+      <a href="/aviso-legal/">Aviso legal</a>
+      <a href="/privacidad/">Política de privacidad</a>
+      <a href="/privacidad/#cookies">Cookies</a>
+    </nav>
+    <p>Sitio creado por 3Dimension Solutions SpA</p>
+  </div>
+</footer>
+<!-- /PIE COMÚN -->
+</body>
+</html>
