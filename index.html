@@ -1209,6 +1209,12 @@
       font-weight: normal;
     }
 
+    .contacto-fila {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 2.5rem;
+    }
+
     .social-links-contact {
       margin-top: 0.5rem;
       /* Reducido */
@@ -2275,7 +2281,10 @@ html.mm-bloqueo,html.mm-bloqueo body{overflow:hidden}
 
         <!-- Columna Derecha: Info + Mapa -->
         <div class="contact-info-new">
-          <p><strong>Teléfono</strong> <a href="tel:+56989029993">+56 9 890 29 993</a></p>
+          <div class="contacto-fila">
+            <p><strong>Teléfono</strong> <a href="tel:+56989029993">+56 9 890 29 993</a></p>
+            <p><strong>Correo</strong> <a href="mailto:contacto@verticelegal.cl">contacto@verticelegal.cl</a></p>
+          </div>
           <p><strong>Dirección</strong> <a
               href="https://www.google.com/maps/search/Avenida+Apoquindo+7935,+Las+Condes,+Santiago,+Chile"
               target="_blank">Av. Apoquindo N° 7935 oficina B 718<br>Las Condes, Santiago, Chile</a></p>
