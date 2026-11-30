@@ -391,6 +391,57 @@
  ]
 }
 </script>
+<style id="menu-movil">
+/* Menú móvil común de verticelegal.cl (se edita en sitio-comun/menu-movil.css y se aplica con aplicar_pie.py) */
+.mm-boton{align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 12px;margin:0;border:1px solid #D3DFDA;border-radius:2px;background:#fff;color:#0E4D40;font:600 12px/1 'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-boton:focus-visible,.mm-cerrar:focus-visible{outline:2px solid #A88449;outline-offset:2px}
+.mm-lineas{position:relative;display:block;width:20px;height:14px}
+.mm-lineas i{position:absolute;left:0;width:100%;height:1.6px;background:currentColor;transition:transform .25s,opacity .2s}
+.mm-lineas i:nth-child(1){top:0}.mm-lineas i:nth-child(2){top:6px;width:70%}.mm-lineas i:nth-child(3){top:12px}
+/* páginas de herramientas: en celular, logo + "Agendar" + botón de menú en una sola línea */
+.top .mm-boton{display:none}
+@media (max-width:560px){
+  .top.mm-top .wrap{gap:8px;flex-wrap:nowrap}
+  .top.mm-top .menu{margin-left:auto;flex-wrap:nowrap}
+  .top.mm-top .menu a.btn{padding:10px 14px;font-size:0;white-space:nowrap}
+  .top.mm-top .menu a.btn::after{content:"Agendar";font-size:15px}
+  .top .mm-boton{display:inline-flex;flex:none;padding:0}
+  .top .mm-boton > span:not(.mm-lineas){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+}
+/* portada y fichas del equipo: el ícono de tres líneas existente pasa a ser el botón del menú */
+.menu-toggle.mm-boton{border:0;background:transparent;padding:0;min-width:44px}
+.menu-toggle.mm-boton .mm-lineas{width:24px;height:16px;margin:0 auto}
+.menu-toggle.mm-boton .mm-lineas i:nth-child(2){top:7px}.menu-toggle.mm-boton .mm-lineas i:nth-child(3){top:14px}
+
+.mm-hoja{position:fixed;inset:0;z-index:3000;display:flex;flex-direction:column;background:#0A2F28;color:#fff;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.mm-hoja.abierta{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+.mm-hoja::before{content:"";position:fixed;inset:10px;border:1px solid rgba(217,192,143,.22);pointer-events:none}
+.mm-cab{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 8px 26px}
+.mm-logo{font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:26px;font-weight:700;color:#fff;text-decoration:none}
+.mm-logo span{color:#D9C08F}
+.mm-cerrar{position:relative;width:44px;height:44px;border:1px solid rgba(217,192,143,.45);border-radius:2px;background:transparent;color:#D9C08F;cursor:pointer}
+.mm-cerrar::before,.mm-cerrar::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:1.6px;background:currentColor;transform:rotate(45deg)}
+.mm-cerrar::after{transform:rotate(-45deg)}
+.mm-cuerpo{padding:8px 30px 34px}
+.mm-t{margin:18px 0 6px;font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#D9C08F}
+.mm-lista{list-style:none;margin:0;padding:0}
+.mm-principal a{display:flex;align-items:baseline;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(217,192,143,.16);font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:27px;font-weight:700;line-height:1.15;color:#fff;text-decoration:none}
+.mm-principal a::after{content:"\2192";font-family:'Outfit',system-ui,sans-serif;font-size:15px;color:rgba(217,192,143,.7)}
+.mm-herr a{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15.5px;font-weight:500;line-height:1.35;color:#E4EEEA;text-decoration:none}
+.mm-herr a span{flex:none;width:22px;font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:18px;font-weight:700;color:#D9C08F;font-variant-numeric:lining-nums}
+.mm-lista a[aria-current="page"]{color:#D9C08F}
+.mm-lista a[aria-current="page"]::after{content:"Estás aquí";font-family:'Outfit',system-ui,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D9C08F;margin-left:auto}
+.mm-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;padding:15px 20px;border:1px solid #D9C08F;border-radius:2px;background:#D9C08F;color:#0A2F28;font-size:13.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.mm-cta::after{content:"\2192";font-size:16px}
+.mm-pie{margin:18px 0 0;font-size:13px;color:#9DB8AF}
+.mm-pie a{color:#E4EEEA}
+html.mm-bloqueo,html.mm-bloqueo body{overflow:hidden}
+@media (prefers-reduced-motion:reduce){ .mm-hoja,.mm-hoja.abierta{transition:none;transform:none} }
+@media (min-width:1191px){ .mm-hoja{display:none} }
+.mm-hoja[hidden]{display:none}
+/* el desplegable antiguo de la portada y del equipo queda reemplazado por esta hoja */
+.navbar .nav-links.show{display:none!important}
+</style>
 </head>
 
 <body>
@@ -516,6 +567,119 @@
       "retina_detect": true
     });
   </script>
+<!-- MENÚ MÓVIL -->
+<div class="mm-hoja" id="mm-hoja" role="dialog" aria-modal="true" aria-label="Menú de Vértice Legal" hidden>
+  <div class="mm-cab">
+    <a class="mm-logo" href="/">§ Vértice <span>|</span> Legal</a>
+    <button type="button" class="mm-cerrar" id="mm-cerrar" aria-label="Cerrar el menú"></button>
+  </div>
+  <nav class="mm-cuerpo" aria-label="Menú principal">
+    <p class="mm-t">El estudio</p>
+    <ul class="mm-lista mm-principal">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/#nosotros">Nosotras</a></li>
+      <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+      <li><a href="/#equipo">Equipo</a></li>
+      <li><a href="/#blog">Blog</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
+    </ul>
+    <p class="mm-t">Herramientas gratuitas</p>
+    <ul class="mm-lista mm-herr">
+      <li><a href="/mpd/"><span>01</span>Autodiagnóstico MPD (Ley 20.393)</a></li>
+      <li><a href="/estadisticas-delictuales/"><span>02</span>Estadísticas delictuales de Chile</a></li>
+      <li><a href="/calendario-regulatorio/"><span>03</span>Calendario regulatorio de compliance</a></li>
+      <li><a href="/datos-personales-chile/"><span>04</span>Datos personales en Chile</a></li>
+      <li><a href="/proteccion-de-datos/"><span>05</span>Multas por protección de datos</a></li>
+      <li><a href="/ciberseguridad/"><span>06</span>¿Eres operador de importancia vital?</a></li>
+      <li><a href="/proveedores-del-estado/"><span>07</span>¿Puedes venderle al Estado?</a></li>
+      <li><a href="/mercado-publico/"><span>08</span>Licitaciones abiertas del Estado</a></li>
+      <li><a href="/multas-empresas-chile/"><span>09</span>Multas a empresas en Chile</a></li>
+      <li><a href="/ley-karin/"><span>10</span>Ley Karin en cifras</a></li>
+    </ul>
+    <a class="mm-cta" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    <p class="mm-pie">o escríbenos al <a href="https://wa.me/56989029993" target="_blank" rel="noopener">+56 9 8902 9993</a></p>
+  </nav>
+</div>
+<script>
+(function () {
+  var hoja = document.getElementById('mm-hoja');
+  if (!hoja || hoja.dataset.listo) return;
+  hoja.dataset.listo = '1';
+  var cerrar = document.getElementById('mm-cerrar');
+  var raiz = document.documentElement;
+  var origen = null;
+  var lineas = '<span class="mm-lineas" aria-hidden="true"><i></i><i></i><i></i></span>';
+  var botones = [];
+
+  // 1) Portada y fichas del equipo: el ícono existente se reemplaza por un botón real (sin el menú antiguo)
+  document.querySelectorAll('.navbar .menu-toggle').forEach(function (viejo) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'menu-toggle mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas;
+    viejo.parentNode.replaceChild(b, viejo);
+    botones.push(b);
+  });
+  // 2) Páginas de herramientas: botón "Menú" junto al logo (visible solo en celular)
+  var cab = document.querySelector('.top .wrap');
+  if (cab && !document.querySelector('.top .menu a.link')) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas + '<span>Menú</span>';
+    cab.appendChild(b);
+    cab.closest('.top').classList.add('mm-top');
+    botones.push(b);
+  }
+
+  // Página actual
+  var aqui = location.pathname.replace(/index\.html$/, '');
+  hoja.querySelectorAll('.mm-herr a').forEach(function (a) {
+    if (a.getAttribute('href') === aqui) a.setAttribute('aria-current', 'page');
+  });
+  // En la portada los enlaces internos no recargan la página
+  if (aqui === '/') {
+    hoja.querySelectorAll('.mm-principal a[href^="/#"]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href').slice(1)); });
+  }
+
+  function abrir(b) {
+    origen = b;
+    hoja.hidden = false;
+    raiz.classList.add('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'true'); });
+    requestAnimationFrame(function () { hoja.classList.add('abierta'); cerrar.focus(); });
+  }
+  function ocultar(devolverFoco) {
+    if (hoja.hidden) return;
+    hoja.classList.remove('abierta');
+    raiz.classList.remove('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+    setTimeout(function () { if (!hoja.classList.contains('abierta')) hoja.hidden = true; }, 260);
+    if (devolverFoco && origen) origen.focus();
+  }
+  botones.forEach(function (b) {
+    b.setAttribute('aria-controls', 'mm-hoja');
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () { abrir(b); });
+  });
+  cerrar.addEventListener('click', function () { ocultar(true); });
+  hoja.addEventListener('click', function (e) { if (e.target.closest('a')) ocultar(false); });
+  document.addEventListener('keydown', function (e) {
+    if (hoja.hidden) return;
+    if (e.key === 'Escape') { ocultar(true); return; }
+    if (e.key === 'Tab') {
+      var f = hoja.querySelectorAll('a[href],button');
+      var primero = f[0], ultimo = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === primero) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
+    }
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1190) ocultar(false); });
+})();
+</script>
+<!-- /MENÚ MÓVIL -->
 <!-- PIE COMÚN -->
 <footer class="pie">
   <div class="pie-wrap">
@@ -538,8 +702,15 @@
       <p class="pie-t">Herramientas gratuitas</p>
       <ul>
         <li><a href="/mpd/">Autodiagnóstico MPD (Ley 20.393)</a></li>
-        <li><a href="/proteccion-de-datos/">Multas por protección de datos</a></li>
         <li><a href="/estadisticas-delictuales/">Estadísticas delictuales de Chile</a></li>
+        <li><a href="/calendario-regulatorio/">Calendario regulatorio de compliance</a></li>
+        <li><a href="/datos-personales-chile/">Datos personales en Chile</a></li>
+        <li><a href="/proteccion-de-datos/">Multas por protección de datos</a></li>
+        <li><a href="/ciberseguridad/">¿Eres operador de importancia vital?</a></li>
+        <li><a href="/proveedores-del-estado/">¿Puedes venderle al Estado?</a></li>
+        <li><a href="/mercado-publico/">Licitaciones abiertas del Estado</a></li>
+        <li><a href="/multas-empresas-chile/">Multas a empresas en Chile</a></li>
+        <li><a href="/ley-karin/">Ley Karin en cifras</a></li>
       </ul>
     </nav>
     <div class="pie-col">
@@ -548,7 +719,7 @@
         <ul>
           <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Apoquindo%207935%2C%20Las%20Condes" target="_blank" rel="noopener">Av. Apoquindo N° 7935, oficina B 718<br>Las Condes, Santiago, Chile</a></li>
           <li><a href="tel:+56989029993">+56 9 8902 9993</a></li>
-          <li><a href="mailto:pilarcarrasco@proyectae.cl">pilarcarrasco@proyectae.cl</a></li>
+          <li><a href="mailto:contacto@verticelegal.cl">contacto@verticelegal.cl</a></li>
           <li><a href="https://wa.me/56989029993" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener">Agendar reunión</a></li>
         </ul>
       </address>

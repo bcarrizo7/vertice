@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<title>¿Puedes venderle al Estado? Requisitos y programa de integridad | Vértice Legal</title>
+<meta name="description" content="El Estado compró más de US$ 21 mil millones en Mercado Público. Revisa si tu empresa cumple los requisitos para venderle: registro de proveedores, inhabilidades y el programa de integridad que exige el reglamento de compras públicas (DS 661), con cada artículo de la ley.">
+<meta property="og:title" content="¿Puedes venderle al Estado? | Vértice Legal">
+<meta property="og:description" content="Cifras oficiales de ChileCompra y un checklist de requisitos para proveedores del Estado: registro, inhabilidades y programa de integridad, con cada artículo de la ley.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://verticelegal.cl/proveedores-del-estado/">
+<meta property="og:image" content="https://verticelegal.cl/proveedores-del-estado/imagen-compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://verticelegal.cl/proveedores-del-estado/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#0E4D40; --verde-osc:#0A3B31; --verde-claro:#E7F0EC; --borde:#D3DFDA; --borde-2:#B8C9C3;
+    --fondo:#F7F9F8; --texto:#13211D; --texto-2:#44544F; --apagado:#6B7A75;
+    --oro:#A88449; --oro-claro:#D9C08F; --crema:#FBF6EC; --grilla:#E6EDEA; --rojo:#8A3B2E;
+    --cafe:#4A3A1E; --cafe-osc:#33280F;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--fondo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.5}
+  a{color:var(--verde)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  button,select,input{font-family:var(--sans);font-size:15px}
+  :focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+  .num{font-variant-numeric:tabular-nums}
+
+  .top{background:#fff;border-bottom:1px solid var(--borde)}
+  .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
+  .logo b{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1}
+  .logo span{font-family:var(--serif);font-size:25px;font-weight:600}
+  .logo i{font-style:normal;color:var(--oro)}
+  .menu{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+  .menu a{text-decoration:none;color:var(--texto-2);font-size:16px}
+  .menu a.btn{background:var(--verde);color:#fff;padding:10px 18px;border-radius:6px;font-weight:500}
+  .menu a.btn:hover{background:var(--verde-osc)}
+
+  .portada{background:var(--cafe-osc);color:#fff;padding:40px 0 34px;position:relative;overflow:hidden}
+  .portada::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;border:34px solid rgba(217,192,143,.14)}
+  .portada .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+  .eyebrow{margin:0 0 10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  h1{margin:0 0 12px;font-family:var(--serif);font-size:50px;line-height:1.02;font-weight:600}
+  .portada p.sub{margin:0 0 18px;color:#EDE3CF;font-size:18px;max-width:640px}
+  .portada .ir{display:inline-block;background:var(--oro);color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:12px 18px}
+  .botones-hero{display:flex;flex-wrap:wrap;gap:10px}
+  .portada .ir2{background:transparent;border:1px solid var(--oro-claro);color:#fff}
+  .portada .ir2:hover{background:rgba(217,192,143,.15)}
+  .mp-aviso{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:center;background:#14344A;color:#fff;padding:22px 26px;margin:4px 0 22px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}
+  .mp-aviso::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--oro-claro) calc(50% + .6px))}
+  .mp-aviso .et{margin:0 0 4px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .mp-aviso h2{margin:0 0 6px;font-family:var(--serif);font-size:30px;line-height:1.05;font-weight:700}
+  .mp-aviso p{margin:0;color:#D4E0E8;font-size:15.5px;max-width:760px}
+  .mp-aviso a{display:inline-flex;align-items:center;gap:10px;background:var(--oro-claro);color:#0D2536;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:14px 20px;border-radius:2px;white-space:nowrap}
+  @media (max-width:760px){ .mp-aviso{grid-template-columns:1fr} }
+  .golpe{display:grid;gap:12px}
+  .golpe div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px 20px}
+  .golpe b{display:block;font-size:40px;line-height:1;font-weight:600}
+  .golpe span{font-size:15px;color:#EDE3CF}
+
+  .fuente-hero{margin:14px 0 0;font-size:13px;color:#C9D3CF}
+  .fuente-hero a{color:var(--oro-claro);text-decoration:underline;text-underline-offset:2px}
+  .fuente-hero a:hover{color:#fff}
+  main{padding:26px 0 40px}
+  .titulo-sec{margin:34px 0 6px;font-family:var(--serif);font-size:36px;line-height:1.1;font-weight:600}
+  .bajada-sec{margin:0 0 16px;color:var(--texto-2);max-width:840px}
+  .dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+  .tarjeta{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:18px;margin-bottom:22px;min-width:0}
+  .tarjeta h2{margin:0;font-size:20px;font-weight:600;line-height:1.3}
+  .bajada{margin:4px 0 14px;font-size:14px;color:var(--apagado)}
+  .barras{display:flex;flex-direction:column;gap:9px}
+  .barra-h .et{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+  .barra-h .et span:last-child{color:var(--texto-2);white-space:nowrap}
+  .barra-h .pista{height:10px;background:var(--grilla);border-radius:6px;overflow:hidden;margin-top:3px}
+  .barra-h .pista i{display:block;height:100%;background:var(--oro);border-radius:6px}
+
+  .alerta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;align-items:center;background:#F5E6E2;border:1px solid #E8CFC8;border-radius:12px;padding:18px 20px;margin:4px 0 22px}
+  .alerta b.g{font-size:34px;line-height:1;color:var(--rojo)}
+  .alerta p{margin:0;font-size:15.5px}
+  .ley{font-size:13px;color:var(--verde);text-decoration:underline;text-underline-offset:2px}
+  .ley:hover{color:var(--oro)}
+
+  .check{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
+  .resultado{position:sticky;top:14px;background:var(--cafe-osc);color:#fff;border-radius:12px;padding:20px}
+  .resultado .et{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .resultado .v{margin:6px 0 2px;font-size:44px;font-weight:600;line-height:1}
+  .resultado .n{margin:0 0 12px;color:#EDE3CF;font-size:15px}
+  .medidor{height:10px;background:rgba(255,255,255,.15);border-radius:6px;overflow:hidden;margin-bottom:12px}
+  .medidor i{display:block;height:100%;background:var(--oro);transition:width .3s}
+  .resultado ul{margin:0 0 12px;padding-left:18px;font-size:14px;color:#EDE3CF}
+  .resultado a.cta{display:block;text-align:center;background:var(--oro);color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:12px}
+  .resultado .priv{margin:10px 0 0;font-size:12px;color:#C9BC9F}
+  .resultado button{background:none;border:0;color:var(--oro-claro);text-decoration:underline;cursor:pointer;font-size:13px;padding:0}
+
+  .aviso-leg{background:var(--crema);border:1px solid #EADFC8;border-radius:10px;padding:14px 16px;margin:0 0 16px;font-size:14.5px;color:var(--texto-2)}
+  .aviso-leg b{color:var(--texto)}
+  .herr{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:10px}
+  .herr input[type=search]{flex:1 1 300px;height:44px;border:1px solid var(--borde-2);border-radius:8px;padding:0 12px;font-size:15.5px}
+  .solo2{font-size:14.5px;color:var(--texto-2);display:flex;gap:6px;align-items:center;cursor:pointer}
+  .tabla-cont{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th{text-align:left;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--apagado);font-weight:600;border-bottom:1px solid var(--borde-2);padding:8px;white-space:nowrap}
+  td{border-bottom:1px solid var(--grilla);padding:9px 8px;vertical-align:top}
+  td .s{display:block;font-size:12.5px;color:var(--apagado)}
+  td a{font-size:13.5px;white-space:nowrap}
+  .plazo{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 8px}
+  .plazo.dentro{background:#F5E6E2;color:var(--rojo)} .plazo.fuera{background:var(--fondo);color:var(--apagado);border:1px solid var(--borde)}
+  mark{background:#F4E6C6;color:inherit;padding:0 1px}
+  @media (max-width:560px){ .ocultar-movil{display:none} }
+  .fuentes-of{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+
+  .cta{background:var(--verde-osc);color:#fff;border-radius:14px;padding:34px 30px;margin:30px 0 22px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+  .cta .et{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .cta h2{margin:0 0 8px;font-family:var(--serif);font-size:34px;line-height:1.1;font-weight:600}
+  .cta p{margin:0;color:#D6E4DF}
+  .cta .acc{display:flex;flex-direction:column;gap:10px}
+  .cta a{display:block;text-align:center;text-decoration:none;border-radius:8px;padding:13px 18px;font-weight:600}
+  .cta a.a1{background:var(--oro);color:#fff} .cta a.a1:hover{background:#957238}
+  .cta a.a2{border:1px solid rgba(255,255,255,.5);color:#fff}
+  .notas{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:18px;font-size:14.5px;color:var(--texto-2)}
+  .notas h2{font-size:19px;margin:0 0 8px;color:var(--texto)}
+  .notas ul{padding-left:18px;margin:6px 0}
+  .notas li{margin-bottom:5px}
+
+  @media (max-width:1050px){ .portada .wrap{grid-template-columns:1fr} }
+  @media (max-width:860px){ .dos,.check,.cta,.fuentes-of{grid-template-columns:1fr} .resultado{position:static} }
+  @media (max-width:560px){
+    .wrap{padding:0 16px}
+    .menu a:not(.btn){display:none}
+    h1{font-size:36px}
+    .titulo-sec{font-size:29px}
+    .alerta{grid-template-columns:1fr}
+    .cta{padding:26px 20px}
+    .cta h2{font-size:28px}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .medidor i{transition:none} }
+</style>
+<style id="pie-comun">
+/* Pie de página común de verticelegal.cl (se edita en sitio-comun/pie.css y se aplica con aplicar_pie.py) */
+.pie{background:#0B3A30;color:#C3D4CD;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;line-height:1.6;text-align:left;margin:0}
+.pie *{box-sizing:border-box}
+.pie a{color:#fff;text-decoration:none}
+.pie a:hover{text-decoration:underline;text-underline-offset:3px}
+.pie a:focus-visible{outline:2px solid #C9A563;outline-offset:2px;border-radius:2px}
+.pie .pie-wrap{max-width:1240px;margin:0 auto;padding:56px 24px 36px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.35fr);gap:36px 40px}
+.pie .pie-logo{display:inline-block;font-family:'Cormorant Garamond',Garamond,'Times New Roman',Georgia,serif;font-size:30px;font-weight:700;line-height:1.1;color:#fff}
+.pie .pie-logo:hover{text-decoration:none}
+.pie .pie-logo i{font-style:normal;color:#C9A563}
+.pie .pie-marca p{margin:12px 0 16px;max-width:330px;font-size:14.5px;color:#C3D4CD}
+.pie .pie-red{display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.pie .pie-t{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A563}
+.pie ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.pie li{margin:0;padding:0;font-size:15px}
+.pie address{font-style:normal}
+.pie .pie-legal{max-width:1240px;margin:0 auto;padding:20px 24px 28px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal p{margin:0;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.pie .pie-legal a{color:#D7E3DE}
+@media (max-width:980px){.pie .pie-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:600px){
+  .pie .pie-wrap{grid-template-columns:minmax(0,1fr);padding:44px 20px 28px;gap:30px}
+  .pie .pie-legal{flex-direction:column;align-items:flex-start;padding:18px 20px 26px}
+}
+</style>
+<script type="application/ld+json" id="datos-estructurados">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "name": "¿Puedes venderle al Estado? Requisitos y programa de integridad",
+ "description": "Cifras oficiales de ChileCompra y un checklist de requisitos para proveedores del Estado: registro, inhabilidades y programa de integridad, con cada artículo de la Ley 19.886 y su reglamento.",
+ "url": "https://verticelegal.cl/proveedores-del-estado/",
+ "publisher": {
+  "@type": "LegalService",
+  "@id": "https://verticelegal.cl/#estudio",
+  "name": "Vértice Legal"
+ },
+ "isBasedOn": [
+  "https://www.chilecompra.cl/",
+  "https://www.bcn.cl/leychile/navegar?idNorma=213004",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1209290"
+ ],
+ "inLanguage": "es-CL",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "compras públicas"
+  },
+  {
+   "@type": "Thing",
+   "name": "Ley 19.886"
+  },
+  {
+   "@type": "Thing",
+   "name": "Ley 21.634"
+  },
+  {
+   "@type": "Thing",
+   "name": "programa de integridad"
+  },
+  {
+   "@type": "Thing",
+   "name": "ChileCompra"
+  }
+ ],
+ "dateModified": "2026-11-25"
+}
+</script>
+<style id="componentes-vl">
+/* Componentes Vértice Legal: cláusulas (checklist), plazos (línea procesal), fichas y citas a pie.
+   Firma visual: esquina doblada (el "vértice" de la hoja), numeración de cláusula en serif dorada,
+   sello de estado tipo timbre y citas como notas al pie con §. Editar aquí y correr aplicar_componentes.py */
+.vl-grupo{display:flex;align-items:center;gap:12px;margin:26px 0 12px;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.15;color:var(--vl-acento,var(--verde))}
+.vl-grupo:first-child{margin-top:0}
+.vl-grupo .vl-gn{flex:none;font-size:14px;letter-spacing:.08em;color:var(--oro);border:1px solid var(--oro-claro);border-radius:2px;padding:3px 7px 2px;line-height:1}
+.vl-grupo::after{content:"";flex:1 1 auto;min-width:24px;height:1px;background:linear-gradient(90deg,var(--oro-claro),rgba(217,192,143,0))}
+
+.vl-clausula{--vl-e:var(--borde-2);position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);background:#fff;border:1px solid var(--borde);margin-bottom:12px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);transition:border-color .2s,background-color .2s}
+.vl-clausula::after{content:"";position:absolute;top:0;right:0;width:22px;height:22px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));box-shadow:-1px 1px 0 rgba(19,33,29,.06);transition:background .2s}
+.vl-clausula[data-estado="si"]{--vl-e:var(--verde);border-color:#BCD3CA}
+.vl-clausula[data-estado="no"]{--vl-e:var(--rojo);border-color:#E2C3BB}
+.vl-clausula[data-estado="ns"]{--vl-e:var(--oro);border-color:var(--oro-claro)}
+.vl-clausula[data-estado="na"]{--vl-e:var(--borde-2);background:#FAFBFA}
+.vl-clausula[data-estado="na"] .vl-q{color:var(--apagado)}
+.vl-num{padding:16px 0 0;text-align:center;border-right:1px solid var(--grilla,#E6EDEA);background:linear-gradient(180deg,var(--crema,#FBF6EC),rgba(251,246,236,0) 120px)}
+.vl-num span{display:block;font-family:var(--serif);font-size:27px;font-weight:700;line-height:1;color:var(--oro);font-variant-numeric:lining-nums}
+.vl-num small{display:block;margin-top:4px;font-family:var(--serif);font-size:15px;color:var(--oro-claro)}
+.vl-cuerpo{padding:15px 30px 14px 18px;min-width:0}
+.vl-q{margin:0 0 11px;font-size:15.5px;font-weight:500;line-height:1.45;color:var(--texto)}
+.vl-fila{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.vl-resp{display:flex;flex-wrap:wrap;gap:6px}
+.vl-resp button{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:14px;line-height:1;color:var(--texto-2);background:#fff;border:1px solid var(--borde-2);border-radius:999px;padding:5px 13px 5px 5px;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.vl-resp button i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1.5px solid currentColor;font-style:normal;font-size:11px;font-weight:700;color:var(--apagado)}
+.vl-resp button:hover{border-color:var(--oro);color:var(--texto)}
+.vl-resp button:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-resp button[aria-pressed="true"]{color:#fff;border-color:transparent}
+.vl-resp button[aria-pressed="true"] i{background:#fff;border-color:#fff}
+.vl-resp button[aria-pressed="true"][data-r="si"]{background:var(--verde)} .vl-resp button[aria-pressed="true"][data-r="si"] i{color:var(--verde)}
+.vl-resp button[aria-pressed="true"][data-r="no"]{background:var(--rojo)} .vl-resp button[aria-pressed="true"][data-r="no"] i{color:var(--rojo)}
+.vl-resp button[aria-pressed="true"][data-r="ns"]{background:var(--oro)} .vl-resp button[aria-pressed="true"][data-r="ns"] i{color:var(--oro)}
+.vl-resp button[aria-pressed="true"][data-r="na"]{background:var(--apagado)} .vl-resp button[aria-pressed="true"][data-r="na"] i{color:var(--apagado)}
+.vl-sello{display:none;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1;padding:4px 7px 3px;border:1.5px solid currentColor;border-radius:3px;box-shadow:0 0 0 2px #fff,0 0 0 3px currentColor;transform:rotate(-3deg);white-space:nowrap}
+.vl-clausula[data-estado] .vl-sello{display:inline-block;color:var(--vl-e)}
+.vl-clausula[data-estado="na"] .vl-sello{color:var(--apagado)}
+@media (prefers-reduced-motion:no-preference){ .vl-clausula[data-estado] .vl-sello{animation:vl-timbre .28s ease-out} }
+@keyframes vl-timbre{from{transform:rotate(-9deg) scale(1.35)}to{transform:rotate(-3deg) scale(1)}}
+.vl-notas{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:12px;padding-top:9px;border-top:1px dashed var(--borde)}
+
+/* cita como nota al pie */
+.vl-ref{display:inline;font-size:13px;line-height:1.5;color:var(--texto-2);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px;transition:color .15s,background-size .15s}
+.vl-ref:hover{color:var(--verde);background-size:100% 2px}
+.vl-ref:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-ref .vl-s{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--oro);margin-right:4px}
+.vl-ref .vl-f{font-size:11px;color:var(--oro);margin-left:3px}
+
+/* texto oficial */
+.vl-texto{margin-top:6px}
+.vl-texto summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-size:13px;color:var(--apagado);width:max-content;max-width:100%}
+.vl-texto summary::-webkit-details-marker{display:none}
+.vl-texto summary::before{content:"\201C";font-family:var(--serif);font-size:24px;font-weight:700;line-height:.6;color:var(--oro);margin-top:6px}
+.vl-texto summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-left:2px}
+.vl-texto[open] summary::after{transform:rotate(45deg)}
+.vl-texto summary:hover{color:var(--verde)}
+.vl-texto blockquote{position:relative;margin:8px 0 2px;padding:12px 16px 12px 38px;background:var(--crema,#FBF6EC);border-left:2px solid var(--oro);font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.45;color:var(--texto)}
+.vl-texto blockquote::before{content:"\201C";position:absolute;left:10px;top:4px;font-family:var(--serif);font-size:46px;font-weight:700;line-height:1;color:var(--oro-claro)}
+.vl-texto blockquote small,.vl-texto blockquote .pub{display:block;margin-top:6px;font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--apagado)}
+.vl-texto blockquote mark{background:#F1DFB6;color:var(--texto);padding:0 2px}
+
+/* plazos: línea procesal */
+.vl-plazos{--vl-alto:58px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--vl-n,4),minmax(0,1fr));gap:0 22px}
+.vl-plazo{position:relative;min-width:0}
+.vl-plazo:not(:last-child)::before{content:"";position:absolute;left:10px;width:calc(100% + 22px);top:calc(var(--vl-alto) + 18px);height:2px;background:linear-gradient(90deg,var(--oro),var(--oro-claro))}
+.vl-cuando{height:var(--vl-alto);display:flex;align-items:flex-end;gap:5px;color:var(--vl-acento,var(--verde));line-height:1}
+.vl-cuando b{font-family:var(--serif);font-size:52px;font-weight:700;line-height:.82;font-variant-numeric:lining-nums}
+.vl-cuando sup{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--oro);align-self:flex-start;margin:6px -4px 0 0}
+.vl-cuando span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--texto-2);padding-bottom:2px}
+.vl-cuando span.vl-pre{order:-1}
+.vl-cuando.vl-txt b{font-family:var(--sans);font-size:20px;font-weight:600;line-height:1.1}
+.vl-nodo{position:relative;z-index:1;display:block;width:14px;height:14px;margin:12px 0 16px 3px;background:#fff;border:2px solid var(--oro);transform:rotate(45deg)}
+.vl-plazo:first-child .vl-nodo,.vl-plazo:last-child .vl-nodo{background:var(--oro)}
+.vl-plazo p{margin:0 0 8px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+@media (max-width:760px){
+  .vl-plazos{grid-template-columns:1fr;gap:20px;padding-left:30px}
+  .vl-plazo:not(:last-child)::before{left:-22px;top:21px;bottom:-41px;width:2px;height:auto;background:linear-gradient(180deg,var(--oro),var(--oro-claro))}
+  .vl-cuando{height:auto}
+  .vl-cuando b{font-size:42px}
+  .vl-nodo{position:absolute;left:-28px;top:14px;margin:0}
+  .vl-plazo p{margin-top:8px}
+}
+
+@media (max-width:560px){
+  .vl-clausula{grid-template-columns:40px minmax(0,1fr)}
+  .vl-num{padding-top:14px}
+  .vl-num span{font-size:22px}
+  .vl-cuerpo{padding:13px 22px 12px 14px}
+  .vl-grupo{font-size:21px}
+}
+
+/* hoja: cualquier tarjeta con la esquina doblada; el color sale de --c de la tarjeta (o dorado) */
+.vl-hoja{--vl-e:var(--c,var(--oro,#A88449));position:relative;border:1px solid var(--borde,#D3DFDA);border-radius:2px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%);transition:border-color .2s}
+.vl-hoja::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));pointer-events:none}
+a.vl-hoja:hover,a.vl-hoja:focus-visible{border-color:var(--vl-e);box-shadow:none}
+
+/* dato: tarjeta de cifra (KPI) */
+.vl-dato{background:#fff}
+.vl-dato::before{content:"";display:block;width:24px;height:2px;margin-bottom:11px;background:var(--vl-e)}
+.vl-dato .v{font-family:var(--serif,'Cormorant Garamond',Georgia,serif);font-weight:700;font-size:clamp(30px,2.4vw,36px);line-height:1;letter-spacing:-.005em;font-variant-numeric:lining-nums;color:var(--texto,#13211D)}
+.vl-dato .v small{font-family:var(--sans,system-ui,sans-serif)}
+.vl-dato .max{border-top:1px dashed var(--borde,#D3DFDA)}
+@media (max-width:560px){ .vl-dato .v{font-size:32px} }
+
+/* fichas: hoja con esquina doblada */
+.vl-ficha{--vl-e:var(--oro);position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--borde);padding:18px 20px 16px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}
+.vl-ficha::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px))}
+.vl-ficha h3{margin:0 0 10px;padding-right:12px;font-family:var(--serif);font-size:22px;font-weight:700;line-height:1.15;color:var(--texto)}
+.vl-ficha h3::after{content:"";display:block;width:28px;height:2px;margin-top:9px;background:var(--oro)}
+.vl-ficha p{margin:0 0 12px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+.vl-ficha > .vl-ref,.vl-ficha > a:last-child{margin-top:auto;align-self:flex-start}
+.vl-ficha > a:not(.vl-ref){align-self:flex-start;font-size:13.5px;font-weight:500;color:var(--verde);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px}
+.vl-ficha > a:not(.vl-ref):hover{background-size:100% 2px}
+.vl-ficha.vl-destacada{--vl-e:var(--verde);background:var(--verde-claro);border-color:#C5DBD2}
+
+/* pantallas táctiles: más área para tocar sin cambiar el diseño */
+@media (pointer:coarse){
+  .vl-ref,.vl-ficha > a:not(.vl-ref){display:inline-block;padding:7px 0;background-origin:content-box}
+  .vl-texto summary{padding:6px 0}
+}
+</style>
+<script id="componentes-vl-js">
+/* Componentes Vértice Legal (ver componentes.css). Editar aquí y correr aplicar_componentes.py */
+window.VL = (function () {
+  'use strict';
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
+  const ICONO = { si: '✓', no: '✕', ns: '?', na: '–' };
+  const SELLO = { si: 'Cumple', no: 'Brecha', ns: 'Por revisar', na: 'No aplica' };
+  const OPCIONES = [['si', 'Sí'], ['no', 'No'], ['ns', 'No sé']];
+
+  // Cita como nota al pie: § Ley, artículo ↗
+  function ref(f) {
+    return '<a class="vl-ref" href="' + esc(f.url) + '" target="_blank" rel="noopener" data-evento="fuente">'
+      + '<span class="vl-s" aria-hidden="true">§</span>' + esc(f.ley) + ', ' + esc(f.donde)
+      + '<span class="vl-f" aria-hidden="true">↗</span></a>';
+  }
+
+  function texto(fuentes) {
+    return '<details class="vl-texto"><summary>Texto oficial</summary>'
+      + fuentes.map((f) => '<blockquote>' + esc(f.cita) + '<small>' + esc(f.ley + ', ' + f.donde) + '</small></blockquote>').join('')
+      + '</details>';
+  }
+
+  // Checklist: cada obligación es una cláusula numerada. opciones(o) devuelve [[clave, etiqueta], ...]
+  function clausulas(cont, lista, R, opciones) {
+    let html = '', grupo = null, g = 0;
+    lista.forEach((o, i) => {
+      if (o.grupo && o.grupo !== grupo) {
+        grupo = o.grupo;
+        html += '<p class="vl-grupo"><span class="vl-gn">' + (ROM[g] || g + 1) + '</span>' + esc(grupo) + '</p>';
+        g++;
+      }
+      const r = R[o.id] || '';
+      const ops = opciones ? opciones(o) : OPCIONES;
+      html += '<article class="vl-clausula" data-id="' + esc(o.id) + '"' + (r ? ' data-estado="' + r + '"' : '') + '>'
+        + '<div class="vl-num" aria-hidden="true"><span>' + String(i + 1).padStart(2, '0') + '</span><small>§</small></div>'
+        + '<div class="vl-cuerpo"><p class="vl-q">' + esc(o.texto) + '</p>'
+        + '<div class="vl-fila"><div class="vl-resp" role="group" aria-label="Respuesta">'
+        + ops.map(([k, l]) => '<button type="button" data-r="' + k + '" aria-pressed="' + (r === k) + '"><i aria-hidden="true">' + ICONO[k] + '</i>' + esc(l) + '</button>').join('')
+        + '</div><span class="vl-sello" aria-hidden="true">' + (SELLO[r] || '') + '</span></div>'
+        + '<div class="vl-notas">' + o.fuentes.map(ref).join('') + '</div>'
+        + texto(o.fuentes)
+        + '</div></article>';
+    });
+    cont.innerHTML = html;
+  }
+
+  // alElegir(id, clave) guarda y devuelve el estado nuevo ('' si se desmarcó)
+  function enlazar(cont, alElegir) {
+    cont.addEventListener('click', (ev) => {
+      const b = ev.target.closest('.vl-resp button'); if (!b) return;
+      const it = b.closest('.vl-clausula');
+      const r = alElegir(it.dataset.id, b.dataset.r) || '';
+      if (r) it.dataset.estado = r; else delete it.dataset.estado;
+      it.querySelector('.vl-sello').textContent = SELLO[r] || '';
+      it.querySelectorAll('.vl-resp button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.r === r));
+    });
+  }
+
+  // "Día 0" → Día 0 · "3 días" → 3 días · "+30 días" → +30 días · "72 horas"
+  function cuando(s) {
+    const t = String(s).trim();
+    let m = t.match(/^(d[ií]a)\s+(\d+)$/i);
+    if (m) return '<div class="vl-cuando"><span class="vl-pre">' + esc(m[1]) + '</span><b>' + m[2] + '</b></div>';
+    m = t.match(/^(\+)?\s*(\d+(?:[.,]\d+)?)\s*(.*)$/);
+    if (m) return '<div class="vl-cuando">' + (m[1] ? '<sup>+</sup>' : '') + '<b>' + m[2] + '</b>' + (m[3] ? '<span>' + esc(m[3]) + '</span>' : '') + '</div>';
+    return '<div class="vl-cuando vl-txt"><b>' + esc(t) + '</b></div>';
+  }
+
+  // Plazos: lista de {cuando, texto, fuente}
+  function plazos(cont, lista) {
+    cont.innerHTML = '<ol class="vl-plazos" style="--vl-n:' + lista.length + '">'
+      + lista.map((p) => '<li class="vl-plazo">' + cuando(p.cuando) + '<i class="vl-nodo" aria-hidden="true"></i><p>' + esc(p.texto) + '</p>' + (p.fuente ? ref(p.fuente) : '') + '</li>').join('')
+      + '</ol>';
+  }
+
+  // Fichas: lista de {titulo, texto, fuente, destacada}; se insertan directo en la grilla del contenedor
+  function fichas(cont, lista) {
+    cont.innerHTML = lista.map((a) => '<article class="vl-ficha' + (a.destacada ? ' vl-destacada' : '') + '"><h3>' + esc(a.titulo) + '</h3><p>' + esc(a.texto) + '</p>' + (a.fuente ? ref(a.fuente) : '') + '</article>').join('');
+  }
+
+  return { esc, ref, texto, clausulas, enlazar, plazos, fichas };
+})();
+</script>
+<style id="menu-movil">
+/* Menú móvil común de verticelegal.cl (se edita en sitio-comun/menu-movil.css y se aplica con aplicar_pie.py) */
+.mm-boton{align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 12px;margin:0;border:1px solid #D3DFDA;border-radius:2px;background:#fff;color:#0E4D40;font:600 12px/1 'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-boton:focus-visible,.mm-cerrar:focus-visible{outline:2px solid #A88449;outline-offset:2px}
+.mm-lineas{position:relative;display:block;width:20px;height:14px}
+.mm-lineas i{position:absolute;left:0;width:100%;height:1.6px;background:currentColor;transition:transform .25s,opacity .2s}
+.mm-lineas i:nth-child(1){top:0}.mm-lineas i:nth-child(2){top:6px;width:70%}.mm-lineas i:nth-child(3){top:12px}
+/* páginas de herramientas: en celular, logo + "Agendar" + botón de menú en una sola línea */
+.top .mm-boton{display:none}
+@media (max-width:560px){
+  .top.mm-top .wrap{gap:8px;flex-wrap:nowrap}
+  .top.mm-top .menu{margin-left:auto;flex-wrap:nowrap}
+  .top.mm-top .menu a.btn{padding:10px 14px;font-size:0;white-space:nowrap}
+  .top.mm-top .menu a.btn::after{content:"Agendar";font-size:15px}
+  .top .mm-boton{display:inline-flex;flex:none;padding:0}
+  .top .mm-boton > span:not(.mm-lineas){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+}
+/* portada y fichas del equipo: el ícono de tres líneas existente pasa a ser el botón del menú */
+.menu-toggle.mm-boton{border:0;background:transparent;padding:0;min-width:44px}
+.menu-toggle.mm-boton .mm-lineas{width:24px;height:16px;margin:0 auto}
+.menu-toggle.mm-boton .mm-lineas i:nth-child(2){top:7px}.menu-toggle.mm-boton .mm-lineas i:nth-child(3){top:14px}
+
+.mm-hoja{position:fixed;inset:0;z-index:3000;display:flex;flex-direction:column;background:#0A2F28;color:#fff;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.mm-hoja.abierta{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+.mm-hoja::before{content:"";position:fixed;inset:10px;border:1px solid rgba(217,192,143,.22);pointer-events:none}
+.mm-cab{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 8px 26px}
+.mm-logo{font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:26px;font-weight:700;color:#fff;text-decoration:none}
+.mm-logo span{color:#D9C08F}
+.mm-cerrar{position:relative;width:44px;height:44px;border:1px solid rgba(217,192,143,.45);border-radius:2px;background:transparent;color:#D9C08F;cursor:pointer}
+.mm-cerrar::before,.mm-cerrar::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:1.6px;background:currentColor;transform:rotate(45deg)}
+.mm-cerrar::after{transform:rotate(-45deg)}
+.mm-cuerpo{padding:8px 30px 34px}
+.mm-t{margin:18px 0 6px;font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#D9C08F}
+.mm-lista{list-style:none;margin:0;padding:0}
+.mm-principal a{display:flex;align-items:baseline;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(217,192,143,.16);font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:27px;font-weight:700;line-height:1.15;color:#fff;text-decoration:none}
+.mm-principal a::after{content:"\2192";font-family:'Outfit',system-ui,sans-serif;font-size:15px;color:rgba(217,192,143,.7)}
+.mm-herr a{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15.5px;font-weight:500;line-height:1.35;color:#E4EEEA;text-decoration:none}
+.mm-herr a span{flex:none;width:22px;font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:18px;font-weight:700;color:#D9C08F;font-variant-numeric:lining-nums}
+.mm-lista a[aria-current="page"]{color:#D9C08F}
+.mm-lista a[aria-current="page"]::after{content:"Estás aquí";font-family:'Outfit',system-ui,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D9C08F;margin-left:auto}
+.mm-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;padding:15px 20px;border:1px solid #D9C08F;border-radius:2px;background:#D9C08F;color:#0A2F28;font-size:13.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.mm-cta::after{content:"\2192";font-size:16px}
+.mm-pie{margin:18px 0 0;font-size:13px;color:#9DB8AF}
+.mm-pie a{color:#E4EEEA}
+html.mm-bloqueo,html.mm-bloqueo body{overflow:hidden}
+@media (prefers-reduced-motion:reduce){ .mm-hoja,.mm-hoja.abierta{transition:none;transform:none} }
+@media (min-width:1191px){ .mm-hoja{display:none} }
+.mm-hoja[hidden]{display:none}
+/* el desplegable antiguo de la portada y del equipo queda reemplazado por esta hoja */
+.navbar .nav-links.show{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><b>§</b><span>Vértice <i>|</i> Legal</span></a>
+    <nav class="menu" aria-label="Navegación">
+      <a href="/">Inicio</a>
+      <a href="/mpd/">Autodiagnóstico MPD</a>
+      <a class="btn" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    </nav>
+  </div>
+</header>
+
+<section class="portada">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Compras públicas · Ley 19.886 y Ley 21.634</p>
+      <h1>¿Tu empresa puede venderle al Estado?</h1>
+      <p class="sub" id="sub">El Estado compra más de US$ 21 mil millones al año en Mercado Público. Para venderle, tu empresa debe estar hábil en el Registro de Proveedores, no tener causales de inhabilidad y, desde la nueva ley de compras, acreditar un programa de integridad que su personal conozca y aplique.</p>
+      <div class="botones-hero"><a class="ir" href="#checklist">Revisar si mi empresa cumple ↓</a><a class="ir ir2" href="/mercado-publico/" data-evento="ir-mercado-publico">Buscar licitaciones abiertas →</a></div>
+      <p class="fuente-hero" id="fuente-hero"></p>
+    </div>
+    <aside class="golpe" aria-label="Cifras de compras públicas">
+      <div><b class="num" id="g-monto">–</b><span id="g-monto-t"></span></div>
+      <div><b class="num" id="g-prov">–</b><span id="g-prov-t"></span></div>
+    </aside>
+  </div>
+</section>
+
+<main class="wrap" id="contenido">
+  <div class="alerta" id="alerta"></div>
+
+  <section class="mp-aviso" aria-labelledby="mp-t">
+    <div>
+      <p class="et">Nuevo · Mercado Público, por fin claro</p>
+      <h2 id="mp-t">Encuentra licitaciones abiertas y mira quién gana en tu rubro</h2>
+      <p>Todas las licitaciones abiertas en un buscador rápido, con cuántas empresas compiten, quién suele ganar, cuánto ofertan y cuánto tarda cada organismo en adjudicar. Datos oficiales de ChileCompra.</p>
+    </div>
+    <a href="/mercado-publico/" data-evento="ir-mercado-publico-aviso">Ir al buscador →</a>
+  </section>
+
+  <div class="dos">
+    <section class="tarjeta" aria-labelledby="t-sector">
+      <h2 id="t-sector">Quién compra</h2>
+      <p class="bajada" id="b-sector"></p>
+      <div class="barras" id="bar-sector"></div>
+    </section>
+    <section class="tarjeta" aria-labelledby="t-mod">
+      <h2 id="t-mod">Cómo compra</h2>
+      <p class="bajada" id="b-mod"></p>
+      <div class="barras" id="bar-mod"></div>
+    </section>
+  </div>
+
+  <h2 class="titulo-sec" id="checklist">¿Tu empresa cumple los requisitos para venderle al Estado?</h2>
+  <p class="bajada-sec">Responde cada punto. Los requisitos vienen de la Ley 19.886 de compras públicas y de su reglamento (Decreto 661 de 2024): haz clic en cada cita § para leer el artículo subrayado en la Biblioteca del Congreso Nacional.</p>
+  <div class="check">
+    <div id="items"></div>
+    <aside class="resultado" aria-live="polite">
+      <p class="et">Tu resultado</p>
+      <p class="v num" id="r-v">0 de 0</p>
+      <p class="n" id="r-n">Responde las preguntas para ver tu resultado.</p>
+      <div class="medidor"><i id="r-bar" style="width:0%"></i></div>
+      <ul id="r-faltas" hidden></ul>
+      <a class="cta" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-compras">Agendar una revisión de mi programa de integridad</a>
+      <p class="priv">Tus respuestas no se envían a ninguna parte: quedan solo en este navegador. <button type="button" id="r-borrar">Borrar respuestas</button></p>
+    </aside>
+  </div>
+
+  <h2 class="titulo-sec" id="condenas">¿Tu empresa o tu competencia tiene condenas por prácticas antisindicales?</h2>
+  <p class="bajada-sec" id="b-condenas"></p>
+  <div class="aviso-leg" id="aviso-leg"></div>
+  <section class="tarjeta" aria-label="Condenas por prácticas antisindicales">
+    <div class="herr">
+      <input type="search" id="q-dt" placeholder="Busca por nombre o RUT (ej.: supermercado, 81860100-K)" aria-label="Buscar empresa condenada">
+      <label class="solo2"><input type="checkbox" id="f-2anios"> Solo los últimos dos años</label>
+    </div>
+    <div class="tabla-cont"><table>
+      <thead><tr><th>Empresa</th><th>Hechos</th><th class="ocultar-movil">Tribunal</th><th>Fecha</th><th>Fuente</th></tr></thead>
+      <tbody id="tb-dt"></tbody>
+    </table></div>
+    <p class="bajada" id="cuenta-dt" style="margin:10px 0 0"></p>
+  </section>
+
+  <h2 class="titulo-sec">Otras fuentes oficiales</h2>
+  <p class="bajada-sec">Donde se verifican las demás causales de inhabilidad del Registro de Proveedores:</p>
+  <div class="fuentes-of">
+    <div class="vl-ficha"><h3>Nóminas de la DT</h3><p>Todas las nóminas semestrales de empresas condenadas por prácticas antisindicales que publica la Dirección del Trabajo desde 2005.</p><a href="https://www.dt.gob.cl/portal/1626/w3-article-94445.html" target="_blank" rel="noopener">Ver las nóminas de la DT ↗</a></div>
+    <div class="vl-ficha"><h3>Registro de Proveedores</h3><p>ChileCompra verifica las inhabilidades en fuentes oficiales y deja constancia en el registro de cada proveedor.</p><a href="https://www.chilecompra.cl/registro-de-proveedores/" target="_blank" rel="noopener">Ir al Registro de Proveedores ↗</a></div>
+    <div class="vl-ficha"><h3>Delitos de la empresa</h3><p>Cohecho, lavado de activos y otros delitos de la Ley 20.393 pueden inhabilitar a la persona jurídica. Un modelo de prevención efectivo es la defensa.</p><a href="/mpd/">Hacer el autodiagnóstico MPD →</a></div>
+  </div>
+
+  <section class="cta" aria-labelledby="cta-t">
+    <div>
+      <p class="et">Vértice Legal · Compliance para proveedores del Estado</p>
+      <h2 id="cta-t">Un programa de integridad que suma puntos en la licitación</h2>
+      <p>Diseñamos programas de integridad y ética empresarial que tu personal realmente conoce y aplica, integrados con tu modelo de prevención de delitos (Ley 20.393), para que acreditarlo en las bases de licitación sea simple.</p>
+    </div>
+    <div class="acc">
+      <a class="a1" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-cta">Agendar una reunión</a>
+      <a class="a2" href="/multas-empresas-chile/">Ver las multas a empresas en Chile</a>
+    </div>
+  </section>
+
+  <section class="notas" id="metodologia">
+    <h2>Sobre los datos</h2>
+    <ul>
+      <li id="m-cc"></li>
+      <li id="m-ley"></li>
+      <li>El checklist es una guía general y no reemplaza una revisión de tu caso: las causales de inhabilidad tienen requisitos y plazos propios. Esta página es informativa y no constituye asesoría legal.</li>
+    </ul>
+  </section>
+</main>
+
+<!-- MENÚ MÓVIL -->
+<div class="mm-hoja" id="mm-hoja" role="dialog" aria-modal="true" aria-label="Menú de Vértice Legal" hidden>
+  <div class="mm-cab">
+    <a class="mm-logo" href="/">§ Vértice <span>|</span> Legal</a>
+    <button type="button" class="mm-cerrar" id="mm-cerrar" aria-label="Cerrar el menú"></button>
+  </div>
+  <nav class="mm-cuerpo" aria-label="Menú principal">
+    <p class="mm-t">El estudio</p>
+    <ul class="mm-lista mm-principal">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/#nosotros">Nosotras</a></li>
+      <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+      <li><a href="/#equipo">Equipo</a></li>
+      <li><a href="/#blog">Blog</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
+    </ul>
+    <p class="mm-t">Herramientas gratuitas</p>
+    <ul class="mm-lista mm-herr">
+      <li><a href="/mpd/"><span>01</span>Autodiagnóstico MPD (Ley 20.393)</a></li>
+      <li><a href="/estadisticas-delictuales/"><span>02</span>Estadísticas delictuales de Chile</a></li>
+      <li><a href="/calendario-regulatorio/"><span>03</span>Calendario regulatorio de compliance</a></li>
+      <li><a href="/datos-personales-chile/"><span>04</span>Datos personales en Chile</a></li>
+      <li><a href="/proteccion-de-datos/"><span>05</span>Multas por protección de datos</a></li>
+      <li><a href="/ciberseguridad/"><span>06</span>¿Eres operador de importancia vital?</a></li>
+      <li><a href="/proveedores-del-estado/"><span>07</span>¿Puedes venderle al Estado?</a></li>
+      <li><a href="/mercado-publico/"><span>08</span>Licitaciones abiertas del Estado</a></li>
+      <li><a href="/multas-empresas-chile/"><span>09</span>Multas a empresas en Chile</a></li>
+      <li><a href="/ley-karin/"><span>10</span>Ley Karin en cifras</a></li>
+    </ul>
+    <a class="mm-cta" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    <p class="mm-pie">o escríbenos al <a href="https://wa.me/56989029993" target="_blank" rel="noopener">+56 9 8902 9993</a></p>
+  </nav>
+</div>
+<script>
+(function () {
+  var hoja = document.getElementById('mm-hoja');
+  if (!hoja || hoja.dataset.listo) return;
+  hoja.dataset.listo = '1';
+  var cerrar = document.getElementById('mm-cerrar');
+  var raiz = document.documentElement;
+  var origen = null;
+  var lineas = '<span class="mm-lineas" aria-hidden="true"><i></i><i></i><i></i></span>';
+  var botones = [];
+
+  // 1) Portada y fichas del equipo: el ícono existente se reemplaza por un botón real (sin el menú antiguo)
+  document.querySelectorAll('.navbar .menu-toggle').forEach(function (viejo) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'menu-toggle mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas;
+    viejo.parentNode.replaceChild(b, viejo);
+    botones.push(b);
+  });
+  // 2) Páginas de herramientas: botón "Menú" junto al logo (visible solo en celular)
+  var cab = document.querySelector('.top .wrap');
+  if (cab && !document.querySelector('.top .menu a.link')) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas + '<span>Menú</span>';
+    cab.appendChild(b);
+    cab.closest('.top').classList.add('mm-top');
+    botones.push(b);
+  }
+
+  // Página actual
+  var aqui = location.pathname.replace(/index\.html$/, '');
+  hoja.querySelectorAll('.mm-herr a').forEach(function (a) {
+    if (a.getAttribute('href') === aqui) a.setAttribute('aria-current', 'page');
+  });
+  // En la portada los enlaces internos no recargan la página
+  if (aqui === '/') {
+    hoja.querySelectorAll('.mm-principal a[href^="/#"]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href').slice(1)); });
+  }
+
+  function abrir(b) {
+    origen = b;
+    hoja.hidden = false;
+    raiz.classList.add('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'true'); });
+    requestAnimationFrame(function () { hoja.classList.add('abierta'); cerrar.focus(); });
+  }
+  function ocultar(devolverFoco) {
+    if (hoja.hidden) return;
+    hoja.classList.remove('abierta');
+    raiz.classList.remove('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+    setTimeout(function () { if (!hoja.classList.contains('abierta')) hoja.hidden = true; }, 260);
+    if (devolverFoco && origen) origen.focus();
+  }
+  botones.forEach(function (b) {
+    b.setAttribute('aria-controls', 'mm-hoja');
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () { abrir(b); });
+  });
+  cerrar.addEventListener('click', function () { ocultar(true); });
+  hoja.addEventListener('click', function (e) { if (e.target.closest('a')) ocultar(false); });
+  document.addEventListener('keydown', function (e) {
+    if (hoja.hidden) return;
+    if (e.key === 'Escape') { ocultar(true); return; }
+    if (e.key === 'Tab') {
+      var f = hoja.querySelectorAll('a[href],button');
+      var primero = f[0], ultimo = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === primero) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
+    }
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1190) ocultar(false); });
+})();
+</script>
+<!-- /MENÚ MÓVIL -->
+<!-- PIE COMÚN -->
+<footer class="pie">
+  <div class="pie-wrap">
+    <div class="pie-marca">
+      <a class="pie-logo" href="/">§ Vértice <i>|</i> Legal</a>
+      <p>Estudio jurídico boutique especializado en protección de datos personales y compliance. Acompañamos a directorios y empresas en la gestión de sus riesgos más críticos.</p>
+      <a class="pie-red" href="https://www.linkedin.com/company/v%C3%A9rtice-legal/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    </div>
+    <nav class="pie-col" aria-label="El estudio">
+      <p class="pie-t">El estudio</p>
+      <ul>
+        <li><a href="/#nosotros">Nosotras</a></li>
+        <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+        <li><a href="/#equipo">Equipo</a></li>
+        <li><a href="/#blog">Blog</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <nav class="pie-col" aria-label="Herramientas gratuitas">
+      <p class="pie-t">Herramientas gratuitas</p>
+      <ul>
+        <li><a href="/mpd/">Autodiagnóstico MPD (Ley 20.393)</a></li>
+        <li><a href="/estadisticas-delictuales/">Estadísticas delictuales de Chile</a></li>
+        <li><a href="/calendario-regulatorio/">Calendario regulatorio de compliance</a></li>
+        <li><a href="/datos-personales-chile/">Datos personales en Chile</a></li>
+        <li><a href="/proteccion-de-datos/">Multas por protección de datos</a></li>
+        <li><a href="/ciberseguridad/">¿Eres operador de importancia vital?</a></li>
+        <li><a href="/proveedores-del-estado/">¿Puedes venderle al Estado?</a></li>
+        <li><a href="/mercado-publico/">Licitaciones abiertas del Estado</a></li>
+        <li><a href="/multas-empresas-chile/">Multas a empresas en Chile</a></li>
+        <li><a href="/ley-karin/">Ley Karin en cifras</a></li>
+      </ul>
+    </nav>
+    <div class="pie-col">
+      <p class="pie-t">Contacto</p>
+      <address>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Apoquindo%207935%2C%20Las%20Condes" target="_blank" rel="noopener">Av. Apoquindo N° 7935, oficina B 718<br>Las Condes, Santiago, Chile</a></li>
+          <li><a href="tel:+56989029993">+56 9 8902 9993</a></li>
+          <li><a href="mailto:contacto@verticelegal.cl">contacto@verticelegal.cl</a></li>
+          <li><a href="https://wa.me/56989029993" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener">Agendar reunión</a></li>
+        </ul>
+      </address>
+    </div>
+  </div>
+  <div class="pie-legal">
+    <p>© 2026 Vértice Legal</p>
+    <nav aria-label="Información legal">
+      <a href="/aviso-legal/">Aviso legal</a>
+      <a href="/privacidad/">Política de privacidad</a>
+      <a href="/privacidad/#cookies">Cookies</a>
+    </nav>
+    <p>Sitio creado por 3Dimension Solutions SpA</p>
+  </div>
+</footer>
+<!-- /PIE COMÚN -->
+
+<script type="application/json" id="datos-compras">{"generado":"2026-11-24","obligaciones":[{"id":"registro","grupo":"Para poder ofertar","texto":"Estamos inscritos y hábiles en el Registro de Proveedores, con la información actualizada.","fuentes":[{"ley":"Ley 19.886","donde":"Art. 4°","cita":"se encuentren inscritas, con su información actualizada, en el Registro de Proveedores","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=8649141#:~:text=se%20encuentren%20inscritas%2C%20con%20su%20informaci%C3%B3n%20actualizada%2C%20en%20el%20Registro%20de%20Proveedores"}]},{"id":"beneficiarios","grupo":"Para poder ofertar","texto":"Tenemos identificados a nuestros socios, accionistas, administradores y beneficiarios finales (10% o más).","fuentes":[{"ley":"Ley 19.886","donde":"Art. 16","cita":"deberá individualizar a los socios, accionistas, administradores y beneficiarios finales de las personas jurídicas inscritas","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=8649159#:~:text=deber%C3%A1%20individualizar%20a%20los,las%20personas%20jur%C3%ADdicas%20inscritas"}]},{"id":"integridad","grupo":"Para ganar licitaciones","texto":"Tenemos un programa de integridad y ética empresarial, y nuestro personal lo conoce y lo aplica.","fuentes":[{"ley":"Reglamento (DS 661)","donde":"Art. 17","cita":"deberán acreditar la existencia de programas de integridad y ética empresarial, los cuales deben ser efectivamente conocidos y aplicados por su personal","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209290&idParte=10527516#:~:text=deber%C3%A1n%20acreditar%20la%20existencia,aplicados%20por%20su%20personal"},{"ley":"Reglamento (DS 661)","donde":"Art. 17","cita":"Esta acreditación será considerada en un criterio de evaluación en las Bases de licitación","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209290&idParte=10527516#:~:text=Esta%20acreditaci%C3%B3n%20ser%C3%A1%20considerada,evaluaci%C3%B3n%20en%20las%20Bases%20de%20licitaci%C3%B3n"}]},{"id":"antisindical","grupo":"Sin causales de inhabilidad","texto":"No tenemos condenas por prácticas antisindicales o por vulnerar derechos fundamentales de trabajadores en los últimos dos años.","fuentes":[{"ley":"Ley 19.886","donde":"Art. 4°, inciso primero","cita":"hayan sido condenados por prácticas antisindicales o infracción a los derechos fundamentales del trabajador","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=8649141#:~:text=hayan%20sido%20condenados%20por%20pr%C3%A1cticas%20antisindicales%20o%20infracci%C3%B3n%20a%20los%20derechos%20fundamentales%20del%20trabajador"}]},{"id":"delitos","grupo":"Sin causales de inhabilidad","texto":"La empresa no ha sido condenada por cohecho, lavado de activos u otros delitos que inhabilitan (y tiene cómo prevenirlos).","fuentes":[{"ley":"Ley 19.886","donde":"Art. 35 septies, letra d)","cita":"Las personas que hayan sido condenadas por los delitos de cohecho","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=10475903#:~:text=Las%20personas%20que%20hayan%20sido%20condenadas%20por%20los%20delitos%20de%20cohecho"}]},{"id":"contratos","grupo":"Sin causales de inhabilidad","texto":"No tenemos condenas por incumplir contratos con organismos del Estado.","fuentes":[{"ley":"Ley 19.886","donde":"Art. 35 septies, letra b)","cita":"por incumplimiento contractual respecto de un contrato de suministro y prestación de servicios","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=10475903#:~:text=por%20incumplimiento%20contractual%20respecto,suministro%20y%20prestaci%C3%B3n%20de%20servicios"}]},{"id":"remuneraciones","grupo":"Sin causales de inhabilidad","texto":"Tenemos al día las remuneraciones y cotizaciones de nuestros trabajadores (si no, los primeros pagos del contrato se destinan a cubrirlas).","fuentes":[{"ley":"Ley 19.886","donde":"Art. 4°, inciso segundo","cita":"registre saldos insolutos de remuneraciones o cotizaciones de seguridad social","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=8649141#:~:text=registre%20saldos%20insolutos%20de%20remuneraciones%20o%20cotizaciones%20de%20seguridad%20social"}]},{"id":"conflictos","grupo":"Probidad","texto":"Revisamos que ni socios ni ejecutivos tengan vínculos con funcionarios del organismo comprador que generen un conflicto de interés.","fuentes":[{"ley":"Ley 19.886","donde":"Art. 35 quáter","cita":"Ningún organismo del Estado podrá suscribir contratos administrativos con el personal del mismo organismo","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=10475900#:~:text=Ning%C3%BAn%20organismo%20del%20Estado,personal%20del%20mismo%20organismo"},{"ley":"Ley 19.886","donde":"Art. 35 sexies","cita":"Los contratos celebrados con infracción de lo dispuesto en el presente Capítulo serán nulos","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=10475902#:~:text=Los%20contratos%20celebrados%20con,presente%20Cap%C3%ADtulo%20ser%C3%A1n%20nulos"}]}],"avisos":[{"ley":"Ley 19.886","donde":"Art. 35 septies","cita":"podrán quedar inhabilitados del referido Registro las siguientes personas","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=10475903#:~:text=podr%C3%A1n%20quedar%20inhabilitados%20del%20referido%20Registro%20las%20siguientes%20personas"},{"ley":"Ley 19.886","donde":"Art. 4°, inciso primero","cita":"Quedarán excluidos quienes, dentro de los dos años anteriores al momento de la presentación de la oferta","url":"https://www.bcn.cl/leychile/navegar?idNorma=213004&idParte=8649141#:~:text=Quedar%C3%A1n%20excluidos%20quienes%2C%20dentro%20de%20los%20dos%20a%C3%B1os%20anteriores%20al%20momento%20de%20la%20presentaci%C3%B3n%20de%20la%20oferta"}],"antisindical":{"filas":[{"rut":"70212600-2","nombre":"Club de Tenis La Unión","rit":"S-20-2023","tribunal":"Juzgado de Letras del Trabajo de Valparaíso","fecha":"2026-06-16","hechos":"Práctica antisindical del art. 289 letra f), en relación con el art. 243","denunciante":"DT","multa":"5 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"73435300-0","nombre":"Fundación Educacional El Salvador","rit":"S-5-2022","tribunal":"Juzgado de Letras de Diego de Almagro","fecha":"2026-05-27","hechos":"Prácticas antisindicales del art. 289 letras a), e) y g) del Código del Trabajo","denunciante":"DT","multa":"100 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"99593430-2","nombre":"Frutícola Angol SpA","rit":"S-1-2025","tribunal":"1° Juzgado de Letras de Angol","fecha":"2026-04-23","hechos":"Reemplazo de trabajadores en huelga","denunciante":"DT","multa":"10 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"76134941-4","nombre":"Administradora de Supermercados Hiper Limitada","rit":"S-46-2024","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2026-04-09","hechos":"Reemplazo ilegal de trabajadores afectos a negociación colectiva","denunciante":"DT","multa":"200 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"76134946-5","nombre":"Administradora de Supermercados Express Limitada","rit":"S-46-2024","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2026-04-09","hechos":"Reemplazo ilegal de trabajadores afectos a negociación colectiva","denunciante":"DT","multa":"200 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"76232647-7","nombre":"Walmart Chile Mayorista Limitada","rit":"S-46-2024","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2026-04-09","hechos":"Reemplazo ilegal de trabajadores afectos a negociación colectiva","denunciante":"DT","multa":"200 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"76473580-3","nombre":"Ekono Limitada","rit":"S-46-2024","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2026-04-09","hechos":"Reemplazo ilegal de trabajadores afectos a negociación colectiva","denunciante":"DT","multa":"200 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"76833720-9","nombre":"Abarrotes Económicos S.A.","rit":"S-46-2024","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2026-04-09","hechos":"Reemplazo ilegal de trabajadores afectos a negociación colectiva","denunciante":"DT","multa":"200 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"76591160-5","nombre":"Minera Florinda Limitada","rit":"S-4-2024","tribunal":"1° Juzgado de Letras de Melipilla","fecha":"2026-04-06","hechos":"Despido de un trabajador con fuero","denunciante":"Particular","multa":"Sin multa","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"71173100-8","nombre":"Corporación Municipal de Quellón","rit":"S-2-2023","tribunal":"Juzgado de Letras del Trabajo de Castro","fecha":"2026-03-02","hechos":"No pago de cuotas sindicales","denunciante":"DT","multa":"20 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"79620090-1","nombre":"Jorquera Transporte S.A.","rit":"S-1-2024","tribunal":"Juzgado de Letras del Trabajo de Los Ángeles","fecha":"2026-02-12","hechos":"No otorgar el trabajo convenido a un dirigente sindical","denunciante":"DT","multa":"120 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"76337539-0","nombre":"MDiez Comercializadora Limitada","rit":"S-61-2024","tribunal":"1° Juzgado de Letras del Trabajo de Santiago","fecha":"2026-02-10","hechos":"Reemplazo de trabajadores en huelga","denunciante":"DT","multa":"200 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"61606900-4","nombre":"Servicio de Salud del Maule","rit":"S-4-2023","tribunal":"Juzgado de Letras del Trabajo de Talca","fecha":"2025-11-27","hechos":"No integrar al sindicato las cuotas o aportes gremiales (agosto de 2022 a julio de 2023)","denunciante":"Particular / organización sindical","multa":"20 UTM","nominas":[{"nombre":"Segundo semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_42.pdf"}]},{"rut":"99585230-6","nombre":"Callsouth S.A.","rit":"S-49-2024","tribunal":"1° Juzgado de Letras del Trabajo de Santiago","fecha":"2025-11-17","hechos":"Descontar cuotas sindicales a los trabajadores y no pagarlas al sindicato (marzo a julio de 2024)","denunciante":"DT","multa":"50 UTM","nominas":[{"nombre":"Segundo semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_42.pdf"}]},{"rut":"65155907-3","nombre":"Entidad Individual Educacional Colegio Instituto San Luis de Curacaví","rit":"S-1-2023","tribunal":"Juzgado de Letras de Casablanca","fecha":"2025-07-30","hechos":"Prácticas desleales en la negociación colectiva, con afectación de la libertad sindical","denunciante":"DT","multa":"25 UTM","nominas":[{"nombre":"Segundo semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_42.pdf"}]},{"rut":"81860100-K","nombre":"Laboratorio Internacional de Cosméticos S.A.","rit":"S-9-2023","tribunal":"Juzgado de Letras de Colina","fecha":"2025-07-14","hechos":"Negarse a reincorporar a un dirigente aforado a requerimiento del fiscalizador (art. 289 f)","denunciante":"DT","multa":"90 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"},{"nombre":"Segundo semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_42.pdf"}]},{"rut":"53312392-9","nombre":"Comunidad Edificio Gran Santiago","rit":"S-93-2023","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2025-06-12","hechos":"Obstaculizar la formación y el funcionamiento del sindicato y evitar la afiliación mediante el despido de socios (art. 289 a y d)","denunciante":"DT","multa":"50 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"77316237-9","nombre":"Consorcio Belaz Movitec SpA","rit":"S-2-2023","tribunal":"Juzgado de Letras de Diego de Almagro","fecha":"2025-05-02","hechos":"Negarse a reincorporar a un dirigente aforado a requerimiento del fiscalizador (art. 289 f)","denunciante":"DT","multa":"Sin multa","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"77469220-7","nombre":"Transportes Marcos Salgado y Compañía Limitada","rit":"S-1-2024","tribunal":"Juzgado de Letras de San José de la Mariquina","fecha":"2025-05-02","hechos":"Acciones que atentan contra la libertad sindical (art. 289 inc. 1°)","denunciante":"DT","multa":"100 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"65067622-K","nombre":"Corporación de Desarrollo Municipal","rit":"T-68-2023","tribunal":"Juzgado de Letras del Trabajo de Talca","fecha":"2025-04-03","hechos":"Obstaculizar la formación o el funcionamiento del sindicato (art. 289 a) y despido antisindical (art. 294)","denunciante":"Particular","multa":"Sin multa","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"76974010-4","nombre":"Sociedad de Tercerización de Servicios Provider Latin America SpA","rit":"S-85-2023","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2025-04-02","hechos":"Práctica desleal: reemplazo de trabajadores en huelga","denunciante":"DT","multa":"100 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"70933700-9","nombre":"Corporación Municipal de Educación, Salud, Cultura y Recreación de La Florida","rit":"S-35-2023","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2025-03-28","hechos":"Acciones que atentan contra la libertad sindical (art. 289 inc. 1°)","denunciante":"DT","multa":"150 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"76407505-6","nombre":"Supermercado Central Ltda.","rit":"S-1-2021","tribunal":"Juzgado de Letras del Trabajo de Osorno","fecha":"2025-03-27","hechos":"Negarse a reincorporar a un dirigente sindical aforado ante el requerimiento de la Inspección del Trabajo (art. 289 f)","denunciante":"DT","multa":"20 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"76213677-5","nombre":"Concesiones Valdivia S.A.","rit":"S-1-2024","tribunal":"Juzgado de Letras del Trabajo de Valdivia","fecha":"2025-02-28","hechos":"Acciones contra la libertad sindical y discriminaciones indebidas para incentivar o desestimular la afiliación sindical (art. 289 inc. 1° y letra g)","denunciante":"DT","multa":"100 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"96593390-5","nombre":"Vitivinícola Cremaschi Barriga S.A.","rit":"S-1-2024","tribunal":"Juzgado de Letras de San Javier","fecha":"2025-02-14","hechos":"Práctica desleal durante la negociación colectiva","denunciante":"DT","multa":"20 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"53312392-9","nombre":"Comunidad de Edificio Gran Santiago","rit":"S-96-2023","tribunal":"1° Juzgado de Letras del Trabajo de Santiago","fecha":"2025-02-11","hechos":"Negarse a reincorporar a una trabajadora, habiendo sido requerida por la Dirección del Trabajo (art. 289 f)","denunciante":"DT","multa":"50 UTM","nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"}]},{"rut":"86968900-9","nombre":"Nexxo S.A.","rit":"S-4-2021","tribunal":"Juzgado de Letras del Trabajo de Concepción","fecha":"2024-12-09","hechos":"Práctica antisindical del art. 291 del Código del Trabajo","denunciante":"Particular","multa":"100 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"77450224-6","nombre":"Signal Security SpA","rit":"S-114-2023","tribunal":"1° Juzgado de Letras del Trabajo de Santiago","fecha":"2024-07-12","hechos":"Negativa a reincorporar a un dirigente sindical separado ilegalmente de sus funciones (art. 289 letra f)","denunciante":"DT","multa":"100 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"99548940-6","nombre":"Ezentis Chile S.A.","rit":"S-53-2022","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2023-11-30","hechos":"Discriminaciones indebidas que desestimulan la afiliación sindical (art. 289 letra g)","denunciante":"Particular","multa":"Sin multa","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]},{"rut":"61978810-9","nombre":"Comisión Nacional de Acreditación (CNA)","rit":"S-66-2020","tribunal":"2° Juzgado de Letras del Trabajo de Santiago","fecha":"2023-01-26","hechos":"Separación ilegal de un trabajador con fuero sindical","denunciante":"Particular","multa":"25 UTM","nominas":[{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}]}],"nominas":[{"nombre":"Primer semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_41.pdf"},{"nombre":"Segundo semestre 2025","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_42.pdf"},{"nombre":"Primer semestre 2026","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_43.pdf"}],"noLegibles":[{"nombre":"Segundo semestre 2024","url":"https://www.dt.gob.cl/portal/1626/articles-94445_recurso_40.pdf","motivo":"documento escaneado (imagen)"}],"excluidos":5,"pagina":"https://www.dt.gob.cl/portal/1626/w3-article-94445.html"},"versiones":{"Ley 19.886":"2026-10-17","Reglamento (DS 661)":"2024-12-12"},"chilecompra":{"anio":2025,"url":"https://www.chilecompra.cl/wp-content/uploads/2026/07/Cifras_Nacionales_MercadoPublico_2025.pdf","montoMillonesUSD":21953,"ordenes":1868361,"proveedores":100415,"sectores":{"Fuerzas Armadas":726,"Gobierno Central y Universidades":5990,"Legislativo y judicial":91,"Municipalidades":4406,"Obras Públicas":3280,"Salud":6955,"Otros":505},"modalidad":{"Compra Ágil":1166,"Convenio Marco":922,"Licitación Privada":227,"Licitación Pública":16825,"Trato Directo":2813},"ordenesModalidad":{"Compra Ágil":787211,"Convenio Marco":192943,"Licitación Privada":5408,"Licitación Pública":721358,"Trato Directo":161441},"ordenesTamano":{"EMT":1192390,"No EMT":675971}}}</script>
+<script>
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const D = JSON.parse($('datos-compras').textContent || '{}');
+  if (!D.chilecompra) return;
+  const C = D.chilecompra;
+  const nf0 = new Intl.NumberFormat('es-CL'), nf1 = new Intl.NumberFormat('es-CL', { maximumFractionDigits: 1 });
+  const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const largo = (s) => { const [a, m, d] = s.split('-'); return +d + ' de ' + MES[+m - 1] + ' de ' + a; };
+  const fuenteHtml = VL.ref;
+
+  const enl = (u, x) => '<a href="' + esc(u) + '" target="_blank" rel="noopener" data-evento="fuente">' + x + ' ↗</a>';
+  $('fuente-hero').innerHTML = 'Fuentes: ' + enl(C.url, 'ChileCompra, informe ' + C.anio) + ' · '
+    + enl(D.antisindical.pagina, 'Dirección del Trabajo, nóminas antisindicales') + ' · '
+    + enl('https://www.bcn.cl/leychile/navegar?idNorma=213004', 'Ley 19.886 (BCN)') + ' · '
+    + enl('https://www.bcn.cl/leychile/navegar?idNorma=1209290', 'Decreto 661 (BCN)') + '.';
+  $('g-monto').textContent = 'US$ ' + nf0.format(C.montoMillonesUSD) + ' MM';
+  $('g-monto-t').textContent = 'compró el Estado en Mercado Público en ' + C.anio + ' (millones de dólares)';
+  $('g-prov').textContent = nf0.format(C.proveedores);
+  $('g-prov-t').textContent = 'proveedores participaron en ' + C.anio + ', con ' + nf0.format(C.ordenes) + ' órdenes de compra';
+  const integ = D.obligaciones.find((o) => o.id === 'integridad');
+  $('alerta').innerHTML = '<b class="g">Nuevo</b><div><p><b>El programa de integridad ya es un criterio de evaluación.</b> Desde el reglamento de la nueva ley de compras, los oferentes deben acreditar un programa de integridad y ética empresarial que su personal conozca y aplique; en tratos directos se exige por contrato.</p><p style="margin-top:6px">' + fuenteHtml(integ.fuentes[0]) + '</p></div>';
+
+  function barras(id, filas, total, fmt) {
+    const max = Math.max(...filas.map((f) => f[1]));
+    $(id).innerHTML = filas.map(([n, v]) => '<div class="barra-h"><div class="et"><span>' + esc(n) + '</span><span class="num">' + fmt(v) + ' · ' + nf1.format(v / total * 100) + '%</span></div><div class="pista"><i style="width:' + (v / max * 100).toFixed(1) + '%"></i></div></div>').join('');
+  }
+  const usd = (v) => 'US$ ' + nf0.format(v) + ' MM';
+  barras('bar-sector', Object.entries(C.sectores).sort((a, b) => b[1] - a[1]), C.montoMillonesUSD, usd);
+  barras('bar-mod', Object.entries(C.modalidad).sort((a, b) => b[1] - a[1]), C.montoMillonesUSD, usd);
+  $('b-sector').textContent = 'Montos transados por sector comprador en ' + C.anio + ' (millones de dólares).';
+  const emt = C.ordenesTamano.EMT, totOc = C.ordenes;
+  $('b-mod').textContent = 'Montos por procedimiento de compra en ' + C.anio + '. Las empresas de menor tamaño recibieron el ' + nf1.format(emt / totOc * 100) + '% de las órdenes de compra.';
+
+  // ---------- checklist (solo en este navegador)
+  const CLAVE = 'vl-compras-checklist';
+  let R = {};
+  try { R = JSON.parse(localStorage.getItem(CLAVE) || '{}') || {}; } catch (e) { R = {}; }
+  const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(R)); } catch (e) { /* sin almacenamiento */ } };
+  function items() { VL.clausulas($('items'), D.obligaciones, R, null); }
+  function resultado() {
+    const tot = D.obligaciones.length, si = D.obligaciones.filter((o) => R[o.id] === 'si').length, resp = D.obligaciones.filter((o) => R[o.id]).length;
+    const faltas = D.obligaciones.filter((o) => R[o.id] === 'no' || R[o.id] === 'ns');
+    $('r-v').textContent = si + ' de ' + tot;
+    $('r-bar').style.width = (si / tot * 100).toFixed(0) + '%';
+    let msg;
+    if (!resp) msg = 'Responde las preguntas para ver tu resultado.';
+    else if (resp < tot) msg = 'Llevas ' + resp + ' de ' + tot + ' respuestas.';
+    else if (si === tot) msg = 'Tu empresa está en condiciones de competir. Asegúrate de poder acreditar tu programa de integridad en cada licitación.';
+    else if (R.integridad !== 'si' && si >= tot - 1) msg = 'Te falta el programa de integridad: pierdes puntos en las licitaciones frente a quienes lo acreditan.';
+    else msg = 'Tu empresa tiene brechas que pueden dejarla fuera de las compras del Estado o restarle puntos.';
+    $('r-n').textContent = msg;
+    $('r-faltas').hidden = !faltas.length;
+    $('r-faltas').innerHTML = faltas.slice(0, 6).map((o) => '<li>' + esc(o.texto.split(/[,:(]/)[0].replace(/\.$/, '')) + '</li>').join('');
+  }
+  VL.enlazar($('items'), (id, r) => {
+    R[id] = R[id] === r ? '' : r;
+    if (!R[id]) delete R[id];
+    guardar();
+    resultado();
+    return R[id];
+  });
+  $('r-borrar').addEventListener('click', () => { R = {}; guardar(); items(); resultado(); });
+
+  $('m-cc').innerHTML = 'Cifras: <a href="' + esc(C.url) + '" target="_blank" rel="noopener">Informe de transacciones del sistema de compras públicas ' + C.anio + '</a> de ChileCompra (informe anual al Congreso). Cada tabla se verifica contra su total.';
+  $('m-ley').textContent = 'Requisitos: Ley 19.886 (texto modificado por la Ley 21.634) y Decreto 661 de 2024 del Ministerio de Hacienda, en la Biblioteca del Congreso Nacional. Las citas se verificaron de forma automática contra el texto oficial el ' + largo(D.generado) + '.';
+
+  // ---------- condenas por prácticas antisindicales (nóminas de la DT)
+  const A = D.antisindical;
+  const HOY = new Date(); HOY.setHours(0, 0, 0, 0);
+  const hace2 = new Date(HOY); hace2.setFullYear(hace2.getFullYear() - 2);
+  const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const rutN = (s) => s.replace(/[.\s-]/g, '').toLowerCase();
+  const fecha = (s) => { const [a, m, d] = s.split('-'); return +d + ' ' + MES[+m - 1].slice(0, 3) + ' ' + a; };
+  const FILAS = A.filas.map((f) => ({ ...f, dentro: new Date(f.fecha + 'T00:00:00') >= hace2, b: norm(f.nombre), r: rutN(f.rut) }));
+  const dentro = FILAS.filter((f) => f.dentro).length;
+  $('b-condenas').textContent = FILAS.length + ' condenas a ' + new Set(FILAS.map((f) => f.rut)).size + ' empresas y otras entidades en las nóminas semestrales de la Dirección del Trabajo (' + A.nominas.map((n) => n.nombre.toLowerCase()).join(', ') + '). ' + dentro + ' tienen fecha dentro de los últimos dos años.';
+  $('aviso-leg').innerHTML = '<b>Una condena no inhabilita de forma automática.</b> La ley excluye a quienes tengan una condena por prácticas antisindicales dentro de los dos años anteriores a la oferta (' + fuenteHtml(D.avisos[1]) + '), pero desde la Ley 21.634 la inhabilidad en el Registro de Proveedores se aplica caso a caso: “podrán quedar inhabilitados” (' + fuenteHtml(D.avisos[0]) + '). Revisa el estado de cada proveedor en el Registro de ChileCompra.';
+  const resalta = (txt, q) => { if (!q) return esc(txt); const i = norm(txt).indexOf(q); return i < 0 ? esc(txt) : esc(txt.slice(0, i)) + '<mark>' + esc(txt.slice(i, i + q.length)) + '</mark>' + esc(txt.slice(i + q.length)); };
+  function tablaDT() {
+    const q = norm($('q-dt').value.trim()), r = rutN($('q-dt').value.trim()), solo = $('f-2anios').checked;
+    const fs = FILAS.filter((f) => (!solo || f.dentro) && (!q || f.b.includes(q) || (r.length >= 5 && f.r.includes(r))));
+    $('tb-dt').innerHTML = fs.length ? fs.map((f) => '<tr><td><b>' + resalta(f.nombre, q) + '</b><span class="s">RUT ' + esc(f.rut) + '</span></td>'
+      + '<td>' + esc(f.hechos) + '<span class="s">Multa: ' + esc(f.multa) + ' · Denuncia: ' + esc(f.denunciante) + '</span></td>'
+      + '<td class="ocultar-movil">' + esc(f.tribunal) + '<span class="s">RIT ' + esc(f.rit) + '</span></td>'
+      + '<td class="num" style="white-space:nowrap">' + fecha(f.fecha) + '<br><span class="plazo ' + (f.dentro ? 'dentro">Últimos 2 años' : 'fuera">Hace más de 2 años') + '</span></td>'
+      + '<td>' + f.nominas.map((n) => '<a href="' + esc(n.url) + '" target="_blank" rel="noopener" data-evento="nomina-dt">Nómina DT ↗</a><span class="s">' + esc(n.nombre) + '</span>').join('') + '</td></tr>').join('')
+      : '<tr><td colspan="5" style="color:var(--apagado);padding:16px 8px">' + (q ? 'Sin condenas para esa búsqueda en estas nóminas.' : 'Sin resultados.') + '</td></tr>';
+    $('cuenta-dt').textContent = 'Mostrando ' + fs.length + ' de ' + FILAS.length + '. Fecha: ejecutoria o cúmplase de la sentencia, como la informa la DT. No se incluyen sindicatos ni personas naturales.';
+  }
+  let tq; $('q-dt').addEventListener('input', () => { clearTimeout(tq); tq = setTimeout(tablaDT, 150); });
+  $('f-2anios').addEventListener('change', tablaDT);
+  const nl = A.noLegibles.map((n) => '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.nombre.toLowerCase()) + '</a> (' + esc(n.motivo) + ')').join(', ');
+  const li = document.createElement('li');
+  li.innerHTML = 'Condenas por prácticas antisindicales: transcripción de las <a href="' + esc(A.pagina) + '" target="_blank" rel="noopener">nóminas semestrales de la Dirección del Trabajo</a>, verificada de forma automática contra cada PDF oficial (RUT, RIT y fecha de cada fila). La nómina del ' + nl + ' no pudo incluirse: revísala directamente.';
+  $('m-ley').after(li);
+  items(); resultado(); tablaDT();
+})();
+</script>
+</body>
+</html>

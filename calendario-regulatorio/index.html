@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<title>Calendario regulatorio de compliance en Chile 2026–2028 | Vértice Legal</title>
+<meta name="description" content="Las fechas que tu empresa no puede pasar por alto: Ley 21.719 de datos personales (postergada al 15 de octubre de 2027), Ley Karin, 40 horas, reforma de pensiones, delitos económicos, ciberseguridad y compras públicas. Cada fecha con el artículo exacto de la ley.">
+<meta property="og:title" content="Calendario regulatorio de compliance en Chile | Vértice Legal">
+<meta property="og:description" content="Cada fecha que tu empresa debe cumplir, con el artículo exacto de la ley. Datos personales, ciberseguridad, delitos económicos, laboral y pensiones.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://verticelegal.cl/calendario-regulatorio/">
+<meta property="og:image" content="https://verticelegal.cl/calendario-regulatorio/imagen-compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://verticelegal.cl/calendario-regulatorio/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#0E4D40; --verde-osc:#0A3B31; --verde-claro:#E7F0EC; --borde:#D3DFDA; --borde-2:#B8C9C3;
+    --fondo:#F7F9F8; --superficie:#FFFFFF; --texto:#13211D; --texto-2:#44544F; --apagado:#6B7A75;
+    --oro:#A88449; --oro-claro:#D9C08F; --crema:#FBF6EC; --grilla:#E6EDEA;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    /* color de cada área (fuerte para puntos y bordes; oscuro para texto sobre su fondo claro) */
+    --a-datos:#0E4D40;  --a-datos-t:#0E4D40;  --a-datos-f:#E3EFEA;
+    --a-ciber:#2F5D8A;  --a-ciber-t:#244A70;  --a-ciber-f:#E4ECF5;
+    --a-penal:#8A3B2E;  --a-penal-t:#7A3326;  --a-penal-f:#F5E6E2;
+    --a-laboral:#A88449;--a-laboral-t:#6B5023;--a-laboral-f:#F6EEDD;
+    --a-previsional:#6A5A8E;--a-previsional-t:#544676;--a-previsional-f:#ECE8F3;
+    --a-compras:#4F7F71;--a-compras-t:#35594F;--a-compras-f:#E5EFEB;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--fondo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.5}
+  a{color:var(--verde)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  button{font-family:var(--sans);font-size:15px}
+  :focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+
+  /* Encabezado */
+  .top{background:#fff;border-bottom:1px solid var(--borde)}
+  .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
+  .logo b{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1}
+  .logo span{font-family:var(--serif);font-size:25px;font-weight:600}
+  .logo i{font-style:normal;color:var(--oro)}
+  .menu{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+  .menu a{text-decoration:none;color:var(--texto-2);font-size:16px}
+  .menu a.btn{background:var(--verde);color:#fff;padding:10px 18px;border-radius:6px;font-weight:500}
+  .menu a.btn:hover{background:var(--verde-osc)}
+
+  /* Intro */
+  .intro{padding:30px 0 22px}
+  .intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,410px);gap:20px 40px;align-items:center}
+  .eyebrow{margin:0 0 8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);font-weight:600}
+  h1{margin:0 0 10px;font-family:var(--serif);font-size:46px;line-height:1.05;font-weight:600}
+  .intro p.sub{margin:0;max-width:720px;color:var(--texto-2);font-size:17.5px}
+  .sellos{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 0;padding:0;list-style:none;font-size:14px;color:var(--texto-2)}
+  .sellos b{color:var(--texto);font-size:18px;margin-right:4px}
+  .actualizado{margin:10px 0 0;font-size:13px;color:var(--apagado)}
+  .cuenta{background:var(--verde);color:#fff;border-radius:12px;padding:20px 22px;position:relative;overflow:hidden}
+  .cuenta::after{content:"";position:absolute;right:-34px;top:-34px;width:130px;height:130px;border-radius:50%;border:18px solid rgba(217,192,143,.18)}
+  .cuenta .et{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .cuenta .t{margin:4px 0 10px;font-family:var(--serif);font-size:28px;line-height:1.1;font-weight:600}
+  .reloj{display:flex;gap:10px;margin:0 0 10px}
+  .reloj div{background:rgba(255,255,255,.1);border-radius:8px;padding:8px 10px;min-width:70px;text-align:center}
+  .reloj b{display:block;font-size:30px;line-height:1.05;font-weight:600;font-variant-numeric:tabular-nums}
+  .reloj span{font-size:12px;color:#C9DAD3;text-transform:uppercase;letter-spacing:.08em}
+  .cuenta .nota{margin:0;font-size:13px;color:#C9DAD3}
+  .cuenta a{color:var(--oro-claro);font-weight:500}
+  .cuenta .prox{margin:12px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:#E3EEEA}
+  .cuenta .prox b{color:#fff;font-weight:600}
+
+  /* Panel de filtros */
+  .panel{background:#fff;border-top:1px solid var(--borde);border-bottom:1px solid var(--borde);padding:16px 0 12px}
+  .fila{display:grid;grid-template-columns:118px minmax(0,1fr);align-items:start;gap:8px;margin-bottom:10px}
+  .fila-chips{display:flex;flex-wrap:wrap;gap:8px}
+  .fila .lbl{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--apagado);min-width:118px;padding-top:9px}
+  .chip{border:1px solid var(--borde-2);background:#fff;color:var(--texto-2);border-radius:999px;padding:6px 11px;cursor:pointer;font-size:14px;line-height:1.3;display:inline-flex;align-items:center;gap:7px}
+  .chip:hover{border-color:var(--verde)}
+  .chip[aria-pressed="true"]{background:var(--verde);border-color:var(--verde);color:#fff}
+  .chip .pt{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+  .chip.area[aria-pressed="true"]{background:var(--cf);border-color:var(--c);color:var(--ct);font-weight:500}
+  .pie-filtros{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:4px}
+  .seg{display:inline-flex;border:1px solid var(--borde-2);border-radius:6px;overflow:hidden;background:#fff}
+  .seg button{border:0;background:transparent;color:var(--texto-2);padding:7px 14px;cursor:pointer;border-left:1px solid var(--borde);font-size:14px}
+  .seg button:first-child{border-left:0}
+  .seg button[aria-pressed="true"]{background:var(--verde);color:#fff}
+  .resumen{font-size:14px;color:var(--texto-2)}
+  .resumen b{color:var(--texto)}
+  .lnk{border:0;background:none;color:var(--verde);cursor:pointer;text-decoration:underline;padding:0;font-size:14px}
+  .bt{border:1px solid var(--borde-2);background:#fff;color:var(--texto-2);border-radius:6px;padding:7px 12px;cursor:pointer;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+  .bt:hover{border-color:var(--verde);color:var(--verde)}
+  .bt.principal{background:var(--verde);border-color:var(--verde);color:#fff}
+  .bt.principal:hover{background:var(--verde-osc);color:#fff}
+
+  main{padding:22px 0 40px}
+  .tarjeta{background:var(--superficie);border:1px solid var(--borde);border-radius:10px;padding:18px;margin-bottom:22px;min-width:0}
+  .tarjeta h2{margin:0;font-size:19px;font-weight:600;line-height:1.3}
+  .bajada{margin:4px 0 12px;font-size:14px;color:var(--apagado)}
+
+  /* Línea de tiempo por carriles */
+  .linea-cont{overflow-x:auto;padding-bottom:6px}
+  .linea{position:relative;min-width:860px;padding:46px 0 0}
+  .carril{display:grid;grid-template-columns:140px minmax(0,1fr);align-items:center;height:52px}
+  .carril .nom{font-size:13px;color:var(--texto-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:10px}
+  .pista{position:relative;height:100%;border-bottom:1px dashed var(--grilla)}
+  .punto{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 0 0 1px var(--c);cursor:pointer;padding:0;z-index:3;transition:transform .15s}
+  .punto:hover,.punto:focus-visible{transform:scale(1.35);z-index:4}
+  .punto.pasado{background:#fff;border-color:var(--c);box-shadow:none}
+  .punto.atenuado{opacity:.18}
+  .punto::before{content:"";position:absolute;inset:-9px;border-radius:50%}
+  .punto.alto{width:20px;height:20px;margin:-10px 0 0 -10px}
+  .anios{position:absolute;left:140px;right:0;top:0;height:100%;pointer-events:none}
+  .anios > span{position:absolute;top:0;height:100%;border-left:1px solid var(--grilla);font-size:12px;color:var(--apagado);padding:22px 0 0 4px}
+  .hoy{position:absolute;top:0;bottom:0;border-left:2px solid var(--oro);z-index:1}
+  .hoy span{position:absolute;top:0;left:-1px;transform:translateX(-50%);border:1px solid var(--oro);border-radius:3px;line-height:1.5;font-size:11.5px;font-weight:600;color:var(--cafe, #6B5023);background:#fff;padding:0 3px;white-space:nowrap;text-transform:uppercase;letter-spacing:.06em}
+  .globo{position:fixed;z-index:60;background:var(--texto);color:#fff;font-size:13px;line-height:1.35;padding:7px 10px;border-radius:6px;max-width:min(280px,calc(100vw - 16px));pointer-events:none;box-shadow:0 6px 18px rgba(19,33,29,.22)}
+  .globo::after{content:"";position:absolute;left:var(--flecha,50%);bottom:-5px;width:10px;height:10px;margin-left:-5px;background:inherit;transform:rotate(45deg)}
+  .globo.abajo::after{bottom:auto;top:-5px}
+  .globo b{display:block;font-weight:600}
+
+  /* Secciones de la lista */
+  .seccion-t{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:8px 0 12px}
+  .seccion-t h2{margin:0;font-family:var(--serif);font-size:34px;line-height:1.1;font-weight:600}
+  .seccion-t p{margin:0;color:var(--texto-2);font-size:15px}
+  .anio{margin:22px 0 10px;font-size:14px;font-weight:600;letter-spacing:.12em;color:var(--apagado);display:flex;align-items:center;gap:12px}
+  .anio::after{content:"";flex:1;border-top:1px solid var(--borde)}
+  .vacio{background:#fff;border:1px dashed var(--borde-2);border-radius:10px;padding:18px;color:var(--texto-2);font-size:15px}
+
+  .hito{--c:var(--a-datos);--ct:var(--a-datos-t);--cf:var(--a-datos-f);display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px;background:#fff;border:1px solid var(--borde);clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%);position:relative;padding:16px 18px;margin-bottom:12px;scroll-margin-top:16px;transition:background-color .4s}
+  .hito::after{content:"";position:absolute;top:0;right:0;width:26px;height:26px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--c) calc(50% + .6px))}
+  .hito .fecha{border-right:1px solid var(--oro-claro);padding-right:14px;margin-right:-4px}
+  .hito.destello{background:var(--crema)}
+  .hito.pasado::after{opacity:.45}
+  .fecha{text-align:center;color:var(--ct);line-height:1.05;padding-top:2px}
+  .fecha .d{display:block;font-family:var(--serif);font-size:44px;font-weight:700;font-variant-numeric:lining-nums}
+  .fecha .m{display:block;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.1em}
+  .fecha .a{display:block;font-size:14px;color:var(--apagado);margin-top:2px}
+  .fecha .ap{display:inline-block;margin-top:6px;font-size:11px;color:var(--apagado);border:1px solid var(--borde-2);border-radius:4px;padding:1px 5px}
+  .etqs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+  .etq{font-size:12.5px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--cf);color:var(--ct)}
+  .etq.estado{background:var(--fondo);color:var(--texto-2);border:1px solid var(--borde)}
+  .etq.estado.pronto{background:#FBEFD9;color:#6B5023;border-color:#EAD3A6}
+  .etq.estado.rige{background:#EEF3F1;color:var(--texto-2)}
+  .etq.alto{background:#8A3B2E;color:#fff}
+  .hito h3{margin:0 0 4px;font-size:20px;line-height:1.3;font-weight:600}
+  .hito .res{margin:0 0 6px;color:var(--texto-2);font-size:15.5px}
+  .hito .calc{margin:0 0 6px;font-size:13px;color:var(--apagado)}
+  .hito .aplica{margin:0 0 8px;font-size:13.5px;color:var(--apagado)}
+  .fuentes{border-top:1px solid var(--grilla);margin-top:8px;padding-top:8px}
+  .fuentes .lbl{margin:0 0 4px;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado)}
+  .fuentes ul{list-style:none;margin:0;padding:0}
+  .fuentes li{padding:4px 0}
+  .fuentes .vl-ref{font-size:14px}
+  .fuentes .vl-ref b{font-weight:600;color:var(--texto)}
+  .acc{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+  .acc .bt{font-size:13px;padding:6px 10px}
+  .acc .cta-h{background:var(--oro);border-color:var(--oro);color:#fff;font-weight:500}
+  .acc .cta-h:hover{background:#957238;color:#fff}
+  .copiado{font-size:13px;color:var(--verde)}
+
+  /* CTA */
+  .cta{background:var(--verde-osc);color:#fff;border-radius:14px;padding:34px 30px;margin:30px 0 22px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+  .cta .et{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .cta h2{margin:0 0 8px;font-family:var(--serif);font-size:34px;line-height:1.1;font-weight:600}
+  .cta p{margin:0;color:#D6E4DF}
+  .cta .acc2{display:flex;flex-direction:column;gap:10px}
+  .cta a{display:block;text-align:center;text-decoration:none;border-radius:8px;padding:13px 18px;font-weight:600}
+  .cta a.a1{background:var(--oro);color:#fff} .cta a.a1:hover{background:#957238}
+  .cta a.a2{border:1px solid rgba(255,255,255,.5);color:#fff}
+
+  .notas{font-size:14.5px;color:var(--texto-2)}
+  .notas h2{font-size:19px;margin:0 0 8px;color:var(--texto)}
+  .notas ul{padding-left:18px;margin:6px 0 6px}
+  .notas li{margin-bottom:5px}
+
+  .area-datos{--c:var(--a-datos);--ct:var(--a-datos-t);--cf:var(--a-datos-f)}
+  .area-ciber{--c:var(--a-ciber);--ct:var(--a-ciber-t);--cf:var(--a-ciber-f)}
+  .area-penal{--c:var(--a-penal);--ct:var(--a-penal-t);--cf:var(--a-penal-f)}
+  .area-laboral{--c:var(--a-laboral);--ct:var(--a-laboral-t);--cf:var(--a-laboral-f)}
+  .area-previsional{--c:var(--a-previsional);--ct:var(--a-previsional-t);--cf:var(--a-previsional-f)}
+  .area-compras{--c:var(--a-compras);--ct:var(--a-compras-t);--cf:var(--a-compras-f)}
+
+  @media (max-width:1000px){ .intro .wrap{grid-template-columns:1fr} }
+  @media (max-width:820px){
+    .cta{grid-template-columns:1fr}
+    h1{font-size:38px}
+    .seccion-t h2{font-size:29px}
+    .fila{grid-template-columns:minmax(0,1fr)}
+    .fila .lbl{padding-top:0}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 16px}
+    .menu a:not(.btn){display:none}
+    h1{font-size:34px}
+    .hito{grid-template-columns:1fr;padding:14px}
+    .hito .fecha{border-right:0;padding-right:0;margin-right:0;border-bottom:1px solid var(--oro-claro);padding-bottom:6px}
+    .fecha{text-align:left;display:flex;align-items:baseline;gap:6px;margin-bottom:6px}
+    .fecha .d{font-size:30px}
+    .fecha .a{margin:0}
+    .fecha .ap{margin:0 0 0 4px}
+    .cta{padding:26px 20px}
+    .cta h2{font-size:28px}
+    .reloj div{min-width:0;flex:1}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .punto,.hito{transition:none} }
+</style>
+<style id="pie-comun">
+/* Pie de página común de verticelegal.cl (se edita en sitio-comun/pie.css y se aplica con aplicar_pie.py) */
+.pie{background:#0B3A30;color:#C3D4CD;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;line-height:1.6;text-align:left;margin:0}
+.pie *{box-sizing:border-box}
+.pie a{color:#fff;text-decoration:none}
+.pie a:hover{text-decoration:underline;text-underline-offset:3px}
+.pie a:focus-visible{outline:2px solid #C9A563;outline-offset:2px;border-radius:2px}
+.pie .pie-wrap{max-width:1240px;margin:0 auto;padding:56px 24px 36px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.35fr);gap:36px 40px}
+.pie .pie-logo{display:inline-block;font-family:'Cormorant Garamond',Garamond,'Times New Roman',Georgia,serif;font-size:30px;font-weight:700;line-height:1.1;color:#fff}
+.pie .pie-logo:hover{text-decoration:none}
+.pie .pie-logo i{font-style:normal;color:#C9A563}
+.pie .pie-marca p{margin:12px 0 16px;max-width:330px;font-size:14.5px;color:#C3D4CD}
+.pie .pie-red{display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.pie .pie-t{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A563}
+.pie ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.pie li{margin:0;padding:0;font-size:15px}
+.pie address{font-style:normal}
+.pie .pie-legal{max-width:1240px;margin:0 auto;padding:20px 24px 28px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal p{margin:0;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.pie .pie-legal a{color:#D7E3DE}
+@media (max-width:980px){.pie .pie-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:600px){
+  .pie .pie-wrap{grid-template-columns:minmax(0,1fr);padding:44px 20px 28px;gap:30px}
+  .pie .pie-legal{flex-direction:column;align-items:flex-start;padding:18px 20px 26px}
+}
+</style>
+<script type="application/ld+json" id="datos-estructurados">
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "Calendario regulatorio de compliance en Chile",
+ "description": "Fechas de entrada en vigencia y plazos de las leyes chilenas de protección de datos personales (Ley 21.719, postergada al 15 de octubre de 2027 por la Ley 21.855), delitos económicos, ciberseguridad, Ley Karin, 40 horas, reforma de pensiones y compras públicas, cada una con el artículo exacto de la ley en la Biblioteca del Congreso Nacional.",
+ "url": "https://verticelegal.cl/calendario-regulatorio/",
+ "creator": {
+  "@type": "LegalService",
+  "@id": "https://verticelegal.cl/#estudio",
+  "name": "Vértice Legal"
+ },
+ "isBasedOn": [
+  "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1202434",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1209652",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1191554",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1200096",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1212060",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1195119",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1198903"
+ ],
+ "temporalCoverage": "2023-08-17/2033-08-01",
+ "dateModified": "2026-11-24",
+ "spatialCoverage": {
+  "@type": "Place",
+  "name": "Chile"
+ },
+ "inLanguage": "es-CL",
+ "keywords": [
+  "calendario regulatorio",
+  "compliance Chile",
+  "Ley 21.719",
+  "Ley 21.855",
+  "entrada en vigencia",
+  "Ley Karin",
+  "Ley 40 horas",
+  "Ley 21.595",
+  "Ley Marco de Ciberseguridad",
+  "reforma de pensiones"
+ ]
+}
+</script>
+<style id="componentes-vl">
+/* Componentes Vértice Legal: cláusulas (checklist), plazos (línea procesal), fichas y citas a pie.
+   Firma visual: esquina doblada (el "vértice" de la hoja), numeración de cláusula en serif dorada,
+   sello de estado tipo timbre y citas como notas al pie con §. Editar aquí y correr aplicar_componentes.py */
+.vl-grupo{display:flex;align-items:center;gap:12px;margin:26px 0 12px;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.15;color:var(--vl-acento,var(--verde))}
+.vl-grupo:first-child{margin-top:0}
+.vl-grupo .vl-gn{flex:none;font-size:14px;letter-spacing:.08em;color:var(--oro);border:1px solid var(--oro-claro);border-radius:2px;padding:3px 7px 2px;line-height:1}
+.vl-grupo::after{content:"";flex:1 1 auto;min-width:24px;height:1px;background:linear-gradient(90deg,var(--oro-claro),rgba(217,192,143,0))}
+
+.vl-clausula{--vl-e:var(--borde-2);position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);background:#fff;border:1px solid var(--borde);margin-bottom:12px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);transition:border-color .2s,background-color .2s}
+.vl-clausula::after{content:"";position:absolute;top:0;right:0;width:22px;height:22px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));box-shadow:-1px 1px 0 rgba(19,33,29,.06);transition:background .2s}
+.vl-clausula[data-estado="si"]{--vl-e:var(--verde);border-color:#BCD3CA}
+.vl-clausula[data-estado="no"]{--vl-e:var(--rojo);border-color:#E2C3BB}
+.vl-clausula[data-estado="ns"]{--vl-e:var(--oro);border-color:var(--oro-claro)}
+.vl-clausula[data-estado="na"]{--vl-e:var(--borde-2);background:#FAFBFA}
+.vl-clausula[data-estado="na"] .vl-q{color:var(--apagado)}
+.vl-num{padding:16px 0 0;text-align:center;border-right:1px solid var(--grilla,#E6EDEA);background:linear-gradient(180deg,var(--crema,#FBF6EC),rgba(251,246,236,0) 120px)}
+.vl-num span{display:block;font-family:var(--serif);font-size:27px;font-weight:700;line-height:1;color:var(--oro);font-variant-numeric:lining-nums}
+.vl-num small{display:block;margin-top:4px;font-family:var(--serif);font-size:15px;color:var(--oro-claro)}
+.vl-cuerpo{padding:15px 30px 14px 18px;min-width:0}
+.vl-q{margin:0 0 11px;font-size:15.5px;font-weight:500;line-height:1.45;color:var(--texto)}
+.vl-fila{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.vl-resp{display:flex;flex-wrap:wrap;gap:6px}
+.vl-resp button{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:14px;line-height:1;color:var(--texto-2);background:#fff;border:1px solid var(--borde-2);border-radius:999px;padding:5px 13px 5px 5px;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.vl-resp button i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1.5px solid currentColor;font-style:normal;font-size:11px;font-weight:700;color:var(--apagado)}
+.vl-resp button:hover{border-color:var(--oro);color:var(--texto)}
+.vl-resp button:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-resp button[aria-pressed="true"]{color:#fff;border-color:transparent}
+.vl-resp button[aria-pressed="true"] i{background:#fff;border-color:#fff}
+.vl-resp button[aria-pressed="true"][data-r="si"]{background:var(--verde)} .vl-resp button[aria-pressed="true"][data-r="si"] i{color:var(--verde)}
+.vl-resp button[aria-pressed="true"][data-r="no"]{background:var(--rojo)} .vl-resp button[aria-pressed="true"][data-r="no"] i{color:var(--rojo)}
+.vl-resp button[aria-pressed="true"][data-r="ns"]{background:var(--oro)} .vl-resp button[aria-pressed="true"][data-r="ns"] i{color:var(--oro)}
+.vl-resp button[aria-pressed="true"][data-r="na"]{background:var(--apagado)} .vl-resp button[aria-pressed="true"][data-r="na"] i{color:var(--apagado)}
+.vl-sello{display:none;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1;padding:4px 7px 3px;border:1.5px solid currentColor;border-radius:3px;box-shadow:0 0 0 2px #fff,0 0 0 3px currentColor;transform:rotate(-3deg);white-space:nowrap}
+.vl-clausula[data-estado] .vl-sello{display:inline-block;color:var(--vl-e)}
+.vl-clausula[data-estado="na"] .vl-sello{color:var(--apagado)}
+@media (prefers-reduced-motion:no-preference){ .vl-clausula[data-estado] .vl-sello{animation:vl-timbre .28s ease-out} }
+@keyframes vl-timbre{from{transform:rotate(-9deg) scale(1.35)}to{transform:rotate(-3deg) scale(1)}}
+.vl-notas{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:12px;padding-top:9px;border-top:1px dashed var(--borde)}
+
+/* cita como nota al pie */
+.vl-ref{display:inline;font-size:13px;line-height:1.5;color:var(--texto-2);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px;transition:color .15s,background-size .15s}
+.vl-ref:hover{color:var(--verde);background-size:100% 2px}
+.vl-ref:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-ref .vl-s{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--oro);margin-right:4px}
+.vl-ref .vl-f{font-size:11px;color:var(--oro);margin-left:3px}
+
+/* texto oficial */
+.vl-texto{margin-top:6px}
+.vl-texto summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-size:13px;color:var(--apagado);width:max-content;max-width:100%}
+.vl-texto summary::-webkit-details-marker{display:none}
+.vl-texto summary::before{content:"\201C";font-family:var(--serif);font-size:24px;font-weight:700;line-height:.6;color:var(--oro);margin-top:6px}
+.vl-texto summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-left:2px}
+.vl-texto[open] summary::after{transform:rotate(45deg)}
+.vl-texto summary:hover{color:var(--verde)}
+.vl-texto blockquote{position:relative;margin:8px 0 2px;padding:12px 16px 12px 38px;background:var(--crema,#FBF6EC);border-left:2px solid var(--oro);font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.45;color:var(--texto)}
+.vl-texto blockquote::before{content:"\201C";position:absolute;left:10px;top:4px;font-family:var(--serif);font-size:46px;font-weight:700;line-height:1;color:var(--oro-claro)}
+.vl-texto blockquote small,.vl-texto blockquote .pub{display:block;margin-top:6px;font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--apagado)}
+.vl-texto blockquote mark{background:#F1DFB6;color:var(--texto);padding:0 2px}
+
+/* plazos: línea procesal */
+.vl-plazos{--vl-alto:58px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--vl-n,4),minmax(0,1fr));gap:0 22px}
+.vl-plazo{position:relative;min-width:0}
+.vl-plazo:not(:last-child)::before{content:"";position:absolute;left:10px;width:calc(100% + 22px);top:calc(var(--vl-alto) + 18px);height:2px;background:linear-gradient(90deg,var(--oro),var(--oro-claro))}
+.vl-cuando{height:var(--vl-alto);display:flex;align-items:flex-end;gap:5px;color:var(--vl-acento,var(--verde));line-height:1}
+.vl-cuando b{font-family:var(--serif);font-size:52px;font-weight:700;line-height:.82;font-variant-numeric:lining-nums}
+.vl-cuando sup{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--oro);align-self:flex-start;margin:6px -4px 0 0}
+.vl-cuando span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--texto-2);padding-bottom:2px}
+.vl-cuando span.vl-pre{order:-1}
+.vl-cuando.vl-txt b{font-family:var(--sans);font-size:20px;font-weight:600;line-height:1.1}
+.vl-nodo{position:relative;z-index:1;display:block;width:14px;height:14px;margin:12px 0 16px 3px;background:#fff;border:2px solid var(--oro);transform:rotate(45deg)}
+.vl-plazo:first-child .vl-nodo,.vl-plazo:last-child .vl-nodo{background:var(--oro)}
+.vl-plazo p{margin:0 0 8px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+@media (max-width:760px){
+  .vl-plazos{grid-template-columns:1fr;gap:20px;padding-left:30px}
+  .vl-plazo:not(:last-child)::before{left:-22px;top:21px;bottom:-41px;width:2px;height:auto;background:linear-gradient(180deg,var(--oro),var(--oro-claro))}
+  .vl-cuando{height:auto}
+  .vl-cuando b{font-size:42px}
+  .vl-nodo{position:absolute;left:-28px;top:14px;margin:0}
+  .vl-plazo p{margin-top:8px}
+}
+
+@media (max-width:560px){
+  .vl-clausula{grid-template-columns:40px minmax(0,1fr)}
+  .vl-num{padding-top:14px}
+  .vl-num span{font-size:22px}
+  .vl-cuerpo{padding:13px 22px 12px 14px}
+  .vl-grupo{font-size:21px}
+}
+
+/* hoja: cualquier tarjeta con la esquina doblada; el color sale de --c de la tarjeta (o dorado) */
+.vl-hoja{--vl-e:var(--c,var(--oro,#A88449));position:relative;border:1px solid var(--borde,#D3DFDA);border-radius:2px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%);transition:border-color .2s}
+.vl-hoja::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));pointer-events:none}
+a.vl-hoja:hover,a.vl-hoja:focus-visible{border-color:var(--vl-e);box-shadow:none}
+
+/* dato: tarjeta de cifra (KPI) */
+.vl-dato{background:#fff}
+.vl-dato::before{content:"";display:block;width:24px;height:2px;margin-bottom:11px;background:var(--vl-e)}
+.vl-dato .v{font-family:var(--serif,'Cormorant Garamond',Georgia,serif);font-weight:700;font-size:clamp(30px,2.4vw,36px);line-height:1;letter-spacing:-.005em;font-variant-numeric:lining-nums;color:var(--texto,#13211D)}
+.vl-dato .v small{font-family:var(--sans,system-ui,sans-serif)}
+.vl-dato .max{border-top:1px dashed var(--borde,#D3DFDA)}
+@media (max-width:560px){ .vl-dato .v{font-size:32px} }
+
+/* fichas: hoja con esquina doblada */
+.vl-ficha{--vl-e:var(--oro);position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--borde);padding:18px 20px 16px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}
+.vl-ficha::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px))}
+.vl-ficha h3{margin:0 0 10px;padding-right:12px;font-family:var(--serif);font-size:22px;font-weight:700;line-height:1.15;color:var(--texto)}
+.vl-ficha h3::after{content:"";display:block;width:28px;height:2px;margin-top:9px;background:var(--oro)}
+.vl-ficha p{margin:0 0 12px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+.vl-ficha > .vl-ref,.vl-ficha > a:last-child{margin-top:auto;align-self:flex-start}
+.vl-ficha > a:not(.vl-ref){align-self:flex-start;font-size:13.5px;font-weight:500;color:var(--verde);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px}
+.vl-ficha > a:not(.vl-ref):hover{background-size:100% 2px}
+.vl-ficha.vl-destacada{--vl-e:var(--verde);background:var(--verde-claro);border-color:#C5DBD2}
+
+/* pantallas táctiles: más área para tocar sin cambiar el diseño */
+@media (pointer:coarse){
+  .vl-ref,.vl-ficha > a:not(.vl-ref){display:inline-block;padding:7px 0;background-origin:content-box}
+  .vl-texto summary{padding:6px 0}
+}
+</style>
+<script id="componentes-vl-js">
+/* Componentes Vértice Legal (ver componentes.css). Editar aquí y correr aplicar_componentes.py */
+window.VL = (function () {
+  'use strict';
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
+  const ICONO = { si: '✓', no: '✕', ns: '?', na: '–' };
+  const SELLO = { si: 'Cumple', no: 'Brecha', ns: 'Por revisar', na: 'No aplica' };
+  const OPCIONES = [['si', 'Sí'], ['no', 'No'], ['ns', 'No sé']];
+
+  // Cita como nota al pie: § Ley, artículo ↗
+  function ref(f) {
+    return '<a class="vl-ref" href="' + esc(f.url) + '" target="_blank" rel="noopener" data-evento="fuente">'
+      + '<span class="vl-s" aria-hidden="true">§</span>' + esc(f.ley) + ', ' + esc(f.donde)
+      + '<span class="vl-f" aria-hidden="true">↗</span></a>';
+  }
+
+  function texto(fuentes) {
+    return '<details class="vl-texto"><summary>Texto oficial</summary>'
+      + fuentes.map((f) => '<blockquote>' + esc(f.cita) + '<small>' + esc(f.ley + ', ' + f.donde) + '</small></blockquote>').join('')
+      + '</details>';
+  }
+
+  // Checklist: cada obligación es una cláusula numerada. opciones(o) devuelve [[clave, etiqueta], ...]
+  function clausulas(cont, lista, R, opciones) {
+    let html = '', grupo = null, g = 0;
+    lista.forEach((o, i) => {
+      if (o.grupo && o.grupo !== grupo) {
+        grupo = o.grupo;
+        html += '<p class="vl-grupo"><span class="vl-gn">' + (ROM[g] || g + 1) + '</span>' + esc(grupo) + '</p>';
+        g++;
+      }
+      const r = R[o.id] || '';
+      const ops = opciones ? opciones(o) : OPCIONES;
+      html += '<article class="vl-clausula" data-id="' + esc(o.id) + '"' + (r ? ' data-estado="' + r + '"' : '') + '>'
+        + '<div class="vl-num" aria-hidden="true"><span>' + String(i + 1).padStart(2, '0') + '</span><small>§</small></div>'
+        + '<div class="vl-cuerpo"><p class="vl-q">' + esc(o.texto) + '</p>'
+        + '<div class="vl-fila"><div class="vl-resp" role="group" aria-label="Respuesta">'
+        + ops.map(([k, l]) => '<button type="button" data-r="' + k + '" aria-pressed="' + (r === k) + '"><i aria-hidden="true">' + ICONO[k] + '</i>' + esc(l) + '</button>').join('')
+        + '</div><span class="vl-sello" aria-hidden="true">' + (SELLO[r] || '') + '</span></div>'
+        + '<div class="vl-notas">' + o.fuentes.map(ref).join('') + '</div>'
+        + texto(o.fuentes)
+        + '</div></article>';
+    });
+    cont.innerHTML = html;
+  }
+
+  // alElegir(id, clave) guarda y devuelve el estado nuevo ('' si se desmarcó)
+  function enlazar(cont, alElegir) {
+    cont.addEventListener('click', (ev) => {
+      const b = ev.target.closest('.vl-resp button'); if (!b) return;
+      const it = b.closest('.vl-clausula');
+      const r = alElegir(it.dataset.id, b.dataset.r) || '';
+      if (r) it.dataset.estado = r; else delete it.dataset.estado;
+      it.querySelector('.vl-sello').textContent = SELLO[r] || '';
+      it.querySelectorAll('.vl-resp button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.r === r));
+    });
+  }
+
+  // "Día 0" → Día 0 · "3 días" → 3 días · "+30 días" → +30 días · "72 horas"
+  function cuando(s) {
+    const t = String(s).trim();
+    let m = t.match(/^(d[ií]a)\s+(\d+)$/i);
+    if (m) return '<div class="vl-cuando"><span class="vl-pre">' + esc(m[1]) + '</span><b>' + m[2] + '</b></div>';
+    m = t.match(/^(\+)?\s*(\d+(?:[.,]\d+)?)\s*(.*)$/);
+    if (m) return '<div class="vl-cuando">' + (m[1] ? '<sup>+</sup>' : '') + '<b>' + m[2] + '</b>' + (m[3] ? '<span>' + esc(m[3]) + '</span>' : '') + '</div>';
+    return '<div class="vl-cuando vl-txt"><b>' + esc(t) + '</b></div>';
+  }
+
+  // Plazos: lista de {cuando, texto, fuente}
+  function plazos(cont, lista) {
+    cont.innerHTML = '<ol class="vl-plazos" style="--vl-n:' + lista.length + '">'
+      + lista.map((p) => '<li class="vl-plazo">' + cuando(p.cuando) + '<i class="vl-nodo" aria-hidden="true"></i><p>' + esc(p.texto) + '</p>' + (p.fuente ? ref(p.fuente) : '') + '</li>').join('')
+      + '</ol>';
+  }
+
+  // Fichas: lista de {titulo, texto, fuente, destacada}; se insertan directo en la grilla del contenedor
+  function fichas(cont, lista) {
+    cont.innerHTML = lista.map((a) => '<article class="vl-ficha' + (a.destacada ? ' vl-destacada' : '') + '"><h3>' + esc(a.titulo) + '</h3><p>' + esc(a.texto) + '</p>' + (a.fuente ? ref(a.fuente) : '') + '</article>').join('');
+  }
+
+  return { esc, ref, texto, clausulas, enlazar, plazos, fichas };
+})();
+</script>
+<style id="menu-movil">
+/* Menú móvil común de verticelegal.cl (se edita en sitio-comun/menu-movil.css y se aplica con aplicar_pie.py) */
+.mm-boton{align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 12px;margin:0;border:1px solid #D3DFDA;border-radius:2px;background:#fff;color:#0E4D40;font:600 12px/1 'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-boton:focus-visible,.mm-cerrar:focus-visible{outline:2px solid #A88449;outline-offset:2px}
+.mm-lineas{position:relative;display:block;width:20px;height:14px}
+.mm-lineas i{position:absolute;left:0;width:100%;height:1.6px;background:currentColor;transition:transform .25s,opacity .2s}
+.mm-lineas i:nth-child(1){top:0}.mm-lineas i:nth-child(2){top:6px;width:70%}.mm-lineas i:nth-child(3){top:12px}
+/* páginas de herramientas: en celular, logo + "Agendar" + botón de menú en una sola línea */
+.top .mm-boton{display:none}
+@media (max-width:560px){
+  .top.mm-top .wrap{gap:8px;flex-wrap:nowrap}
+  .top.mm-top .menu{margin-left:auto;flex-wrap:nowrap}
+  .top.mm-top .menu a.btn{padding:10px 14px;font-size:0;white-space:nowrap}
+  .top.mm-top .menu a.btn::after{content:"Agendar";font-size:15px}
+  .top .mm-boton{display:inline-flex;flex:none;padding:0}
+  .top .mm-boton > span:not(.mm-lineas){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+}
+/* portada y fichas del equipo: el ícono de tres líneas existente pasa a ser el botón del menú */
+.menu-toggle.mm-boton{border:0;background:transparent;padding:0;min-width:44px}
+.menu-toggle.mm-boton .mm-lineas{width:24px;height:16px;margin:0 auto}
+.menu-toggle.mm-boton .mm-lineas i:nth-child(2){top:7px}.menu-toggle.mm-boton .mm-lineas i:nth-child(3){top:14px}
+
+.mm-hoja{position:fixed;inset:0;z-index:3000;display:flex;flex-direction:column;background:#0A2F28;color:#fff;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.mm-hoja.abierta{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+.mm-hoja::before{content:"";position:fixed;inset:10px;border:1px solid rgba(217,192,143,.22);pointer-events:none}
+.mm-cab{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 8px 26px}
+.mm-logo{font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:26px;font-weight:700;color:#fff;text-decoration:none}
+.mm-logo span{color:#D9C08F}
+.mm-cerrar{position:relative;width:44px;height:44px;border:1px solid rgba(217,192,143,.45);border-radius:2px;background:transparent;color:#D9C08F;cursor:pointer}
+.mm-cerrar::before,.mm-cerrar::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:1.6px;background:currentColor;transform:rotate(45deg)}
+.mm-cerrar::after{transform:rotate(-45deg)}
+.mm-cuerpo{padding:8px 30px 34px}
+.mm-t{margin:18px 0 6px;font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#D9C08F}
+.mm-lista{list-style:none;margin:0;padding:0}
+.mm-principal a{display:flex;align-items:baseline;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(217,192,143,.16);font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:27px;font-weight:700;line-height:1.15;color:#fff;text-decoration:none}
+.mm-principal a::after{content:"\2192";font-family:'Outfit',system-ui,sans-serif;font-size:15px;color:rgba(217,192,143,.7)}
+.mm-herr a{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15.5px;font-weight:500;line-height:1.35;color:#E4EEEA;text-decoration:none}
+.mm-herr a span{flex:none;width:22px;font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:18px;font-weight:700;color:#D9C08F;font-variant-numeric:lining-nums}
+.mm-lista a[aria-current="page"]{color:#D9C08F}
+.mm-lista a[aria-current="page"]::after{content:"Estás aquí";font-family:'Outfit',system-ui,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D9C08F;margin-left:auto}
+.mm-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;padding:15px 20px;border:1px solid #D9C08F;border-radius:2px;background:#D9C08F;color:#0A2F28;font-size:13.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.mm-cta::after{content:"\2192";font-size:16px}
+.mm-pie{margin:18px 0 0;font-size:13px;color:#9DB8AF}
+.mm-pie a{color:#E4EEEA}
+html.mm-bloqueo,html.mm-bloqueo body{overflow:hidden}
+@media (prefers-reduced-motion:reduce){ .mm-hoja,.mm-hoja.abierta{transition:none;transform:none} }
+@media (min-width:1191px){ .mm-hoja{display:none} }
+.mm-hoja[hidden]{display:none}
+/* el desplegable antiguo de la portada y del equipo queda reemplazado por esta hoja */
+.navbar .nav-links.show{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><b>§</b><span>Vértice <i>|</i> Legal</span></a>
+    <nav class="menu" aria-label="Navegación">
+      <a href="/">Inicio</a>
+      <a href="/proteccion-de-datos/">Multas por datos personales</a>
+      <a class="btn" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    </nav>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Chile · Compliance, datos personales y laboral</p>
+      <h1>Calendario regulatorio de compliance</h1>
+      <p class="sub">Las fechas que tu empresa no puede pasar por alto, cada una con el artículo exacto de la ley que la fija. Haz clic en cualquier fuente y te llevamos a la frase subrayada en la Biblioteca del Congreso Nacional.</p>
+      <ul class="sellos" id="sellos"></ul>
+      <p class="actualizado" id="actualizado"></p>
+    </div>
+    <aside class="cuenta" aria-label="Cuenta regresiva de la Ley 21.719">
+      <p class="et">Ley 21.719 · Datos personales</p>
+      <p class="t" id="c-t">Rige el 15 de octubre de 2027</p>
+      <div class="reloj" id="reloj"></div>
+      <p class="nota" id="c-nota"></p>
+      <p class="prox" id="c-prox"></p>
+    </aside>
+  </div>
+</section>
+
+<section class="panel" aria-label="Filtros">
+  <div class="wrap">
+    <div class="fila" role="group" aria-labelledby="l-perfil"><span class="lbl" id="l-perfil">Mi empresa…</span><span id="f-perfil" class="fila-chips"></span></div>
+    <div class="fila" role="group" aria-labelledby="l-area"><span class="lbl" id="l-area">Áreas</span><span id="f-area" class="fila-chips"></span></div>
+    <div class="pie-filtros">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px">
+        <div class="seg" role="group" aria-label="Qué hitos mostrar" id="f-ver">
+          <button type="button" data-v="todos">Todos</button>
+          <button type="button" data-v="proximos">Lo que viene</button>
+          <button type="button" data-v="pasados">Ya rige</button>
+        </div>
+        <span class="resumen" id="resumen" aria-live="polite"></span>
+        <button type="button" class="lnk" id="limpiar" hidden>Quitar filtros</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button type="button" class="bt" id="copiar-vista">Copiar enlace a esta vista</button>
+        <button type="button" class="bt principal" id="ics-todo">Agregar lo que viene a mi calendario</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap" id="contenido">
+  <section class="tarjeta" aria-labelledby="t-linea">
+    <h2 id="t-linea">Línea de tiempo</h2>
+    <p class="bajada">Cada punto es un hito; los puntos huecos ya rigen. Pasa el cursor para ver de qué se trata y haz clic para ir al detalle.</p>
+    <div class="linea-cont"><div class="linea" id="linea"></div></div>
+  </section>
+
+  <section id="s-prox" aria-labelledby="t-prox">
+    <div class="seccion-t"><h2 id="t-prox">Lo que viene</h2><p id="b-prox"></p></div>
+    <div id="l-prox"></div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-t">
+    <div>
+      <p class="et">Vértice Legal · Compliance y datos personales</p>
+      <h2 id="cta-t">¿Tu empresa llega preparada a estas fechas?</h2>
+      <p>Te ayudamos a ordenar las obligaciones que te aplican, priorizar lo urgente e implementar modelos de prevención y cumplimiento antes de que se puedan fiscalizar.</p>
+    </div>
+    <div class="acc2">
+      <a class="a1" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-cta">Agendar una reunión</a>
+      <a class="a2" href="/mpd/">Hacer el autodiagnóstico gratuito (Ley 20.393)</a>
+    </div>
+  </section>
+
+  <section id="s-pas" aria-labelledby="t-pas">
+    <div class="seccion-t"><h2 id="t-pas">Ya rige: lo que tu empresa ya debería cumplir</h2><p id="b-pas"></p></div>
+    <div id="l-pas"></div>
+  </section>
+
+  <section class="tarjeta notas" id="metodologia" style="margin-top:26px">
+    <h2>Sobre las fuentes</h2>
+    <ul>
+      <li>Cada fecha sale del texto oficial de la norma publicado por la <b>Biblioteca del Congreso Nacional (LeyChile)</b>. Las citas se verifican de forma automática contra ese texto: si una ley cambia, el calendario avisa para revisarla.</li>
+      <li>Cada cita § abre la norma en el artículo indicado y subraya la frase citada (funciona en Chrome, Edge, Safari y Firefox recientes).</li>
+      <li>Cuando la ley fija un plazo y no una fecha (por ejemplo, “dentro de los diez días siguientes”), la fecha mostrada es un cálculo de Vértice Legal y se marca como <b>calculada</b>.</li>
+      <li id="m-normas"></li>
+      <li>Esta página es informativa y no constituye asesoría legal. Para saber qué obligaciones aplican a tu empresa en concreto, <a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener">conversemos</a>.</li>
+    </ul>
+  </section>
+</main>
+
+<!-- MENÚ MÓVIL -->
+<div class="mm-hoja" id="mm-hoja" role="dialog" aria-modal="true" aria-label="Menú de Vértice Legal" hidden>
+  <div class="mm-cab">
+    <a class="mm-logo" href="/">§ Vértice <span>|</span> Legal</a>
+    <button type="button" class="mm-cerrar" id="mm-cerrar" aria-label="Cerrar el menú"></button>
+  </div>
+  <nav class="mm-cuerpo" aria-label="Menú principal">
+    <p class="mm-t">El estudio</p>
+    <ul class="mm-lista mm-principal">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/#nosotros">Nosotras</a></li>
+      <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+      <li><a href="/#equipo">Equipo</a></li>
+      <li><a href="/#blog">Blog</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
+    </ul>
+    <p class="mm-t">Herramientas gratuitas</p>
+    <ul class="mm-lista mm-herr">
+      <li><a href="/mpd/"><span>01</span>Autodiagnóstico MPD (Ley 20.393)</a></li>
+      <li><a href="/estadisticas-delictuales/"><span>02</span>Estadísticas delictuales de Chile</a></li>
+      <li><a href="/calendario-regulatorio/"><span>03</span>Calendario regulatorio de compliance</a></li>
+      <li><a href="/datos-personales-chile/"><span>04</span>Datos personales en Chile</a></li>
+      <li><a href="/proteccion-de-datos/"><span>05</span>Multas por protección de datos</a></li>
+      <li><a href="/ciberseguridad/"><span>06</span>¿Eres operador de importancia vital?</a></li>
+      <li><a href="/proveedores-del-estado/"><span>07</span>¿Puedes venderle al Estado?</a></li>
+      <li><a href="/mercado-publico/"><span>08</span>Licitaciones abiertas del Estado</a></li>
+      <li><a href="/multas-empresas-chile/"><span>09</span>Multas a empresas en Chile</a></li>
+      <li><a href="/ley-karin/"><span>10</span>Ley Karin en cifras</a></li>
+    </ul>
+    <a class="mm-cta" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    <p class="mm-pie">o escríbenos al <a href="https://wa.me/56989029993" target="_blank" rel="noopener">+56 9 8902 9993</a></p>
+  </nav>
+</div>
+<script>
+(function () {
+  var hoja = document.getElementById('mm-hoja');
+  if (!hoja || hoja.dataset.listo) return;
+  hoja.dataset.listo = '1';
+  var cerrar = document.getElementById('mm-cerrar');
+  var raiz = document.documentElement;
+  var origen = null;
+  var lineas = '<span class="mm-lineas" aria-hidden="true"><i></i><i></i><i></i></span>';
+  var botones = [];
+
+  // 1) Portada y fichas del equipo: el ícono existente se reemplaza por un botón real (sin el menú antiguo)
+  document.querySelectorAll('.navbar .menu-toggle').forEach(function (viejo) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'menu-toggle mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas;
+    viejo.parentNode.replaceChild(b, viejo);
+    botones.push(b);
+  });
+  // 2) Páginas de herramientas: botón "Menú" junto al logo (visible solo en celular)
+  var cab = document.querySelector('.top .wrap');
+  if (cab && !document.querySelector('.top .menu a.link')) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas + '<span>Menú</span>';
+    cab.appendChild(b);
+    cab.closest('.top').classList.add('mm-top');
+    botones.push(b);
+  }
+
+  // Página actual
+  var aqui = location.pathname.replace(/index\.html$/, '');
+  hoja.querySelectorAll('.mm-herr a').forEach(function (a) {
+    if (a.getAttribute('href') === aqui) a.setAttribute('aria-current', 'page');
+  });
+  // En la portada los enlaces internos no recargan la página
+  if (aqui === '/') {
+    hoja.querySelectorAll('.mm-principal a[href^="/#"]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href').slice(1)); });
+  }
+
+  function abrir(b) {
+    origen = b;
+    hoja.hidden = false;
+    raiz.classList.add('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'true'); });
+    requestAnimationFrame(function () { hoja.classList.add('abierta'); cerrar.focus(); });
+  }
+  function ocultar(devolverFoco) {
+    if (hoja.hidden) return;
+    hoja.classList.remove('abierta');
+    raiz.classList.remove('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+    setTimeout(function () { if (!hoja.classList.contains('abierta')) hoja.hidden = true; }, 260);
+    if (devolverFoco && origen) origen.focus();
+  }
+  botones.forEach(function (b) {
+    b.setAttribute('aria-controls', 'mm-hoja');
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () { abrir(b); });
+  });
+  cerrar.addEventListener('click', function () { ocultar(true); });
+  hoja.addEventListener('click', function (e) { if (e.target.closest('a')) ocultar(false); });
+  document.addEventListener('keydown', function (e) {
+    if (hoja.hidden) return;
+    if (e.key === 'Escape') { ocultar(true); return; }
+    if (e.key === 'Tab') {
+      var f = hoja.querySelectorAll('a[href],button');
+      var primero = f[0], ultimo = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === primero) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
+    }
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1190) ocultar(false); });
+})();
+</script>
+<!-- /MENÚ MÓVIL -->
+<!-- PIE COMÚN -->
+<footer class="pie">
+  <div class="pie-wrap">
+    <div class="pie-marca">
+      <a class="pie-logo" href="/">§ Vértice <i>|</i> Legal</a>
+      <p>Estudio jurídico boutique especializado en protección de datos personales y compliance. Acompañamos a directorios y empresas en la gestión de sus riesgos más críticos.</p>
+      <a class="pie-red" href="https://www.linkedin.com/company/v%C3%A9rtice-legal/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    </div>
+    <nav class="pie-col" aria-label="El estudio">
+      <p class="pie-t">El estudio</p>
+      <ul>
+        <li><a href="/#nosotros">Nosotras</a></li>
+        <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+        <li><a href="/#equipo">Equipo</a></li>
+        <li><a href="/#blog">Blog</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <nav class="pie-col" aria-label="Herramientas gratuitas">
+      <p class="pie-t">Herramientas gratuitas</p>
+      <ul>
+        <li><a href="/mpd/">Autodiagnóstico MPD (Ley 20.393)</a></li>
+        <li><a href="/estadisticas-delictuales/">Estadísticas delictuales de Chile</a></li>
+        <li><a href="/calendario-regulatorio/">Calendario regulatorio de compliance</a></li>
+        <li><a href="/datos-personales-chile/">Datos personales en Chile</a></li>
+        <li><a href="/proteccion-de-datos/">Multas por protección de datos</a></li>
+        <li><a href="/ciberseguridad/">¿Eres operador de importancia vital?</a></li>
+        <li><a href="/proveedores-del-estado/">¿Puedes venderle al Estado?</a></li>
+        <li><a href="/mercado-publico/">Licitaciones abiertas del Estado</a></li>
+        <li><a href="/multas-empresas-chile/">Multas a empresas en Chile</a></li>
+        <li><a href="/ley-karin/">Ley Karin en cifras</a></li>
+      </ul>
+    </nav>
+    <div class="pie-col">
+      <p class="pie-t">Contacto</p>
+      <address>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Apoquindo%207935%2C%20Las%20Condes" target="_blank" rel="noopener">Av. Apoquindo N° 7935, oficina B 718<br>Las Condes, Santiago, Chile</a></li>
+          <li><a href="tel:+56989029993">+56 9 8902 9993</a></li>
+          <li><a href="mailto:contacto@verticelegal.cl">contacto@verticelegal.cl</a></li>
+          <li><a href="https://wa.me/56989029993" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener">Agendar reunión</a></li>
+        </ul>
+      </address>
+    </div>
+  </div>
+  <div class="pie-legal">
+    <p>© 2026 Vértice Legal</p>
+    <nav aria-label="Información legal">
+      <a href="/aviso-legal/">Aviso legal</a>
+      <a href="/privacidad/">Política de privacidad</a>
+      <a href="/privacidad/#cookies">Cookies</a>
+    </nav>
+    <p>Sitio creado por 3Dimension Solutions SpA</p>
+  </div>
+</footer>
+<!-- /PIE COMÚN -->
+
+<script type="application/json" id="datos-calendario">{"generado":"2026-11-24","fuente":"Biblioteca del Congreso Nacional (LeyChile)","normas":{"21719":{"nombre":"Ley 21.719","corto":"Protección de datos personales","titulo":"REGULA LA PROTECCIÓN Y EL TRATAMIENTO DE LOS DATOS PERSONALES Y CREA LA AGENCIA DE PROTECCIÓN DE DATOS PERSONALES","publicada":"2024-12-13","versionBCN":"2026-02-05","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272"},"21855":{"nombre":"Ley 21.855","corto":"Posterga la Ley 21.719","titulo":"MODIFICA LA LEY N° 21.719, QUE REGULA LA PROTECCIÓN Y EL TRATAMIENTO DE LOS DATOS PERSONALES Y CREA LA AGENCIA DE PROTECCIÓN DE DATOS PERSONALES, EN EL SENTIDO QUE INDICA","publicada":"2026-11-23","versionBCN":"2026-11-23","url":"https://www.bcn.cl/leychile/navegar?idNorma=1230520"},"21663":{"nombre":"Ley 21.663","corto":"Ley Marco de Ciberseguridad","titulo":"LEY MARCO DE CIBERSEGURIDAD","publicada":"2024-04-08","versionBCN":"2024-04-08","url":"https://www.bcn.cl/leychile/navegar?idNorma=1202434"},"dfl21663":{"nombre":"DFL N° 1-21.663","corto":"Fechas de la Ley Marco de Ciberseguridad","titulo":"FIJA PLANTA DE PERSONAL DE DIRECTIVOS DE LA AGENCIA NACIONAL DE CIBERSEGURIDAD Y REGULA OTRAS MATERIAS A QUE SE REFIERE EL ARTÍCULO PRIMERO TRANSITORIO DE LA LEY Nº 21.663","publicada":"2024-12-24","versionBCN":"2024-12-24","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209652"},"21561":{"nombre":"Ley 21.561","corto":"Ley de 40 horas","titulo":"MODIFICA EL CÓDIGO DEL TRABAJO CON EL OBJETO DE REDUCIR LA JORNADA LABORAL","publicada":"2023-04-26","versionBCN":"2025-07-11","url":"https://www.bcn.cl/leychile/navegar?idNorma=1191554"},"21643":{"nombre":"Ley 21.643","corto":"Ley Karin","titulo":"MODIFICA EL CÓDIGO DEL TRABAJO Y OTROS CUERPOS LEGALES, EN MATERIA DE PREVENCIÓN, INVESTIGACIÓN Y SANCIÓN DEL ACOSO LABORAL, SEXUAL O DE VIOLENCIA EN EL TRABAJO","publicada":"2024-01-15","versionBCN":"2025-01-03","url":"https://www.bcn.cl/leychile/navegar?idNorma=1200096"},"21735":{"nombre":"Ley 21.735","corto":"Reforma de pensiones","titulo":"CREA UN NUEVO SISTEMA MIXTO DE PENSIONES Y UN SEGURO SOCIAL EN EL PILAR CONTRIBUTIVO, MEJORA LA PENSIÓN GARANTIZADA UNIVERSAL Y ESTABLECE BENEFICIOS Y MODIFICACIONES REGULATORIAS QUE INDICA","publicada":"2025-03-26","versionBCN":"2025-03-26","url":"https://www.bcn.cl/leychile/navegar?idNorma=1212060"},"21595":{"nombre":"Ley 21.595","corto":"Ley de Delitos Económicos","titulo":"LEY DE DELITOS ECONÓMICOS","publicada":"2023-08-17","versionBCN":"2025-09-29","url":"https://www.bcn.cl/leychile/navegar?idNorma=1195119"},"21634":{"nombre":"Ley 21.634","corto":"Ley de Compras Públicas","titulo":"MODERNIZA LA LEY N° 19.886 Y OTRAS LEYES, PARA MEJORAR LA CALIDAD DEL GASTO PÚBLICO, AUMENTAR LOS ESTÁNDARES DE PROBIDAD Y TRANSPARENCIA E INTRODUCIR PRINCIPIOS DE ECONOMÍA CIRCULAR EN LAS COMPRAS DEL ESTADO","publicada":"2023-12-11","versionBCN":"2023-12-23","url":"https://www.bcn.cl/leychile/navegar?idNorma=1198903"}},"areas":{"datos":"Datos personales","ciber":"Ciberseguridad","penal":"Delitos económicos","laboral":"Laboral","previsional":"Previsional","compras":"Compras públicas"},"perfiles":{"datos":"Trata datos personales (clientes, trabajadores, usuarios)","trabajadores":"Tiene trabajadores","empresa":"Es persona jurídica (sociedad, fundación, etc.)","pyme":"Es pyme (empresa de menor tamaño, Ley 20.416)","esencial":"Presta servicios esenciales (energía, telecomunicaciones, banca, salud, transporte, etc.)","estado":"Contrata con el Estado (le vende bienes o le presta servicios)"},"hitos":[{"id":"delitos-economicos","fecha":"2023-08-17","area":"penal","impacto":"alto","aplica":["empresa"],"titulo":"Se publica y rige la Ley de Delitos Económicos","resumen":"Desde su publicación rigen las nuevas reglas para juzgar y sancionar los delitos económicos cometidos por personas naturales. Las reglas para empresas entraron en vigor un año después.","fuentes":[{"norma":"21595","donde":"Artículo 60","cita":"entrarán en vigor el día de su publicación en el Diario Oficial","url":"https://www.bcn.cl/leychile/navegar?idNorma=1195119&idParte=10449682#:~:text=entrar%C3%A1n%20en%20vigor%20el%20d%C3%ADa%20de%20su%20publicaci%C3%B3n%20en%20el%20Diario%20Oficial","contexto":{"antes":"… Las disposiciones de la presente ley ","cita":"entrarán en vigor el día de su publicación en el Diario Oficial","despues":", salvo las excepciones siguientes: 1."}}]},{"id":"compras-probidad","fecha":"2023-12-11","area":"compras","impacto":"medio","aplica":["estado"],"titulo":"Rigen las nuevas reglas de probidad en compras públicas","resumen":"Las normas de probidad y transparencia del Capítulo VII de la Ley 19.886 rigen desde la publicación de la Ley 21.634, antes que el resto de la reforma.","fuentes":[{"norma":"21634","donde":"Artículo primero transitorio, inciso segundo","cita":"entrarán en vigencia en el momento de publicarse esta ley en el Diario Oficial","url":"https://www.bcn.cl/leychile/navegar?idNorma=1198903&idParte=10475279#:~:text=entrar%C3%A1n%20en%20vigencia%20en%20el%20momento%20de%20publicarse%20esta%20ley%20en%20el%20Diario%20Oficial","contexto":{"antes":"… Con todo, las normas del Capítulo VII, sobre probidad y transparencia de la ley Nº 19.886 de bases sobre contratos administrativos de suministro y prestación de servicios, ","cita":"entrarán en vigencia en el momento de publicarse esta ley en el Diario Oficial","despues":", salvo respecto de los organismos regulados en los artículos tercero y décimo primero, respecto de los cuales entrará en vigencia según la regla general del inciso …"}}]},{"id":"jornada-44","fecha":"2024-04-26","area":"laboral","impacto":"medio","aplica":["trabajadores"],"titulo":"La jornada máxima baja a 44 horas semanales","resumen":"Primer escalón de la Ley de 40 horas: la jornada ordinaria máxima pasa de 45 a 44 horas a la semana.","fuentes":[{"norma":"21561","donde":"Artículo primero transitorio, N° 1","cita":"cuarenta y cuatro horas al primer año","url":"https://www.bcn.cl/leychile/navegar?idNorma=1191554&idParte=10426159#:~:text=cuarenta%20y%20cuatro%20horas%20al%20primer%20a%C3%B1o","contexto":{"antes":"… artículo 34 bis; al inciso quinto del artículo 106; al inciso segundo del artículo 109; a la letra a) del artículo 149 y al inciso final del artículo 152 ter D se reducirá a ","cita":"cuarenta y cuatro horas al primer año","despues":"; cuarenta y dos horas al tercer año y cuarenta horas al quinto año, contados desde la publicación de la presente ley en el Diario Oficial."}}]},{"id":"ley-karin","fecha":"2024-08-01","area":"laboral","impacto":"alto","aplica":["trabajadores"],"titulo":"Entra en vigencia la Ley Karin","resumen":"Todo empleador debe adoptar medidas para prevenir, investigar y sancionar el acoso sexual, laboral y la violencia en el trabajo, y tener un protocolo de prevención a disposición de sus trabajadores.","fuentes":[{"norma":"21643","donde":"Artículo primero transitorio","cita":"entrará en vigencia el primer día del sexto mes subsiguiente a su publicación","url":"https://www.bcn.cl/leychile/navegar?idNorma=1200096&idParte=10485710#:~:text=entrar%C3%A1%20en%20vigencia%20el,subsiguiente%20a%20su%20publicaci%C3%B3n","contexto":{"antes":"Artículo primero.- La presente ley ","cita":"entrará en vigencia el primer día del sexto mes subsiguiente a su publicación","despues":" en el Diario Oficial, periodo en el que deberá dictarse la norma de carácter general y el Reglamento al que hacen referencia las modificaciones establecidas en los …"}},{"norma":"21643","donde":"Artículo 1, que agrega el art. 211-A al Código del Trabajo","cita":"Los empleadores deberán elaborar y poner a disposición de las trabajadoras y de los trabajadores un protocolo de prevención","url":"https://www.bcn.cl/leychile/navegar?idNorma=1200096&idParte=10485704#:~:text=Los%20empleadores%20deber%C3%A1n%20elaborar,trabajadores%20un%20protocolo%20de%20prevenci%C3%B3n","contexto":{"antes":"… ","cita":"Los empleadores deberán elaborar y poner a disposición de las trabajadoras y de los trabajadores un protocolo de prevención","despues":" del acoso sexual, laboral y violencia en el trabajo, a través de los organismos administradores de la ley N° 16."}}]},{"id":"delitos-economicos-empresas","fecha":"2024-09-01","area":"penal","impacto":"alto","aplica":["empresa"],"titulo":"Nueva responsabilidad penal de las empresas (Ley 20.393 reformada)","resumen":"Entran en vigor las modificaciones de la Ley de Delitos Económicos a la Ley 20.393. Para eximirse de responsabilidad penal, la empresa necesita un modelo de prevención de delitos efectivamente implementado.","accion":{"texto":"Haz el autodiagnóstico de tu modelo de prevención","url":"/mpd/"},"fuentes":[{"norma":"21595","donde":"Artículo 60, N° 1","cita":"entrarán en vigor el primer día del decimotercer mes siguiente al de su publicación","url":"https://www.bcn.cl/leychile/navegar?idNorma=1195119&idParte=10449682#:~:text=entrar%C3%A1n%20en%20vigor%20el%20primer,al%20de%20su%20publicaci%C3%B3n","contexto":{"antes":"… modificaciones que el artículo 50 de la presente ley introduce en la ley N° 20.393, que Establece la responsabilidad penal de las personas jurídicas en los delitos que indica, ","cita":"entrarán en vigor el primer día del decimotercer mes siguiente al de su publicación","despues":"."}},{"norma":"21595","donde":"Artículo 50, que reemplaza el art. 4 de la Ley 20.393","cita":"Se entenderá que un modelo de prevención de delitos efectivamente implementado por la persona jurídica","url":"https://www.bcn.cl/leychile/navegar?idNorma=1195119&idParte=10449671#:~:text=Se%20entender%C3%A1%20que%20un,por%20la%20persona%20jur%C3%ADdica","contexto":{"antes":"… ","cita":"Se entenderá que un modelo de prevención de delitos efectivamente implementado por la persona jurídica","despues":" es adecuado para los efectos de eximirla de responsabilidad penal cuando, en la medida exigible a su objeto social, giro, tamaño, complejidad, recursos y a las …"}}]},{"id":"compras-general","fecha":"2024-12-12","area":"compras","impacto":"alto","aplica":["estado"],"titulo":"Rige la nueva Ley de Compras Públicas","resumen":"Entra en vigencia la mayor parte de la reforma a la Ley 19.886, que cambia las reglas para ofertar y contratar con el Estado.","fuentes":[{"norma":"21634","donde":"Artículo primero transitorio, inciso primero","cita":"entrarán en vigencia un año después de su publicación en el Diario Oficial","url":"https://www.bcn.cl/leychile/navegar?idNorma=1198903&idParte=10475279#:~:text=entrar%C3%A1n%20en%20vigencia%20un,publicaci%C3%B3n%20en%20el%20Diario%20Oficial","contexto":{"antes":"Artículo primero transitorio.- Las normas de la presente ley ","cita":"entrarán en vigencia un año después de su publicación en el Diario Oficial","despues":"."}}]},{"id":"anci-inicio","fecha":"2025-01-01","area":"ciber","impacto":"alto","aplica":["esencial"],"titulo":"Parte la Agencia Nacional de Ciberseguridad y rige la Ley Marco","resumen":"La ANCI inicia sus actividades y entra en vigencia la mayoría de las normas de la Ley 21.663, que se aplica a quienes prestan servicios calificados como esenciales y a los operadores de importancia vital.","fuentes":[{"norma":"dfl21663","donde":"Artículo 1°","cita":"la fecha de iniciación de actividades de la Agencia Nacional de Ciberseguridad será el 1 de enero de 2025","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209652&idParte=10529896#:~:text=la%20fecha%20de%20iniciaci%C3%B3n%20de%20actividades%20de%20la%20Agencia%20Nacional%20de%20Ciberseguridad%20ser%C3%A1%20el%201%20de%20enero%20de%202025","contexto":{"antes":"Artículo 1º.- Determínase que ","cita":"la fecha de iniciación de actividades de la Agencia Nacional de Ciberseguridad será el 1 de enero de 2025","despues":"."}},{"norma":"21663","donde":"Artículo 4°","cita":"se aplicará a las instituciones que presten servicios calificados como esenciales","url":"https://www.bcn.cl/leychile/navegar?idNorma=1202434&idParte=10496166#:~:text=se%20aplicar%C3%A1%20a%20las%20instituciones%20que%20presten%20servicios%20calificados%20como%20esenciales","contexto":{"antes":"… La presente ley ","cita":"se aplicará a las instituciones que presten servicios calificados como esenciales","despues":" según lo establecido en los incisos segundo y tercero de este artículo y a aquellas que sean calificadas como operadores de importancia vital, de conformidad con lo …"}}]},{"id":"ciber-reporte","fecha":"2025-03-01","area":"ciber","impacto":"alto","aplica":["esencial"],"titulo":"Obligación de reportar ciberataques y régimen de sanciones","resumen":"Rigen la calificación de operadores de importancia vital, sus deberes específicos, el deber de reportar al CSIRT Nacional los ciberataques e incidentes con efectos significativos y el título de infracciones y sanciones.","fuentes":[{"norma":"dfl21663","donde":"Artículo 2°","cita":"cuya fecha de entrada en vigencia será el 1 de marzo de 2025","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209652&idParte=10529897#:~:text=cuya%20fecha%20de%20entrada,de%20marzo%20de%202025","contexto":{"antes":"… vigencia de las normas establecidas en la ley N° 21.663 será el 1 de enero de 2025 con excepción de lo dispuesto en los artículos 5°, 8°, 9° y Título VII de la ley N° 21.663, ","cita":"cuya fecha de entrada en vigencia será el 1 de marzo de 2025","despues":"."}},{"norma":"21663","donde":"Artículo 9°","cita":"tendrán la obligación de reportar al CSIRT Nacional los ciberataques e incidentes de ciberseguridad","url":"https://www.bcn.cl/leychile/navegar?idNorma=1202434&idParte=10496172#:~:text=tendr%C3%A1n%20la%20obligaci%C3%B3n%20de%20reportar%20al%20CSIRT%20Nacional%20los%20ciberataques%20e%20incidentes%20de%20ciberseguridad","contexto":{"antes":"… Todas las instituciones públicas y privadas señaladas en el artículo 4° ","cita":"tendrán la obligación de reportar al CSIRT Nacional los ciberataques e incidentes de ciberseguridad","despues":" que puedan tener efectos significativos en los términos del artículo 27, tan pronto les sea posible y conforme al siguiente esquema: a) Dentro del plazo máximo de tres …"}}]},{"id":"compras-18-meses","fecha":"2025-06-12","area":"compras","impacto":"medio","aplica":["estado"],"titulo":"Subasta inversa electrónica, diálogo competitivo y economía circular","resumen":"Rigen los contratos para la innovación, el diálogo competitivo de innovación, la subasta inversa electrónica y la ley de economía circular en las compras del Estado.","fuentes":[{"norma":"21634","donde":"Artículo primero transitorio, inciso primero","cita":"entrarán en vigencia dieciocho meses después de la publicación de la presente ley","url":"https://www.bcn.cl/leychile/navegar?idNorma=1198903&idParte=10475279#:~:text=entrar%C3%A1n%20en%20vigencia%20dieciocho%20meses%20despu%C3%A9s%20de%20la%20publicaci%C3%B3n%20de%20la%20presente%20ley","contexto":{"antes":"… Excepcionalmente, ","cita":"entrarán en vigencia dieciocho meses después de la publicación de la presente ley","despues":" las disposiciones contenidas en los numerales 4, 5 y 6 del literal d) del artículo 7° del artículo primero, sobre Contratos para la Innovación, Diálogo Competitivo de …"}}]},{"id":"pension-1","fecha":"2025-08-01","area":"previsional","impacto":"medio","aplica":["trabajadores"],"titulo":"Comienza la cotización de cargo del empleador: 1%","resumen":"La reforma de pensiones crea una cotización que paga el empleador sobre la remuneración imponible de cada trabajador afiliado. Parte en 1% y sube cada agosto hasta llegar a 8,5%.","fuentes":[{"norma":"21735","donde":"Artículo cuarto transitorio, letra a)","cita":"la tasa de cotización será de 1,0%","url":"https://www.bcn.cl/leychile/navegar?idNorma=1212060&idParte=10542943#:~:text=la%20tasa%20de%20cotizaci%C3%B3n%20ser%C3%A1%20de%201%2C0%25","contexto":{"antes":"… a) A partir del primer día del quinto mes siguiente a la publicación de esta ley, ","cita":"la tasa de cotización será de 1,0%","despues":" de las remuneraciones imponibles de las y los trabajadores."}},{"norma":"21735","donde":"Artículo 1","cita":"Establécese una cotización de cargo de los empleadores de un 8,5%","url":"https://www.bcn.cl/leychile/navegar?idNorma=1212060&idParte=10542845#:~:text=Establ%C3%A9cese%20una%20cotizaci%C3%B3n%20de%20cargo%20de%20los%20empleadores%20de%20un%208%2C5%25","contexto":{"antes":"Artículo 1.- ","cita":"Establécese una cotización de cargo de los empleadores de un 8,5%","despues":" de la remuneración imponible del trabajador o trabajadora afiliada al Sistema de Pensiones establecido en el decreto ley N° 3."}}]},{"id":"jornada-42","fecha":"2026-04-26","area":"laboral","impacto":"medio","aplica":["trabajadores"],"titulo":"La jornada máxima baja a 42 horas semanales","resumen":"Segundo escalón de la Ley de 40 horas.","fuentes":[{"norma":"21561","donde":"Artículo primero transitorio, N° 1","cita":"cuarenta y dos horas al tercer año","url":"https://www.bcn.cl/leychile/navegar?idNorma=1191554&idParte=10426159#:~:text=cuarenta%20y%20dos%20horas%20al%20tercer%20a%C3%B1o","contexto":{"antes":"… artículo 106; al inciso segundo del artículo 109; a la letra a) del artículo 149 y al inciso final del artículo 152 ter D se reducirá a cuarenta y cuatro horas al primer año; ","cita":"cuarenta y dos horas al tercer año","despues":" y cuarenta horas al quinto año, contados desde la publicación de la presente ley en el Diario Oficial."}}]},{"id":"pension-3-5","fecha":"2026-08-01","area":"previsional","impacto":"medio","aplica":["trabajadores"],"titulo":"La cotización del empleador sube a 3,5%","resumen":"Segundo escalón de la cotización de cargo del empleador creada por la reforma de pensiones.","fuentes":[{"norma":"21735","donde":"Artículo cuarto transitorio, letra b)","cita":"la tasa de cotización será de 3,5%","url":"https://www.bcn.cl/leychile/navegar?idNorma=1212060&idParte=10542943#:~:text=la%20tasa%20de%20cotizaci%C3%B3n%20ser%C3%A1%20de%203%2C5%25","contexto":{"antes":"… b) A partir del primer día del mes décimo séptimo siguiente al de la publicación de esta ley, ","cita":"la tasa de cotización será de 3,5%","despues":" de las remuneraciones imponibles de las y los trabajadores."}}]},{"id":"ley21855-publicacion","fecha":"2026-11-23","area":"datos","impacto":"medio","aplica":["datos"],"titulo":"Se publica la Ley 21.855: la Ley de Datos Personales se posterga","resumen":"Mueve la entrada en vigencia de la Ley 21.719 del 1 de diciembre de 2026 al 15 de octubre de 2027 y amplía el Consejo Directivo de la Agencia de Protección de Datos Personales de tres a cinco consejeros. No cambia las obligaciones ni las multas: solo da más tiempo para prepararse.","fuentes":[{"norma":"21855","donde":"Artículo único, N° 2","cita":"15 de octubre de 2027","url":"https://www.bcn.cl/leychile/navegar?idNorma=1230520&idParte=10619184#:~:text=15%20de%20octubre%20de%202027","contexto":{"antes":"… Sustitúyese, en el artículo primero transitorio, la frase \"día primero del mes vigésimo cuarto posterior a la publicación de esta ley en el Diario Oficial\" por \"","cita":"15 de octubre de 2027","despues":"."}},{"norma":"21855","donde":"Artículo único, N° 1, letra a)","cita":"por \"cinco consejeros\"","url":"https://www.bcn.cl/leychile/navegar?idNorma=1230520&idParte=10619184#:~:text=por%20%22cinco%20consejeros%22","contexto":{"antes":"… Reemplázase, en el inciso primero, la expresión \"tres consejeros\" ","cita":"por \"cinco consejeros\"","despues":"."}}]},{"id":"agencia-propuesta","corto":"Propuesta al Senado del Consejo de la Agencia","fecha":"2026-12-03","aprox":"10 días desde la publicación de la Ley 21.855 (23 de noviembre de 2026)","area":"datos","impacto":"bajo","aplica":["datos"],"titulo":"Plazo para proponer al Senado el Consejo de la Agencia de Protección de Datos","resumen":"Como faltan menos de doce meses para que rija la Ley 21.719, el Presidente de la República debe proponer al Senado a los cinco primeros consejeros de la Agencia dentro de los diez días siguientes a la publicación de la Ley 21.855.","fuentes":[{"norma":"21855","donde":"Artículo segundo transitorio","cita":"dentro de los diez días siguientes a la referida publicación","url":"https://www.bcn.cl/leychile/navegar?idNorma=1230520&idParte=10619187#:~:text=dentro%20de%20los%20diez%20d%C3%ADas%20siguientes%20a%20la%20referida%20publicaci%C3%B3n","contexto":{"antes":"… artículo único de la presente ley, la primera designación de los consejeros del Consejo Directivo de la Agencia de Protección de Datos Personales deberá proponerse al Senado ","cita":"dentro de los diez días siguientes a la referida publicación","despues":", conforme al procedimiento establecido en el artículo cuarto transitorio de la mencionada ley N° 21."}}]},{"id":"agencia-consejo","corto":"Plazo para nombrar el Consejo de la Agencia","fecha":"2027-01-15","aprox":"nueve meses antes del 15 de octubre de 2027","area":"datos","impacto":"medio","aplica":["datos"],"titulo":"Fecha límite para nombrar el Consejo de la Agencia de Protección de Datos","resumen":"La primera designación de los consejeros debe hacerse a más tardar nueve meses antes de la entrada en vigencia. Desde entonces el Consejo puede preparar instrucciones y normas generales, que serán obligatorias recién desde el 15 de octubre de 2027.","fuentes":[{"norma":"21719","donde":"Artículo cuarto transitorio, inciso primero","cita":"a más tardar, nueve meses antes de la entrada en vigencia de la presente ley","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527473#:~:text=a%20m%C3%A1s%20tardar%2C%20nueve%20meses%20antes%20de%20la%20entrada%20en%20vigencia%20de%20la%20presente%20ley","contexto":{"antes":"Artículo cuarto.- La primera designación de los consejeros del Consejo Directivo de la Agencia de Protección de Datos Personales se hará, ","cita":"a más tardar, nueve meses antes de la entrada en vigencia de la presente ley","despues":"."}},{"norma":"21719","donde":"Artículo cuarto transitorio","cita":"sólo tendrá fuerza obligatoria a partir de la entrada en vigencia de la presente ley","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527473#:~:text=s%C3%B3lo%20tendr%C3%A1%20fuerza%20obligatoria%20a%20partir%20de%20la%20entrada%20en%20vigencia%20de%20la%20presente%20ley","contexto":{"antes":"… b), g) y h) del artículo 30 bis, y las que establece el artículo 30 ter, ambos del artículo primero, sin perjuicio de que cualquier instrucción o norma general que dicte ","cita":"sólo tendrá fuerza obligatoria a partir de la entrada en vigencia de la presente ley","despues":"."}}]},{"id":"pension-4-25","fecha":"2027-08-01","area":"previsional","impacto":"medio","aplica":["trabajadores"],"titulo":"La cotización del empleador sube a 4,25%","resumen":"Tercer escalón de la cotización de cargo del empleador. Conviene presupuestarlo junto con la entrada en vigencia de la Ley de Datos Personales.","fuentes":[{"norma":"21735","donde":"Artículo cuarto transitorio, letra c)","cita":"la tasa de cotización será de 4,25%","url":"https://www.bcn.cl/leychile/navegar?idNorma=1212060&idParte=10542943#:~:text=la%20tasa%20de%20cotizaci%C3%B3n%20ser%C3%A1%20de%204%2C25%25","contexto":{"antes":"… c) A partir del primer día del vigésimo noveno mes siguiente al de la publicación de esta ley, ","cita":"la tasa de cotización será de 4,25%","despues":" de las remuneraciones imponibles de las y los trabajadores."}}]},{"id":"registro-bancos-datos","fecha":"2027-08-16","fechaFin":"2027-10-14","aprox":"dentro de los 60 días anteriores al 15 de octubre de 2027","area":"datos","impacto":"bajo","aplica":["datos"],"titulo":"Se elimina el antiguo registro de bancos de datos personales","resumen":"En los 60 días previos a la entrada en vigencia, el Servicio de Registro Civil e Identificación debe eliminar el registro de bancos de datos personales que contemplaba la Ley 19.628.","fuentes":[{"norma":"21719","donde":"Artículo tercero transitorio","cita":"deberá eliminar el registro de los bancos de datos personales","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527472#:~:text=deber%C3%A1%20eliminar%20el%20registro%20de%20los%20bancos%20de%20datos%20personales","contexto":{"antes":"… anteriores a la entrada en vigencia de las modificaciones a la ley N° 19.628, contenidas en el artículo primero de la presente ley, el Servicio de Registro Civil e Identificación ","cita":"deberá eliminar el registro de los bancos de datos personales","despues":" contemplado en el actual artículo 22 de la ley N° 19."}}]},{"id":"ley21719-vigencia","corto":"Rige la Ley 21.719 de Datos Personales","fecha":"2027-10-15","area":"datos","impacto":"alto","aplica":["datos"],"titulo":"Entra en vigencia la nueva Ley de Datos Personales (Ley 21.719)","resumen":"Rigen las nuevas obligaciones para quienes tratan datos personales y la Agencia de Protección de Datos Personales puede fiscalizar y sancionar. Las infracciones gravísimas se castigan con multas de hasta 20.000 UTM.","accion":{"texto":"Ver las multas de la Ley 21.719","url":"/proteccion-de-datos/#chile"},"fuentes":[{"norma":"21719","donde":"Artículo primero transitorio","cita":"entrarán en vigencia el 15 de octubre de 2027","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527470#:~:text=entrar%C3%A1n%20en%20vigencia%20el%2015%20de%20octubre%20de%202027","contexto":{"antes":"… establece normas sobre protección de los derechos de los consumidores, contenidas en los artículos primero, segundo y tercero permanentes de la presente ley, respectivamente, ","cita":"entrarán en vigencia el 15 de octubre de 2027","despues":"."}},{"norma":"21719","donde":"Artículo primero, nuevo art. 35 de la Ley 19.628","cita":"gravísimas serán sancionadas con multa de hasta 20.000 unidades tributarias mensuales","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=grav%C3%ADsimas%20ser%C3%A1n%20sancionadas%20con,20.000%20unidades%20tributarias%20mensuales","contexto":{"antes":"… c) Las infracciones ","cita":"gravísimas serán sancionadas con multa de hasta 20.000 unidades tributarias mensuales","despues":"."}}]},{"id":"jornada-40","corto":"La jornada máxima llega a 40 horas","fecha":"2028-04-26","area":"laboral","impacto":"alto","aplica":["trabajadores"],"titulo":"La jornada máxima llega a 40 horas semanales","resumen":"Último escalón de la Ley de 40 horas: la jornada ordinaria máxima queda en 40 horas a la semana.","fuentes":[{"norma":"21561","donde":"Artículo primero transitorio, N° 1","cita":"cuarenta horas al quinto año","url":"https://www.bcn.cl/leychile/navegar?idNorma=1191554&idParte=10426159#:~:text=cuarenta%20horas%20al%20quinto%20a%C3%B1o","contexto":{"antes":"… artículo 109; a la letra a) del artículo 149 y al inciso final del artículo 152 ter D se reducirá a cuarenta y cuatro horas al primer año; cuarenta y dos horas al tercer año y ","cita":"cuarenta horas al quinto año","despues":", contados desde la publicación de la presente ley en el Diario Oficial."}}]},{"id":"pension-5","fecha":"2028-08-01","area":"previsional","impacto":"medio","aplica":["trabajadores"],"titulo":"La cotización del empleador sube a 5%","resumen":"Cuarto escalón de la cotización de cargo del empleador.","fuentes":[{"norma":"21735","donde":"Artículo cuarto transitorio, letra d)","cita":"la tasa de cotización será de 5,0%","url":"https://www.bcn.cl/leychile/navegar?idNorma=1212060&idParte=10542943#:~:text=la%20tasa%20de%20cotizaci%C3%B3n%20ser%C3%A1%20de%205%2C0%25","contexto":{"antes":"… d) A partir del primer día del cuadragésimo primero mes siguiente al de la publicación de esta ley, ","cita":"la tasa de cotización será de 5,0%","despues":" de las remuneraciones imponibles de las y los trabajadores."}}]},{"id":"pymes-amonestacion","corto":"Fin de la amonestación para pymes (Ley 21.719)","fecha":"2028-10-15","aprox":"doce meses desde el 15 de octubre de 2027","area":"datos","impacto":"medio","aplica":["pyme","datos"],"titulo":"Termina el primer año de vigencia: fin de la amonestación para pymes","resumen":"Durante los primeros doce meses de la ley, cuando corresponda sancionar a una empresa de menor tamaño, la Agencia puede aplicar como sanción una amonestación por escrito. Después de esta fecha, esa alternativa ya no existe.","fuentes":[{"norma":"21719","donde":"Artículo sexto transitorio","cita":"Durante los primeros doce meses luego de la entrada en vigencia de esta ley","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527475#:~:text=Durante%20los%20primeros%20doce,vigencia%20de%20esta%20ley","contexto":{"antes":"Artículo sexto.- ","cita":"Durante los primeros doce meses luego de la entrada en vigencia de esta ley","despues":", en los casos en que proceda alguna sanción para empresas calificadas como de menor tamaño, de acuerdo a las categorías establecidas en el artículo segundo de la ley N° …"}}]},{"id":"pension-8-5","fecha":"2033-08-01","area":"previsional","impacto":"medio","aplica":["trabajadores"],"titulo":"La cotización del empleador llega a 8,5%","resumen":"Último escalón del calendario general. Si la evaluación externa de la Ley 21.713 muestra una recaudación menor a la esperada, el calendario se alarga y el 8,5% se alcanza en agosto de 2035.","fuentes":[{"norma":"21735","donde":"Artículo cuarto transitorio, letra i)","cita":"la tasa de cotización será de 8,5%","url":"https://www.bcn.cl/leychile/navegar?idNorma=1212060&idParte=10542943#:~:text=la%20tasa%20de%20cotizaci%C3%B3n%20ser%C3%A1%20de%208%2C5%25","contexto":{"antes":"… i) A partir del primer día del centésimo primero mes siguiente al de la publicación de esta ley, ","cita":"la tasa de cotización será de 8,5%","despues":" de las remuneraciones imponibles de las y los trabajadores."}},{"norma":"21735","donde":"Artículo cuarto transitorio, inciso segundo","cita":"dé cuenta de un menor efecto recaudatorio al esperado por dicha ley","url":"https://www.bcn.cl/leychile/navegar?idNorma=1212060&idParte=10542943#:~:text=d%C3%A9%20cuenta%20de%20un%20menor%20efecto%20recaudatorio%20al%20esperado%20por%20dicha%20ley","contexto":{"antes":"… Sin embargo, en caso de que la evaluación externa a que refiere el artículo final transitorio de la ley N° 21.713 ","cita":"dé cuenta de un menor efecto recaudatorio al esperado por dicha ley","despues":", que no sea compensado a través de otra fuente de ingresos tributarios, las tasas de cotización contempladas en las letras e), f), g), h) e i) se reemplazarán por las …"}}]}]}</script>
+<script>
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const D = JSON.parse($('datos-calendario').textContent || '{}');
+  if (!D.hitos) { $('actualizado').textContent = 'No se pudieron cargar los datos.'; return; }
+
+  const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const MES3 = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const nf = new Intl.NumberFormat('es-CL');
+  const aFecha = (s) => new Date(s + 'T00:00:00');
+  const HOY = new Date(); HOY.setHours(0, 0, 0, 0);
+  const DIA = 864e5;
+  const dias = (s) => Math.round((aFecha(s) - HOY) / DIA);
+  const largo = (s) => { const [a, m, d] = s.split('-'); return +d + ' de ' + MES[+m - 1] + ' de ' + a; };
+  const VIGENCIA = 'ley21719-vigencia';
+  const H = D.hitos.map((h) => ({ ...h, n: dias(h.fecha) }));
+  const porId = Object.fromEntries(H.map((h) => [h.id, h]));
+  const AREAS = Object.keys(D.areas);
+
+  // ---------- estado y textos relativos
+  function relativo(n) {
+    const a = Math.abs(n);
+    if (a === 0) return 'hoy';
+    if (a === 1) return n > 0 ? 'mañana' : 'ayer';
+    let t;
+    if (a < 45) t = a + ' días';
+    else if (a < 700) t = Math.round(a / 30.44) + ' meses';
+    else { const y = a / 365.25; t = (y % 1 < 0.25 ? 'casi ' + Math.floor(y) : (y % 1 > 0.75 ? 'casi ' + Math.ceil(y) : 'más de ' + Math.floor(y))) + ' años'; t = t.replace('casi 1 años', 'casi un año').replace('más de 1 años', 'más de un año'); }
+    return n > 0 ? 'en ' + t : 'hace ' + t;
+  }
+  function estado(h) {
+    if (h.fechaFin && h.n <= 0 && dias(h.fechaFin) >= 0) return { t: 'En curso', c: 'pronto' };
+    if (h.n > 0) return { t: (h.n <= 90 ? '⏳ ' : '') + relativo(h.n).replace(/^en/, 'En'), c: h.n <= 90 ? 'pronto' : '' };
+    if (h.n === 0) return { t: 'Hoy', c: 'pronto' };
+    return { t: 'Ya rige · ' + relativo(h.n), c: 'rige' };
+  }
+  const futuro = (h) => h.n >= 0 || (h.fechaFin && dias(h.fechaFin) >= 0);
+
+  // ---------- filtros (estado en la URL: #perfil=…&area=…&ver=…)
+  const S = { perfil: new Set(), area: new Set(), ver: 'todos' };
+  function leerHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    S.perfil = new Set((p.get('perfil') || '').split(',').filter((x) => D.perfiles[x]));
+    S.area = new Set((p.get('area') || '').split(',').filter((x) => D.areas[x]));
+    S.ver = ['todos', 'proximos', 'pasados'].includes(p.get('ver')) ? p.get('ver') : 'todos';
+    return p.get('h');
+  }
+  function hashVista() {
+    const p = new URLSearchParams();
+    if (S.perfil.size) p.set('perfil', [...S.perfil].join(','));
+    if (S.area.size) p.set('area', [...S.area].join(','));
+    if (S.ver !== 'todos') p.set('ver', S.ver);
+    return p.toString().replace(/%2C/g, ',');
+  }
+  function escribirHash() {
+    const h = hashVista();
+    history.replaceState(null, '', location.pathname + location.search + (h ? '#' + h : ''));
+  }
+  const pasa = (h) => (!S.area.size || S.area.has(h.area)) && (!S.perfil.size || h.aplica.some((x) => S.perfil.has(x)));
+
+  function pintarFiltros() {
+    $('f-perfil').innerHTML = Object.entries(D.perfiles).map(([k, v]) =>
+      '<button type="button" class="chip" data-perfil="' + k + '" aria-pressed="' + S.perfil.has(k) + '" title="' + esc(v) + '">' + esc(corto(v)) + '</button>').join('');
+    $('f-area').innerHTML = AREAS.map((k) =>
+      '<button type="button" class="chip area area-' + k + '" data-area="' + k + '" aria-pressed="' + S.area.has(k) + '"><span class="pt"></span>' + esc(D.areas[k]) + '</button>').join('');
+    document.querySelectorAll('#f-ver button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === S.ver));
+  }
+  function corto(v) { return v.replace(/\s*\(.*\)$/, ''); }
+
+  // ---------- tarjeta de un hito
+  function tarjeta(h) {
+    const [a, m, d] = h.fecha.split('-');
+    const est = estado(h);
+    const aplica = h.aplica.map((x) => corto(D.perfiles[x]).toLowerCase()).join(' · ');
+    const fuentes = h.fuentes.map((f, i) => {
+      const n = D.normas[f.norma];
+      const pub = n.publicada ? 'Publicada en el Diario Oficial el ' + largo(n.publicada) + '.' : '';
+      return '<li><a class="vl-ref" href="' + esc(f.url) + '" target="_blank" rel="noopener" data-evento="fuente">'
+        + '<span class="vl-s" aria-hidden="true">§</span><b>' + esc(n.nombre) + '</b>, ' + esc(f.donde) + '<span class="vl-f" aria-hidden="true">↗</span></a>'
+        + '<details class="vl-texto"><summary>Texto oficial</summary><blockquote>' + esc(f.contexto.antes) + '<mark>' + esc(f.contexto.cita) + '</mark>' + esc(f.contexto.despues)
+        + '<span class="pub">' + esc(n.nombre) + ' (' + esc(n.corto) + '). ' + pub + '</span></blockquote></details></li>';
+    }).join('');
+    return '<article class="hito area-' + h.area + (futuro(h) ? '' : ' pasado') + '" id="h-' + h.id + '">'
+      + '<div class="fecha"><span class="d">' + +d + '</span><span class="m">' + MES3[+m - 1] + '</span><span class="a">' + a + '</span>'
+      + (h.aprox ? '<span class="ap" title="' + esc(h.aprox) + '">calculada</span>' : '') + '</div>'
+      + '<div class="cuerpo">'
+      + '<div class="etqs"><span class="etq">' + esc(D.areas[h.area]) + '</span><span class="etq estado ' + est.c + '">' + esc(est.t) + '</span>'
+      + (h.impacto === 'alto' ? '<span class="etq alto">Alto impacto</span>' : '') + '</div>'
+      + '<h3>' + esc(h.titulo) + '</h3>'
+      + '<p class="res">' + esc(h.resumen) + '</p>'
+      + (h.aprox ? '<p class="calc">Fecha calculada: ' + esc(h.aprox) + (h.fechaFin ? ' (hasta el ' + largo(h.fechaFin) + ')' : '') + '.</p>' : '')
+      + '<p class="aplica">Aplica si tu empresa: ' + esc(aplica) + '</p>'
+      + '<div class="fuentes"><p class="lbl">Dónde está en la ley</p><ul>' + fuentes + '</ul></div>'
+      + '<div class="acc">'
+      + (h.accion ? '<a class="bt cta-h" href="' + esc(h.accion.url) + '" data-evento="accion">' + esc(h.accion.texto) + ' →</a>' : '')
+      + (futuro(h) ? '<a class="bt" href="' + gcal(h) + '" target="_blank" rel="noopener" data-evento="gcal">+ Google Calendar</a><button type="button" class="bt" data-ics="' + h.id + '">+ Outlook / iPhone (.ics)</button>' : '')
+      + '<button type="button" class="bt" data-copiar="' + h.id + '">Copiar enlace</button><span class="copiado" aria-live="polite"></span>'
+      + '</div></div></article>';
+  }
+
+  function lista(cont, hs, desc) {
+    if (!hs.length) { cont.innerHTML = '<p class="vacio">No hay hitos con estos filtros.</p>'; return; }
+    let html = '', anio = '';
+    (desc ? hs.slice().reverse() : hs).forEach((h) => {
+      const a = h.fecha.slice(0, 4);
+      if (a !== anio) { anio = a; html += '<p class="anio">' + a + '</p>'; }
+      html += tarjeta(h);
+    });
+    cont.innerHTML = html;
+  }
+
+  // ---------- línea de tiempo por carriles
+  const t0 = aFecha(H[0].fecha.slice(0, 4) + '-01-01'), t1 = aFecha((+H[H.length - 1].fecha.slice(0, 4) + 1) + '-01-01');
+  const pos = (s) => ((aFecha(s) - t0) / (t1 - t0) * 100).toFixed(2) + '%';
+  function linea() {
+    let html = '<div class="anios">';
+    for (let y = t0.getFullYear(); y < t1.getFullYear(); y++) html += '<span style="left:' + pos(y + '-01-01') + '">' + y + '</span>';
+    const hoyS = HOY.toISOString().slice(0, 10);
+    html += '<div class="hoy" style="left:' + pos(hoyS) + '"><span>Hoy</span></div></div>';
+    AREAS.forEach((k) => {
+      html += '<div class="carril area-' + k + '"><div class="nom">' + esc(D.areas[k]) + '</div><div class="pista">';
+      let prev = -99, n = 0;
+      H.filter((h) => h.area === k).forEach((h) => {
+        // puntos muy cercanos en el mismo carril: se separan hacia arriba y abajo
+        const x = parseFloat(pos(h.fecha));
+        n = x - prev < 2.6 ? n + 1 : 0; prev = x;
+        const alt = [0, -1, 1][n % 3];
+        html += '<button type="button" class="punto' + (futuro(h) ? '' : ' pasado') + (h.impacto === 'alto' ? ' alto' : '') + (pasa(h) ? '' : ' atenuado')
+          + '" style="left:' + x + '%;top:calc(50% + ' + alt * 14 + 'px)" data-ir="' + h.id + '" aria-label="' + esc(largo(h.fecha) + ': ' + h.titulo) + '"></button>';
+      });
+      html += '</div></div>';
+    });
+    globo(null, false);
+    $('linea').innerHTML = html;
+  }
+  function globo(b, mostrar) {
+    // el globo vive en <body> con posición fija: así no lo corta el contenedor con scroll
+    let g = $('globo');
+    if (!g) { g = document.createElement('div'); g.id = 'globo'; g.className = 'globo'; g.setAttribute('role', 'tooltip'); g.hidden = true; document.body.appendChild(g); }
+    if (!mostrar) { g.hidden = true; return; }
+    const h = porId[b.dataset.ir], r = b.getBoundingClientRect();
+    g.innerHTML = '<b>' + esc(largo(h.fecha)) + '</b>' + esc(h.titulo);
+    g.hidden = false;
+    const w = g.offsetWidth, alto = g.offsetHeight, cx = r.left + r.width / 2;
+    const x = Math.max(8, Math.min(cx - w / 2, document.documentElement.clientWidth - w - 8));
+    let y = r.top - alto - 10;
+    const abajo = y < 8;
+    if (abajo) y = r.bottom + 10;
+    g.classList.toggle('abajo', abajo);
+    g.style.left = x + 'px';
+    g.style.top = y + 'px';
+    g.style.setProperty('--flecha', Math.max(10, Math.min(cx - x, w - 10)) + 'px');
+  }
+  addEventListener('scroll', () => globo(null, false), { passive: true });
+  document.querySelector('.linea-cont').addEventListener('scroll', () => globo(null, false), { passive: true });
+
+  // ---------- render general
+  function render() {
+    const vis = H.filter(pasa);
+    const prox = vis.filter(futuro), pas = vis.filter((h) => !futuro(h));
+    $('s-prox').hidden = S.ver === 'pasados';
+    $('s-pas').hidden = S.ver === 'proximos';
+    lista($('l-prox'), prox, false);
+    lista($('l-pas'), pas, true);
+    $('b-prox').textContent = prox.length ? prox.length + (prox.length === 1 ? ' hito' : ' hitos') + ' por delante, del más cercano al más lejano.' : '';
+    $('b-pas').textContent = pas.length ? pas.length + (pas.length === 1 ? ' obligación que ya está vigente.' : ' obligaciones que ya están vigentes.') : '';
+    const filtrado = S.perfil.size || S.area.size;
+    $('resumen').innerHTML = filtrado
+      ? '<b>' + vis.length + '</b> de ' + H.length + ' hitos aplican · <b>' + prox.length + '</b> por delante'
+      : '<b>' + H.length + '</b> hitos · <b>' + H.filter(futuro).length + '</b> por delante';
+    $('limpiar').hidden = !(filtrado || S.ver !== 'todos');
+    linea();
+    pintarFiltros();
+  }
+
+  // ---------- calendario (.ics y Google Calendar)
+  const yyyymmdd = (s) => s.replace(/-/g, '');
+  const sig = (s) => { const d = aFecha(s); d.setDate(d.getDate() + 1); return d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0'); };
+  const urlHito = (h) => location.origin + location.pathname + '#h=' + h.id;
+  const detalle = (h) => h.resumen + '\n\nFuente: ' + h.fuentes.map((f) => D.normas[f.norma].nombre + ', ' + f.donde).join('; ') + '\n' + h.fuentes[0].url + '\n\nCalendario regulatorio de Vértice Legal: ' + urlHito(h);
+  function gcal(h) {
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(h.titulo)
+      + '&dates=' + yyyymmdd(h.fecha) + '/' + sig(h.fecha) + '&details=' + encodeURIComponent(detalle(h));
+  }
+  function ics(hs) {
+    const e = (t) => String(t).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
+    const pleg = (l) => { const out = []; while (l.length > 74) { out.push(l.slice(0, 74)); l = ' ' + l.slice(74); } out.push(l); return out.join('\r\n'); };
+    const sello = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Vertice Legal//Calendario regulatorio//ES', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Calendario regulatorio · Vértice Legal'];
+    hs.forEach((h) => {
+      L.push('BEGIN:VEVENT', 'UID:' + h.id + '@verticelegal.cl', 'DTSTAMP:' + sello, 'DTSTART;VALUE=DATE:' + yyyymmdd(h.fecha), 'DTEND;VALUE=DATE:' + sig(h.fecha),
+        'SUMMARY:' + e(h.titulo), 'DESCRIPTION:' + e(detalle(h)), 'URL:' + urlHito(h),
+        'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + e(h.titulo), 'TRIGGER:-P7D', 'END:VALARM', 'END:VEVENT');
+    });
+    L.push('END:VCALENDAR');
+    return L.map(pleg).join('\r\n');
+  }
+  function bajar(nombre, texto) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([texto], { type: 'text/calendar;charset=utf-8' }));
+    a.download = nombre; document.body.appendChild(a); a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  async function copiar(texto, avisoEl, boton) {
+    try { await navigator.clipboard.writeText(texto); } catch (e) {
+      const t = document.createElement('textarea'); t.value = texto; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); } catch (e2) { /* sin portapapeles */ } t.remove();
+    }
+    if (avisoEl) { avisoEl.textContent = 'Enlace copiado'; setTimeout(() => { avisoEl.textContent = ''; }, 2200); }
+    if (boton) { const o = boton.textContent; boton.textContent = 'Enlace copiado'; setTimeout(() => { boton.textContent = o; }, 2200); }
+  }
+
+  function irA(id) {
+    let el = $('h-' + id);
+    if (!el || el.closest('[hidden]')) { S.perfil.clear(); S.area.clear(); S.ver = 'todos'; escribirHash(); render(); el = $('h-' + id); }
+    if (!el) return;
+    el.scrollIntoView({ block: 'start' });
+    el.classList.add('destello'); setTimeout(() => el.classList.remove('destello'), 2200);
+  }
+
+  // ---------- eventos
+  document.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button, a'); if (!b) return;
+    if (b.dataset.perfil) { const k = b.dataset.perfil; S.perfil.has(k) ? S.perfil.delete(k) : S.perfil.add(k); escribirHash(); render(); }
+    else if (b.dataset.area) { const k = b.dataset.area; S.area.has(k) ? S.area.delete(k) : S.area.add(k); escribirHash(); render(); }
+    else if (b.dataset.v) { S.ver = b.dataset.v; escribirHash(); render(); }
+    else if (b.dataset.ir) { globo(b, false); irA(b.dataset.ir); }
+    else if (b.dataset.ics) { const h = porId[b.dataset.ics]; bajar(h.id + '.ics', ics([h])); }
+    else if (b.dataset.copiar) { copiar(urlHito(porId[b.dataset.copiar]), b.parentElement.querySelector('.copiado')); }
+    else if (b.id === 'limpiar') { S.perfil.clear(); S.area.clear(); S.ver = 'todos'; escribirHash(); render(); }
+    else if (b.id === 'copiar-vista') { const h = hashVista(); copiar(location.origin + location.pathname + (h ? '#' + h : ''), null, b); }
+    else if (b.id === 'ics-todo') {
+      const hs = H.filter((h) => pasa(h) && futuro(h));
+      if (hs.length) bajar('calendario-regulatorio-vertice-legal.ics', ics(hs));
+    }
+  });
+  $('linea').addEventListener('mouseover', (ev) => { const b = ev.target.closest('.punto'); if (b) globo(b, true); });
+  $('linea').addEventListener('mouseout', (ev) => { if (ev.target.closest('.punto')) globo(null, false); });
+  $('linea').addEventListener('focusin', (ev) => { const b = ev.target.closest('.punto'); if (b) globo(b, true); });
+  $('linea').addEventListener('focusout', () => globo(null, false));
+  window.addEventListener('hashchange', () => { const h = leerHash(); render(); if (h) irA(h); });
+
+  // ---------- cuenta regresiva y cabecera
+  function cuenta() {
+    const v = porId[VIGENCIA];
+    const fuente = v.fuentes[0];
+    if (v.n > 0) {
+      const meses = Math.round(v.n / 30.44);
+      $('reloj').innerHTML = '<div><b>' + nf.format(v.n) + '</b><span>días</span></div><div><b>' + meses + '</b><span>meses aprox.</span></div>';
+      $('c-t').textContent = 'Rige el ' + largo(v.fecha);
+    } else {
+      $('reloj').innerHTML = '';
+      $('c-t').textContent = 'Vigente desde el ' + largo(v.fecha);
+    }
+    const n55 = D.normas['21855'];
+    $('c-nota').innerHTML = 'Postergada por la Ley 21.855 (Diario Oficial del ' + largo(n55.publicada) + '). Antes regía el 1 de diciembre de 2026. <a href="' + esc(fuente.url) + '" target="_blank" rel="noopener">Ver en la ley ↗</a>';
+    const sig = H.find((h) => h.n > 0);
+    if (sig) $('c-prox').innerHTML = 'Próximo hito, ' + relativo(sig.n) + ': <a href="#h=' + sig.id + '"><b>' + esc(sig.titulo) + '</b></a>';
+    const citas = H.reduce((s, h) => s + h.fuentes.length, 0);
+    $('sellos').innerHTML = '<li><b>' + H.length + '</b>hitos</li><li><b>' + Object.keys(D.normas).length + '</b>normas</li><li><b>' + citas + '</b>citas textuales verificadas</li>';
+    $('actualizado').innerHTML = 'Fuente: <a href="https://www.bcn.cl/leychile/" target="_blank" rel="noopener" data-evento="fuente">' + esc(D.fuente) + ' ↗</a> · <a href="#metodologia">ver las ' + Object.keys(D.normas).length + ' normas citadas ↓</a>. Citas verificadas el ' + largo(D.generado) + '.';
+    $('m-normas').innerHTML = 'Normas incluidas: ' + Object.values(D.normas).map((n) => '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.nombre) + '</a> (' + esc(n.corto) + ')').join(', ') + '.';
+  }
+
+  // ---------- inicio
+  const inicial = leerHash();
+  cuenta();
+  render();
+  if (inicial) setTimeout(() => irA(inicial), 60);
+})();
+</script>
+</body>
+</html>

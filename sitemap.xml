@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://verticelegal.cl/</loc><lastmod>2026-11-17</lastmod><priority>1.0</priority></url>
-  <url><loc>https://verticelegal.cl/aviso-legal/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://verticelegal.cl/equipo/alejandra-castillo.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://verticelegal.cl/equipo/pablo-carrasco.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://verticelegal.cl/equipo/pilar-carrasco.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://verticelegal.cl/estadisticas-delictuales/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://verticelegal.cl/mpd/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://verticelegal.cl/privacidad/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://verticelegal.cl/proteccion-de-datos/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://verticelegal.cl/</loc><lastmod>2026-11-25</lastmod><priority>1.0</priority></url>
+  <url><loc>https://verticelegal.cl/aviso-legal/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://verticelegal.cl/calendario-regulatorio/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/ciberseguridad/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/datos-personales-chile/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/equipo/alejandra-castillo.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/equipo/pablo-carrasco.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/equipo/pilar-carrasco.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/estadisticas-delictuales/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/ley-karin/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/mercado-publico/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/mpd/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/multas-empresas-chile/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/privacidad/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://verticelegal.cl/proteccion-de-datos/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://verticelegal.cl/proveedores-del-estado/</loc><lastmod>2026-11-25</lastmod></url>
 </urlset>

@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<title>Multas a empresas en Chile: cuánto le puede costar a tu empresa no cumplir | Vértice Legal</title>
+<meta name="description" content="Las multas que ya pagan empresas chilenas por incumplir normas laborales, ambientales, financieras y antilavado. Elige tu rubro, busca empresas sancionadas y revisa cada resolución oficial (Dirección del Trabajo, SMA, CMF y UAF).">
+<meta property="og:title" content="Descubre las multas administrativas a las que se expone tu empresa | Vértice Legal">
+<meta property="og:description" content="Multas laborales, ambientales, financieras y antilavado aplicadas a empresas en Chile, por rubro y con la resolución oficial de cada una.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://verticelegal.cl/multas-empresas-chile/">
+<meta property="og:image" content="https://verticelegal.cl/multas-empresas-chile/imagen-compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://verticelegal.cl/multas-empresas-chile/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{
+    --verde:#0E4D40; --verde-osc:#0A3B31; --verde-claro:#E7F0EC; --borde:#D3DFDA; --borde-2:#B8C9C3;
+    --fondo:#F7F9F8; --superficie:#FFFFFF; --texto:#13211D; --texto-2:#44544F; --apagado:#6B7A75;
+    --oro:#A88449; --oro-claro:#D9C08F; --crema:#FBF6EC; --grilla:#E6EDEA; --rojo:#8A3B2E; --rojo-claro:#F5E6E2;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --o-dt:#A88449; --o-sma:#1F6B57; --o-cmf:#2F5D8A; --o-uaf:#8A3B2E;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--fondo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.5}
+  a{color:var(--verde)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  button,select,input{font-family:var(--sans);font-size:15px}
+  :focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+  .num{font-variant-numeric:tabular-nums}
+
+  .top{background:#fff;border-bottom:1px solid var(--borde)}
+  .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
+  .logo b{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1}
+  .logo span{font-family:var(--serif);font-size:25px;font-weight:600}
+  .logo i{font-style:normal;color:var(--oro)}
+  .menu{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+  .menu a{text-decoration:none;color:var(--texto-2);font-size:16px}
+  .menu a.btn{background:var(--verde);color:#fff;padding:10px 18px;border-radius:6px;font-weight:500}
+  .menu a.btn:hover{background:var(--verde-osc)}
+
+  /* Portada */
+  .portada{background:var(--verde-osc);color:#fff;padding:40px 0 34px;position:relative;overflow:hidden}
+  .portada::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;border:34px solid rgba(217,192,143,.12)}
+  .portada .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+  .eyebrow{margin:0 0 10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  h1{margin:0 0 12px;font-family:var(--serif);font-size:50px;line-height:1.02;font-weight:600}
+  .portada p.sub{margin:0;color:#D6E4DF;font-size:18px;max-width:640px}
+  .golpe{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:22px 22px 18px}
+  .golpe .et{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .golpe .v{margin:6px 0 4px;font-size:46px;line-height:1;font-weight:600;letter-spacing:-.01em}
+  .golpe .n{margin:0;font-size:15px;color:#D6E4DF}
+  .golpe .reloj{margin:14px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.16);font-size:14.5px;color:#E3EEEA}
+  .golpe .reloj b{color:#fff;font-size:20px}
+  .actualizado{margin:12px 0 0;font-size:13px;color:#A9C2BA}
+  .actualizado a{color:var(--oro-claro);text-decoration:underline;text-underline-offset:2px}
+  .actualizado a:hover{color:#fff}
+
+  /* Selector de rubro */
+  .selector{background:#fff;border-bottom:1px solid var(--borde);padding:18px 0 14px;position:sticky;top:0;z-index:10}
+  .selector .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+  .selector label{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--texto)}
+  .selector select{height:44px;min-width:300px;max-width:100%;border:2px solid var(--verde);border-radius:8px;background:#fff;padding:0 12px;font-size:16px;font-weight:500;color:var(--texto)}
+  .selector .ayuda{font-size:14px;color:var(--apagado)}
+
+  main{padding:22px 0 40px}
+  .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}
+  .kpi{padding:16px;min-width:0;display:flex;flex-direction:column}
+  .kpi .ent{margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado)}
+  .kpi .que{margin:2px 0 8px;font-size:15px;font-weight:600;color:var(--texto)}
+  .kpi .v{margin:0;font-size:30px;font-weight:600;line-height:1.1;overflow-wrap:anywhere}
+  .kpi .n{margin:4px 0 0;font-size:13.5px;color:var(--texto-2)}
+  .kpi .max{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--grilla);font-size:13.5px;color:var(--texto-2)}
+  .kpi .max b{color:var(--texto)}
+  .kpi .vacio{font-size:14px;color:var(--apagado);margin:6px 0 0}
+  .kpi.dt{--c:var(--o-dt)} .kpi.sma{--c:var(--o-sma)} .kpi.cmf{--c:var(--o-cmf)} .kpi.uaf{--c:var(--o-uaf)}
+
+  .tarjeta{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:18px;margin-bottom:22px;min-width:0}
+  .tarjeta h2{margin:0;font-size:20px;font-weight:600;line-height:1.3}
+  .bajada{margin:4px 0 14px;font-size:14px;color:var(--apagado)}
+  .dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+  .lienzo{position:relative;height:320px}
+
+  .record{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 22px;align-items:center;background:var(--rojo-claro);border:1px solid #E8CFC8;border-radius:12px;padding:20px 22px;margin-bottom:22px}
+  .record .et{grid-column:1/-1;margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--rojo);font-weight:600}
+  .record .v{font-size:40px;font-weight:600;line-height:1;color:var(--rojo)}
+  .record .t{margin:0;font-size:17px;font-weight:600}
+  .record .n{margin:2px 0 0;font-size:14px;color:var(--texto-2)}
+
+  /* barras horizontales simples */
+  .barras{display:flex;flex-direction:column;gap:9px}
+  .barra{display:grid;grid-template-columns:minmax(0,1fr);gap:3px}
+  .barra .et{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+  .barra .et span:last-child{color:var(--texto-2);white-space:nowrap}
+  .barra .pista{height:10px;background:var(--grilla);border-radius:6px;overflow:hidden}
+  .barra .pista i{display:block;height:100%;background:var(--c, var(--o-dt));border-radius:6px}
+  .barra.yo .et span:first-child{font-weight:600}
+  .barra.yo .pista i{background:var(--rojo)}
+
+  /* Tabla */
+  .herr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+  .herr input{flex:1 1 280px;height:42px;border:1px solid var(--borde-2);border-radius:8px;padding:0 12px;font-size:15.5px}
+  .seg{display:inline-flex;border:1px solid var(--borde-2);border-radius:6px;overflow:hidden;background:#fff;flex-wrap:wrap}
+  .seg button{border:0;background:transparent;color:var(--texto-2);padding:9px 12px;cursor:pointer;border-left:1px solid var(--borde);font-size:14px}
+  .seg button:first-child{border-left:0}
+  .seg button[aria-pressed="true"]{background:var(--verde);color:#fff}
+  .tabla-cont{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th{text-align:left;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--apagado);font-weight:600;border-bottom:1px solid var(--borde-2);padding:8px;white-space:nowrap}
+  th button{all:unset;cursor:pointer}
+  th button:hover{color:var(--verde)}
+  @media (pointer:coarse){ th button{padding:8px 4px} }
+  td{border-bottom:1px solid var(--grilla);padding:9px 8px;vertical-align:top}
+  td.monto{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+  td .s{display:block;font-size:12.5px;color:var(--apagado);font-weight:400}
+  td a{white-space:nowrap;font-size:13.5px}
+  .org{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;color:#fff;background:var(--c);white-space:nowrap}
+  .org.SMA{--c:var(--o-sma)} .org.CMF{--c:var(--o-cmf)} .org.UAF{--c:var(--o-uaf)}
+  .grav{font-size:12px;font-weight:600}
+  .grav.g3{color:var(--rojo)} .grav.g2{color:#8A6A35}
+  .mas{display:flex;justify-content:center;gap:10px;padding:12px 0 4px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--apagado)}
+  .mas button{border:1px solid var(--borde-2);background:#fff;border-radius:6px;padding:8px 16px;cursor:pointer;color:var(--verde);font-weight:500}
+
+  /* Lo que viene */
+  .viene{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center;background:var(--crema);border:1px solid #EADFC8;border-radius:12px;padding:22px;margin-bottom:22px}
+  .viene h2{margin:0 0 6px;font-family:var(--serif);font-size:30px;line-height:1.1;font-weight:600}
+  .viene p{margin:0;color:var(--texto-2);font-size:15.5px}
+  .viene .cifra{--c:var(--rojo);background:#fff;padding:16px 24px;text-align:center}
+  .viene .cifra b{display:block;font-family:var(--serif);font-size:40px;font-weight:700;line-height:1.05;font-variant-numeric:lining-nums;color:var(--rojo)}
+  .viene .cifra span{font-size:14px;color:var(--texto-2)}
+  .viene .links{margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;font-size:15px;font-weight:500}
+
+  .cta{background:var(--verde-osc);color:#fff;border-radius:14px;padding:34px 30px;margin:8px 0 22px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+  .cta .et{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .cta h2{margin:0 0 8px;font-family:var(--serif);font-size:34px;line-height:1.1;font-weight:600}
+  .cta p{margin:0;color:#D6E4DF}
+  .cta .acc{display:flex;flex-direction:column;gap:10px}
+  .cta a{display:block;text-align:center;text-decoration:none;border-radius:8px;padding:13px 18px;font-weight:600}
+  .cta a.a1{background:var(--oro);color:#fff} .cta a.a1:hover{background:#957238}
+  .cta a.a2{border:1px solid rgba(255,255,255,.5);color:#fff}
+
+  .notas{font-size:14.5px;color:var(--texto-2)}
+  .notas h2{font-size:19px;margin:0 0 8px;color:var(--texto)}
+  .notas ul{padding-left:18px;margin:6px 0}
+  .notas li{margin-bottom:5px}
+
+  @media (max-width:1050px){ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))} .portada .wrap{grid-template-columns:1fr} }
+  @media (max-width:820px){
+    .dos,.viene,.cta{grid-template-columns:1fr}
+    h1{font-size:40px}
+    .selector{position:static}
+    .selector select{min-width:0;width:100%}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 16px}
+    .menu a:not(.btn){display:none}
+    h1{font-size:34px}
+    .golpe .v{font-size:36px}
+    .kpis{grid-template-columns:1fr}
+    .record{grid-template-columns:1fr}
+    .record .v{font-size:32px}
+    .cta{padding:26px 20px}
+    .cta h2{font-size:28px}
+    .ocultar-movil{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+</style>
+<style id="pie-comun">
+/* Pie de página común de verticelegal.cl (se edita en sitio-comun/pie.css y se aplica con aplicar_pie.py) */
+.pie{background:#0B3A30;color:#C3D4CD;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;line-height:1.6;text-align:left;margin:0}
+.pie *{box-sizing:border-box}
+.pie a{color:#fff;text-decoration:none}
+.pie a:hover{text-decoration:underline;text-underline-offset:3px}
+.pie a:focus-visible{outline:2px solid #C9A563;outline-offset:2px;border-radius:2px}
+.pie .pie-wrap{max-width:1240px;margin:0 auto;padding:56px 24px 36px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.35fr);gap:36px 40px}
+.pie .pie-logo{display:inline-block;font-family:'Cormorant Garamond',Garamond,'Times New Roman',Georgia,serif;font-size:30px;font-weight:700;line-height:1.1;color:#fff}
+.pie .pie-logo:hover{text-decoration:none}
+.pie .pie-logo i{font-style:normal;color:#C9A563}
+.pie .pie-marca p{margin:12px 0 16px;max-width:330px;font-size:14.5px;color:#C3D4CD}
+.pie .pie-red{display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.pie .pie-t{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A563}
+.pie ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.pie li{margin:0;padding:0;font-size:15px}
+.pie address{font-style:normal}
+.pie .pie-legal{max-width:1240px;margin:0 auto;padding:20px 24px 28px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal p{margin:0;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.pie .pie-legal a{color:#D7E3DE}
+@media (max-width:980px){.pie .pie-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:600px){
+  .pie .pie-wrap{grid-template-columns:minmax(0,1fr);padding:44px 20px 28px;gap:30px}
+  .pie .pie-legal{flex-direction:column;align-items:flex-start;padding:18px 20px 26px}
+}
+</style>
+<script type="application/ld+json" id="datos-estructurados">
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "Multas a empresas en Chile",
+ "description": "Sanciones y multas aplicadas a empresas en Chile por la Superintendencia del Medio Ambiente (SMA), la Comisión para el Mercado Financiero (CMF) y la Unidad de Análisis Financiero (UAF), con enlace a cada resolución oficial, y multas laborales por rubro de la Dirección del Trabajo.",
+ "url": "https://verticelegal.cl/multas-empresas-chile/",
+ "creator": {
+  "@type": "LegalService",
+  "@id": "https://verticelegal.cl/#estudio",
+  "name": "Vértice Legal"
+ },
+ "isBasedOn": [
+  "https://snifa.sma.gob.cl/RegistroPublico",
+  "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
+  "https://www.uaf.cl/es-cl/publicaciones-uaf/sanciones-ejecutoriadas",
+  "https://www.dt.gob.cl/portal/1629/articles-128473_archivo_01.pdf"
+ ],
+ "dateModified": "2026-11-24",
+ "spatialCoverage": {
+  "@type": "Place",
+  "name": "Chile"
+ },
+ "inLanguage": "es-CL",
+ "keywords": [
+  "multas a empresas",
+  "sanciones SMA",
+  "multas CMF",
+  "sanciones UAF",
+  "multas Dirección del Trabajo",
+  "compliance Chile",
+  "multas laborales",
+  "multas ambientales"
+ ]
+}
+</script>
+<style id="componentes-vl">
+/* Componentes Vértice Legal: cláusulas (checklist), plazos (línea procesal), fichas y citas a pie.
+   Firma visual: esquina doblada (el "vértice" de la hoja), numeración de cláusula en serif dorada,
+   sello de estado tipo timbre y citas como notas al pie con §. Editar aquí y correr aplicar_componentes.py */
+.vl-grupo{display:flex;align-items:center;gap:12px;margin:26px 0 12px;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.15;color:var(--vl-acento,var(--verde))}
+.vl-grupo:first-child{margin-top:0}
+.vl-grupo .vl-gn{flex:none;font-size:14px;letter-spacing:.08em;color:var(--oro);border:1px solid var(--oro-claro);border-radius:2px;padding:3px 7px 2px;line-height:1}
+.vl-grupo::after{content:"";flex:1 1 auto;min-width:24px;height:1px;background:linear-gradient(90deg,var(--oro-claro),rgba(217,192,143,0))}
+
+.vl-clausula{--vl-e:var(--borde-2);position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);background:#fff;border:1px solid var(--borde);margin-bottom:12px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);transition:border-color .2s,background-color .2s}
+.vl-clausula::after{content:"";position:absolute;top:0;right:0;width:22px;height:22px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));box-shadow:-1px 1px 0 rgba(19,33,29,.06);transition:background .2s}
+.vl-clausula[data-estado="si"]{--vl-e:var(--verde);border-color:#BCD3CA}
+.vl-clausula[data-estado="no"]{--vl-e:var(--rojo);border-color:#E2C3BB}
+.vl-clausula[data-estado="ns"]{--vl-e:var(--oro);border-color:var(--oro-claro)}
+.vl-clausula[data-estado="na"]{--vl-e:var(--borde-2);background:#FAFBFA}
+.vl-clausula[data-estado="na"] .vl-q{color:var(--apagado)}
+.vl-num{padding:16px 0 0;text-align:center;border-right:1px solid var(--grilla,#E6EDEA);background:linear-gradient(180deg,var(--crema,#FBF6EC),rgba(251,246,236,0) 120px)}
+.vl-num span{display:block;font-family:var(--serif);font-size:27px;font-weight:700;line-height:1;color:var(--oro);font-variant-numeric:lining-nums}
+.vl-num small{display:block;margin-top:4px;font-family:var(--serif);font-size:15px;color:var(--oro-claro)}
+.vl-cuerpo{padding:15px 30px 14px 18px;min-width:0}
+.vl-q{margin:0 0 11px;font-size:15.5px;font-weight:500;line-height:1.45;color:var(--texto)}
+.vl-fila{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.vl-resp{display:flex;flex-wrap:wrap;gap:6px}
+.vl-resp button{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:14px;line-height:1;color:var(--texto-2);background:#fff;border:1px solid var(--borde-2);border-radius:999px;padding:5px 13px 5px 5px;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.vl-resp button i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1.5px solid currentColor;font-style:normal;font-size:11px;font-weight:700;color:var(--apagado)}
+.vl-resp button:hover{border-color:var(--oro);color:var(--texto)}
+.vl-resp button:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-resp button[aria-pressed="true"]{color:#fff;border-color:transparent}
+.vl-resp button[aria-pressed="true"] i{background:#fff;border-color:#fff}
+.vl-resp button[aria-pressed="true"][data-r="si"]{background:var(--verde)} .vl-resp button[aria-pressed="true"][data-r="si"] i{color:var(--verde)}
+.vl-resp button[aria-pressed="true"][data-r="no"]{background:var(--rojo)} .vl-resp button[aria-pressed="true"][data-r="no"] i{color:var(--rojo)}
+.vl-resp button[aria-pressed="true"][data-r="ns"]{background:var(--oro)} .vl-resp button[aria-pressed="true"][data-r="ns"] i{color:var(--oro)}
+.vl-resp button[aria-pressed="true"][data-r="na"]{background:var(--apagado)} .vl-resp button[aria-pressed="true"][data-r="na"] i{color:var(--apagado)}
+.vl-sello{display:none;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1;padding:4px 7px 3px;border:1.5px solid currentColor;border-radius:3px;box-shadow:0 0 0 2px #fff,0 0 0 3px currentColor;transform:rotate(-3deg);white-space:nowrap}
+.vl-clausula[data-estado] .vl-sello{display:inline-block;color:var(--vl-e)}
+.vl-clausula[data-estado="na"] .vl-sello{color:var(--apagado)}
+@media (prefers-reduced-motion:no-preference){ .vl-clausula[data-estado] .vl-sello{animation:vl-timbre .28s ease-out} }
+@keyframes vl-timbre{from{transform:rotate(-9deg) scale(1.35)}to{transform:rotate(-3deg) scale(1)}}
+.vl-notas{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:12px;padding-top:9px;border-top:1px dashed var(--borde)}
+
+/* cita como nota al pie */
+.vl-ref{display:inline;font-size:13px;line-height:1.5;color:var(--texto-2);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px;transition:color .15s,background-size .15s}
+.vl-ref:hover{color:var(--verde);background-size:100% 2px}
+.vl-ref:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-ref .vl-s{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--oro);margin-right:4px}
+.vl-ref .vl-f{font-size:11px;color:var(--oro);margin-left:3px}
+
+/* texto oficial */
+.vl-texto{margin-top:6px}
+.vl-texto summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-size:13px;color:var(--apagado);width:max-content;max-width:100%}
+.vl-texto summary::-webkit-details-marker{display:none}
+.vl-texto summary::before{content:"\201C";font-family:var(--serif);font-size:24px;font-weight:700;line-height:.6;color:var(--oro);margin-top:6px}
+.vl-texto summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-left:2px}
+.vl-texto[open] summary::after{transform:rotate(45deg)}
+.vl-texto summary:hover{color:var(--verde)}
+.vl-texto blockquote{position:relative;margin:8px 0 2px;padding:12px 16px 12px 38px;background:var(--crema,#FBF6EC);border-left:2px solid var(--oro);font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.45;color:var(--texto)}
+.vl-texto blockquote::before{content:"\201C";position:absolute;left:10px;top:4px;font-family:var(--serif);font-size:46px;font-weight:700;line-height:1;color:var(--oro-claro)}
+.vl-texto blockquote small,.vl-texto blockquote .pub{display:block;margin-top:6px;font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--apagado)}
+.vl-texto blockquote mark{background:#F1DFB6;color:var(--texto);padding:0 2px}
+
+/* plazos: línea procesal */
+.vl-plazos{--vl-alto:58px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--vl-n,4),minmax(0,1fr));gap:0 22px}
+.vl-plazo{position:relative;min-width:0}
+.vl-plazo:not(:last-child)::before{content:"";position:absolute;left:10px;width:calc(100% + 22px);top:calc(var(--vl-alto) + 18px);height:2px;background:linear-gradient(90deg,var(--oro),var(--oro-claro))}
+.vl-cuando{height:var(--vl-alto);display:flex;align-items:flex-end;gap:5px;color:var(--vl-acento,var(--verde));line-height:1}
+.vl-cuando b{font-family:var(--serif);font-size:52px;font-weight:700;line-height:.82;font-variant-numeric:lining-nums}
+.vl-cuando sup{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--oro);align-self:flex-start;margin:6px -4px 0 0}
+.vl-cuando span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--texto-2);padding-bottom:2px}
+.vl-cuando span.vl-pre{order:-1}
+.vl-cuando.vl-txt b{font-family:var(--sans);font-size:20px;font-weight:600;line-height:1.1}
+.vl-nodo{position:relative;z-index:1;display:block;width:14px;height:14px;margin:12px 0 16px 3px;background:#fff;border:2px solid var(--oro);transform:rotate(45deg)}
+.vl-plazo:first-child .vl-nodo,.vl-plazo:last-child .vl-nodo{background:var(--oro)}
+.vl-plazo p{margin:0 0 8px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+@media (max-width:760px){
+  .vl-plazos{grid-template-columns:1fr;gap:20px;padding-left:30px}
+  .vl-plazo:not(:last-child)::before{left:-22px;top:21px;bottom:-41px;width:2px;height:auto;background:linear-gradient(180deg,var(--oro),var(--oro-claro))}
+  .vl-cuando{height:auto}
+  .vl-cuando b{font-size:42px}
+  .vl-nodo{position:absolute;left:-28px;top:14px;margin:0}
+  .vl-plazo p{margin-top:8px}
+}
+
+@media (max-width:560px){
+  .vl-clausula{grid-template-columns:40px minmax(0,1fr)}
+  .vl-num{padding-top:14px}
+  .vl-num span{font-size:22px}
+  .vl-cuerpo{padding:13px 22px 12px 14px}
+  .vl-grupo{font-size:21px}
+}
+
+/* hoja: cualquier tarjeta con la esquina doblada; el color sale de --c de la tarjeta (o dorado) */
+.vl-hoja{--vl-e:var(--c,var(--oro,#A88449));position:relative;border:1px solid var(--borde,#D3DFDA);border-radius:2px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%);transition:border-color .2s}
+.vl-hoja::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));pointer-events:none}
+a.vl-hoja:hover,a.vl-hoja:focus-visible{border-color:var(--vl-e);box-shadow:none}
+
+/* dato: tarjeta de cifra (KPI) */
+.vl-dato{background:#fff}
+.vl-dato::before{content:"";display:block;width:24px;height:2px;margin-bottom:11px;background:var(--vl-e)}
+.vl-dato .v{font-family:var(--serif,'Cormorant Garamond',Georgia,serif);font-weight:700;font-size:clamp(30px,2.4vw,36px);line-height:1;letter-spacing:-.005em;font-variant-numeric:lining-nums;color:var(--texto,#13211D)}
+.vl-dato .v small{font-family:var(--sans,system-ui,sans-serif)}
+.vl-dato .max{border-top:1px dashed var(--borde,#D3DFDA)}
+@media (max-width:560px){ .vl-dato .v{font-size:32px} }
+
+/* fichas: hoja con esquina doblada */
+.vl-ficha{--vl-e:var(--oro);position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--borde);padding:18px 20px 16px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}
+.vl-ficha::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px))}
+.vl-ficha h3{margin:0 0 10px;padding-right:12px;font-family:var(--serif);font-size:22px;font-weight:700;line-height:1.15;color:var(--texto)}
+.vl-ficha h3::after{content:"";display:block;width:28px;height:2px;margin-top:9px;background:var(--oro)}
+.vl-ficha p{margin:0 0 12px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+.vl-ficha > .vl-ref,.vl-ficha > a:last-child{margin-top:auto;align-self:flex-start}
+.vl-ficha > a:not(.vl-ref){align-self:flex-start;font-size:13.5px;font-weight:500;color:var(--verde);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px}
+.vl-ficha > a:not(.vl-ref):hover{background-size:100% 2px}
+.vl-ficha.vl-destacada{--vl-e:var(--verde);background:var(--verde-claro);border-color:#C5DBD2}
+
+/* pantallas táctiles: más área para tocar sin cambiar el diseño */
+@media (pointer:coarse){
+  .vl-ref,.vl-ficha > a:not(.vl-ref){display:inline-block;padding:7px 0;background-origin:content-box}
+  .vl-texto summary{padding:6px 0}
+}
+</style>
+<script id="componentes-vl-js">
+/* Componentes Vértice Legal (ver componentes.css). Editar aquí y correr aplicar_componentes.py */
+window.VL = (function () {
+  'use strict';
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
+  const ICONO = { si: '✓', no: '✕', ns: '?', na: '–' };
+  const SELLO = { si: 'Cumple', no: 'Brecha', ns: 'Por revisar', na: 'No aplica' };
+  const OPCIONES = [['si', 'Sí'], ['no', 'No'], ['ns', 'No sé']];
+
+  // Cita como nota al pie: § Ley, artículo ↗
+  function ref(f) {
+    return '<a class="vl-ref" href="' + esc(f.url) + '" target="_blank" rel="noopener" data-evento="fuente">'
+      + '<span class="vl-s" aria-hidden="true">§</span>' + esc(f.ley) + ', ' + esc(f.donde)
+      + '<span class="vl-f" aria-hidden="true">↗</span></a>';
+  }
+
+  function texto(fuentes) {
+    return '<details class="vl-texto"><summary>Texto oficial</summary>'
+      + fuentes.map((f) => '<blockquote>' + esc(f.cita) + '<small>' + esc(f.ley + ', ' + f.donde) + '</small></blockquote>').join('')
+      + '</details>';
+  }
+
+  // Checklist: cada obligación es una cláusula numerada. opciones(o) devuelve [[clave, etiqueta], ...]
+  function clausulas(cont, lista, R, opciones) {
+    let html = '', grupo = null, g = 0;
+    lista.forEach((o, i) => {
+      if (o.grupo && o.grupo !== grupo) {
+        grupo = o.grupo;
+        html += '<p class="vl-grupo"><span class="vl-gn">' + (ROM[g] || g + 1) + '</span>' + esc(grupo) + '</p>';
+        g++;
+      }
+      const r = R[o.id] || '';
+      const ops = opciones ? opciones(o) : OPCIONES;
+      html += '<article class="vl-clausula" data-id="' + esc(o.id) + '"' + (r ? ' data-estado="' + r + '"' : '') + '>'
+        + '<div class="vl-num" aria-hidden="true"><span>' + String(i + 1).padStart(2, '0') + '</span><small>§</small></div>'
+        + '<div class="vl-cuerpo"><p class="vl-q">' + esc(o.texto) + '</p>'
+        + '<div class="vl-fila"><div class="vl-resp" role="group" aria-label="Respuesta">'
+        + ops.map(([k, l]) => '<button type="button" data-r="' + k + '" aria-pressed="' + (r === k) + '"><i aria-hidden="true">' + ICONO[k] + '</i>' + esc(l) + '</button>').join('')
+        + '</div><span class="vl-sello" aria-hidden="true">' + (SELLO[r] || '') + '</span></div>'
+        + '<div class="vl-notas">' + o.fuentes.map(ref).join('') + '</div>'
+        + texto(o.fuentes)
+        + '</div></article>';
+    });
+    cont.innerHTML = html;
+  }
+
+  // alElegir(id, clave) guarda y devuelve el estado nuevo ('' si se desmarcó)
+  function enlazar(cont, alElegir) {
+    cont.addEventListener('click', (ev) => {
+      const b = ev.target.closest('.vl-resp button'); if (!b) return;
+      const it = b.closest('.vl-clausula');
+      const r = alElegir(it.dataset.id, b.dataset.r) || '';
+      if (r) it.dataset.estado = r; else delete it.dataset.estado;
+      it.querySelector('.vl-sello').textContent = SELLO[r] || '';
+      it.querySelectorAll('.vl-resp button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.r === r));
+    });
+  }
+
+  // "Día 0" → Día 0 · "3 días" → 3 días · "+30 días" → +30 días · "72 horas"
+  function cuando(s) {
+    const t = String(s).trim();
+    let m = t.match(/^(d[ií]a)\s+(\d+)$/i);
+    if (m) return '<div class="vl-cuando"><span class="vl-pre">' + esc(m[1]) + '</span><b>' + m[2] + '</b></div>';
+    m = t.match(/^(\+)?\s*(\d+(?:[.,]\d+)?)\s*(.*)$/);
+    if (m) return '<div class="vl-cuando">' + (m[1] ? '<sup>+</sup>' : '') + '<b>' + m[2] + '</b>' + (m[3] ? '<span>' + esc(m[3]) + '</span>' : '') + '</div>';
+    return '<div class="vl-cuando vl-txt"><b>' + esc(t) + '</b></div>';
+  }
+
+  // Plazos: lista de {cuando, texto, fuente}
+  function plazos(cont, lista) {
+    cont.innerHTML = '<ol class="vl-plazos" style="--vl-n:' + lista.length + '">'
+      + lista.map((p) => '<li class="vl-plazo">' + cuando(p.cuando) + '<i class="vl-nodo" aria-hidden="true"></i><p>' + esc(p.texto) + '</p>' + (p.fuente ? ref(p.fuente) : '') + '</li>').join('')
+      + '</ol>';
+  }
+
+  // Fichas: lista de {titulo, texto, fuente, destacada}; se insertan directo en la grilla del contenedor
+  function fichas(cont, lista) {
+    cont.innerHTML = lista.map((a) => '<article class="vl-ficha' + (a.destacada ? ' vl-destacada' : '') + '"><h3>' + esc(a.titulo) + '</h3><p>' + esc(a.texto) + '</p>' + (a.fuente ? ref(a.fuente) : '') + '</article>').join('');
+  }
+
+  return { esc, ref, texto, clausulas, enlazar, plazos, fichas };
+})();
+</script>
+<style id="menu-movil">
+/* Menú móvil común de verticelegal.cl (se edita en sitio-comun/menu-movil.css y se aplica con aplicar_pie.py) */
+.mm-boton{align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 12px;margin:0;border:1px solid #D3DFDA;border-radius:2px;background:#fff;color:#0E4D40;font:600 12px/1 'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-boton:focus-visible,.mm-cerrar:focus-visible{outline:2px solid #A88449;outline-offset:2px}
+.mm-lineas{position:relative;display:block;width:20px;height:14px}
+.mm-lineas i{position:absolute;left:0;width:100%;height:1.6px;background:currentColor;transition:transform .25s,opacity .2s}
+.mm-lineas i:nth-child(1){top:0}.mm-lineas i:nth-child(2){top:6px;width:70%}.mm-lineas i:nth-child(3){top:12px}
+/* páginas de herramientas: en celular, logo + "Agendar" + botón de menú en una sola línea */
+.top .mm-boton{display:none}
+@media (max-width:560px){
+  .top.mm-top .wrap{gap:8px;flex-wrap:nowrap}
+  .top.mm-top .menu{margin-left:auto;flex-wrap:nowrap}
+  .top.mm-top .menu a.btn{padding:10px 14px;font-size:0;white-space:nowrap}
+  .top.mm-top .menu a.btn::after{content:"Agendar";font-size:15px}
+  .top .mm-boton{display:inline-flex;flex:none;padding:0}
+  .top .mm-boton > span:not(.mm-lineas){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+}
+/* portada y fichas del equipo: el ícono de tres líneas existente pasa a ser el botón del menú */
+.menu-toggle.mm-boton{border:0;background:transparent;padding:0;min-width:44px}
+.menu-toggle.mm-boton .mm-lineas{width:24px;height:16px;margin:0 auto}
+.menu-toggle.mm-boton .mm-lineas i:nth-child(2){top:7px}.menu-toggle.mm-boton .mm-lineas i:nth-child(3){top:14px}
+
+.mm-hoja{position:fixed;inset:0;z-index:3000;display:flex;flex-direction:column;background:#0A2F28;color:#fff;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.mm-hoja.abierta{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+.mm-hoja::before{content:"";position:fixed;inset:10px;border:1px solid rgba(217,192,143,.22);pointer-events:none}
+.mm-cab{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 8px 26px}
+.mm-logo{font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:26px;font-weight:700;color:#fff;text-decoration:none}
+.mm-logo span{color:#D9C08F}
+.mm-cerrar{position:relative;width:44px;height:44px;border:1px solid rgba(217,192,143,.45);border-radius:2px;background:transparent;color:#D9C08F;cursor:pointer}
+.mm-cerrar::before,.mm-cerrar::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:1.6px;background:currentColor;transform:rotate(45deg)}
+.mm-cerrar::after{transform:rotate(-45deg)}
+.mm-cuerpo{padding:8px 30px 34px}
+.mm-t{margin:18px 0 6px;font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#D9C08F}
+.mm-lista{list-style:none;margin:0;padding:0}
+.mm-principal a{display:flex;align-items:baseline;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(217,192,143,.16);font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:27px;font-weight:700;line-height:1.15;color:#fff;text-decoration:none}
+.mm-principal a::after{content:"\2192";font-family:'Outfit',system-ui,sans-serif;font-size:15px;color:rgba(217,192,143,.7)}
+.mm-herr a{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15.5px;font-weight:500;line-height:1.35;color:#E4EEEA;text-decoration:none}
+.mm-herr a span{flex:none;width:22px;font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:18px;font-weight:700;color:#D9C08F;font-variant-numeric:lining-nums}
+.mm-lista a[aria-current="page"]{color:#D9C08F}
+.mm-lista a[aria-current="page"]::after{content:"Estás aquí";font-family:'Outfit',system-ui,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D9C08F;margin-left:auto}
+.mm-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;padding:15px 20px;border:1px solid #D9C08F;border-radius:2px;background:#D9C08F;color:#0A2F28;font-size:13.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.mm-cta::after{content:"\2192";font-size:16px}
+.mm-pie{margin:18px 0 0;font-size:13px;color:#9DB8AF}
+.mm-pie a{color:#E4EEEA}
+html.mm-bloqueo,html.mm-bloqueo body{overflow:hidden}
+@media (prefers-reduced-motion:reduce){ .mm-hoja,.mm-hoja.abierta{transition:none;transform:none} }
+@media (min-width:1191px){ .mm-hoja{display:none} }
+.mm-hoja[hidden]{display:none}
+/* el desplegable antiguo de la portada y del equipo queda reemplazado por esta hoja */
+.navbar .nav-links.show{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><b>§</b><span>Vértice <i>|</i> Legal</span></a>
+    <nav class="menu" aria-label="Navegación">
+      <a href="/">Inicio</a>
+      <a href="/calendario-regulatorio/">Calendario regulatorio</a>
+      <a class="btn" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    </nav>
+  </div>
+</header>
+
+<section class="portada">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Multas a empresas en Chile · datos oficiales</p>
+      <h1>Descubre las multas administrativas a las que se expone tu empresa</h1>
+      <p class="sub">Lo que ya han pagado empresas chilenas por incumplir normas laborales, ambientales, financieras y antilavado. Elige tu rubro, busca empresas sancionadas y revisa cada resolución oficial.</p>
+      <p class="actualizado" id="actualizado">Cargando datos…</p>
+    </div>
+    <aside class="golpe" aria-label="Multas laborales del último año">
+      <p class="et" id="g-et">Dirección del Trabajo</p>
+      <p class="v num" id="g-v">–</p>
+      <p class="n" id="g-n"></p>
+      <p class="reloj" id="g-reloj"></p>
+    </aside>
+  </div>
+</section>
+
+<section class="selector" aria-label="Rubro">
+  <div class="wrap">
+    <label for="f-rubro">¿En qué rubro está tu empresa?</label>
+    <select id="f-rubro"></select>
+    <span class="ayuda" id="ayuda-rubro"></span>
+  </div>
+</section>
+
+<main class="wrap" id="contenido">
+  <div class="kpis" id="kpis"></div>
+
+  <div class="record" id="record" hidden></div>
+
+  <div class="dos">
+    <section class="tarjeta" aria-labelledby="t-dt">
+      <h2 id="t-dt">Multas laborales por rubro</h2>
+      <p class="bajada" id="b-dt"></p>
+      <div class="barras" id="bar-dt"></div>
+    </section>
+    <section class="tarjeta" aria-labelledby="t-mat">
+      <h2 id="t-mat">¿Por qué multa la Dirección del Trabajo?</h2>
+      <p class="bajada" id="b-mat"></p>
+      <div class="barras" id="bar-mat"></div>
+    </section>
+  </div>
+
+  <section class="tarjeta" aria-labelledby="t-anual">
+    <h2 id="t-anual">Sanciones a empresas por año</h2>
+    <p class="bajada" id="b-anual"></p>
+    <div class="lienzo"><canvas id="g-anual" role="img" aria-label="Sanciones a empresas por año y organismo"></canvas></div>
+  </section>
+
+  <section class="tarjeta" aria-labelledby="t-tabla" id="empresas">
+    <h2 id="t-tabla">¿Tu competencia ha sido sancionada?</h2>
+    <p class="bajada">Busca por nombre de empresa. Cada fila enlaza a la resolución o ficha oficial del organismo.</p>
+    <div class="herr">
+      <input type="search" id="q" placeholder="Nombre de la empresa o RUT (ej.: banco, minera, 77.802.430-6)" aria-label="Buscar empresa por nombre o RUT">
+      <div class="seg" role="group" aria-label="Organismo" id="f-org">
+        <button type="button" data-v="">Todos</button>
+        <button type="button" data-v="SMA">Ambiental (SMA)</button>
+        <button type="button" data-v="CMF">Financiero (CMF)</button>
+        <button type="button" data-v="UAF">Antilavado (UAF)</button>
+      </div>
+    </div>
+    <div class="tabla-cont">
+      <table>
+        <thead><tr>
+          <th><button type="button" data-orden="fecha">Fecha ↕</button></th>
+          <th>Empresa</th>
+          <th>Organismo</th>
+          <th class="ocultar-movil">Motivo</th>
+          <th style="text-align:right"><button type="button" data-orden="clp">Multa ↕</button></th>
+          <th>Fuente</th>
+        </tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <div class="mas"><span id="cuenta-tabla"></span><button type="button" id="ver-mas">Ver más</button></div>
+  </section>
+
+  <section class="viene" aria-labelledby="t-viene">
+    <div>
+      <p class="eyebrow" style="color:var(--rojo)">Lo que viene · Ley 21.719</p>
+      <h2 id="t-viene">Desde el 15 de octubre de 2027 se suman las multas por datos personales</h2>
+      <p>La nueva Agencia de Protección de Datos Personales podrá multar a cualquier empresa que trate datos de clientes, trabajadores o usuarios. Las infracciones gravísimas llegan a 20.000 UTM, y las empresas que no son de menor tamaño y reinciden arriesgan hasta el 4% de sus ingresos anuales.</p>
+      <div class="links"><a href="/proteccion-de-datos/#chile">Ver las multas de la Ley 21.719 →</a><a href="/calendario-regulatorio/#h=ley21719-vigencia">Ver la fecha en el calendario →</a></div>
+    </div>
+    <div class="cifra vl-hoja"><b class="num" id="v-21719">–</b><span>multa máxima por una infracción gravísima (20.000 UTM al valor de hoy)</span></div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-t">
+    <div>
+      <p class="et">Vértice Legal · Compliance</p>
+      <h2 id="cta-t">Que tu empresa no aparezca en esta lista</h2>
+      <p>Diseñamos e implementamos modelos de prevención y cumplimiento para que tu empresa detecte los riesgos antes que el fiscalizador: protección de datos, delitos económicos (Ley 20.393), antilavado y gobierno corporativo.</p>
+    </div>
+    <div class="acc">
+      <a class="a1" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-cta">Agendar una reunión</a>
+      <a class="a2" href="/mpd/">Hacer el autodiagnóstico gratuito (Ley 20.393)</a>
+    </div>
+  </section>
+
+  <section class="tarjeta notas" id="metodologia">
+    <h2>Sobre los datos</h2>
+    <ul>
+      <li>Base propia de Vértice Legal construida <b>solo con fuentes oficiales</b>: <a href="https://snifa.sma.gob.cl/RegistroPublico" target="_blank" rel="noopener">Registro Público de Sanciones de la SMA</a>, <a href="https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php" target="_blank" rel="noopener">resoluciones de sanción de la CMF</a>, <a href="https://www.uaf.cl/es-cl/publicaciones-uaf/sanciones-ejecutoriadas" target="_blank" rel="noopener">sanciones ejecutoriadas de la UAF</a> y el <a id="m-dt" href="https://www.dt.gob.cl/portal/1629/w3-propertyvalue-188834.html" target="_blank" rel="noopener">Anuario Estadístico de la Dirección del Trabajo</a>.</li>
+      <li><b>Solo empresas y otras personas jurídicas.</b> Las sanciones a personas naturales se excluyen y no se publican sus nombres. Tampoco se incluyen las empresas individuales de responsabilidad limitada (EIRL), porque su razón social suele ser el nombre de su dueño.</li>
+      <li id="m-cobertura"></li>
+      <li>Dirección del Trabajo: cifras agregadas del anuario (la DT no publica el detalle por empresa). Son <b>montos iniciales</b> de las multas cursadas: pueden rebajarse, aumentarse o dejarse sin efecto después.</li>
+      <li>CMF: el monto se lee de la orden de la parte resolutiva dirigida a cada entidad (no de los precedentes que cita la resolución). Las resoluciones de 2016 a 2019 son documentos escaneados y otras no permiten leer el monto con certeza: esas filas dicen “Ver resolución” y no suman al total. UAF: las resoluciones publicadas son escaneadas, por eso se informa la cantidad de sanciones y no los montos.</li>
+      <li>Las sanciones pueden haber sido reclamadas o modificadas por los tribunales después de su publicación; se muestra lo que informa la resolución o el registro oficial.</li>
+      <li id="m-conversion"></li>
+      <li>El rubro es una clasificación de Vértice Legal hecha a partir de la categoría, el sector o la rama de actividad que informa cada organismo. Esta página es informativa y no constituye asesoría legal. ¿Ves un error? Escríbenos a <a href="mailto:contacto@verticelegal.cl">contacto@verticelegal.cl</a>.</li>
+    </ul>
+  </section>
+</main>
+
+<!-- MENÚ MÓVIL -->
+<div class="mm-hoja" id="mm-hoja" role="dialog" aria-modal="true" aria-label="Menú de Vértice Legal" hidden>
+  <div class="mm-cab">
+    <a class="mm-logo" href="/">§ Vértice <span>|</span> Legal</a>
+    <button type="button" class="mm-cerrar" id="mm-cerrar" aria-label="Cerrar el menú"></button>
+  </div>
+  <nav class="mm-cuerpo" aria-label="Menú principal">
+    <p class="mm-t">El estudio</p>
+    <ul class="mm-lista mm-principal">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/#nosotros">Nosotras</a></li>
+      <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+      <li><a href="/#equipo">Equipo</a></li>
+      <li><a href="/#blog">Blog</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
+    </ul>
+    <p class="mm-t">Herramientas gratuitas</p>
+    <ul class="mm-lista mm-herr">
+      <li><a href="/mpd/"><span>01</span>Autodiagnóstico MPD (Ley 20.393)</a></li>
+      <li><a href="/estadisticas-delictuales/"><span>02</span>Estadísticas delictuales de Chile</a></li>
+      <li><a href="/calendario-regulatorio/"><span>03</span>Calendario regulatorio de compliance</a></li>
+      <li><a href="/datos-personales-chile/"><span>04</span>Datos personales en Chile</a></li>
+      <li><a href="/proteccion-de-datos/"><span>05</span>Multas por protección de datos</a></li>
+      <li><a href="/ciberseguridad/"><span>06</span>¿Eres operador de importancia vital?</a></li>
+      <li><a href="/proveedores-del-estado/"><span>07</span>¿Puedes venderle al Estado?</a></li>
+      <li><a href="/mercado-publico/"><span>08</span>Licitaciones abiertas del Estado</a></li>
+      <li><a href="/multas-empresas-chile/"><span>09</span>Multas a empresas en Chile</a></li>
+      <li><a href="/ley-karin/"><span>10</span>Ley Karin en cifras</a></li>
+    </ul>
+    <a class="mm-cta" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    <p class="mm-pie">o escríbenos al <a href="https://wa.me/56989029993" target="_blank" rel="noopener">+56 9 8902 9993</a></p>
+  </nav>
+</div>
+<script>
+(function () {
+  var hoja = document.getElementById('mm-hoja');
+  if (!hoja || hoja.dataset.listo) return;
+  hoja.dataset.listo = '1';
+  var cerrar = document.getElementById('mm-cerrar');
+  var raiz = document.documentElement;
+  var origen = null;
+  var lineas = '<span class="mm-lineas" aria-hidden="true"><i></i><i></i><i></i></span>';
+  var botones = [];
+
+  // 1) Portada y fichas del equipo: el ícono existente se reemplaza por un botón real (sin el menú antiguo)
+  document.querySelectorAll('.navbar .menu-toggle').forEach(function (viejo) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'menu-toggle mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas;
+    viejo.parentNode.replaceChild(b, viejo);
+    botones.push(b);
+  });
+  // 2) Páginas de herramientas: botón "Menú" junto al logo (visible solo en celular)
+  var cab = document.querySelector('.top .wrap');
+  if (cab && !document.querySelector('.top .menu a.link')) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas + '<span>Menú</span>';
+    cab.appendChild(b);
+    cab.closest('.top').classList.add('mm-top');
+    botones.push(b);
+  }
+
+  // Página actual
+  var aqui = location.pathname.replace(/index\.html$/, '');
+  hoja.querySelectorAll('.mm-herr a').forEach(function (a) {
+    if (a.getAttribute('href') === aqui) a.setAttribute('aria-current', 'page');
+  });
+  // En la portada los enlaces internos no recargan la página
+  if (aqui === '/') {
+    hoja.querySelectorAll('.mm-principal a[href^="/#"]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href').slice(1)); });
+  }
+
+  function abrir(b) {
+    origen = b;
+    hoja.hidden = false;
+    raiz.classList.add('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'true'); });
+    requestAnimationFrame(function () { hoja.classList.add('abierta'); cerrar.focus(); });
+  }
+  function ocultar(devolverFoco) {
+    if (hoja.hidden) return;
+    hoja.classList.remove('abierta');
+    raiz.classList.remove('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+    setTimeout(function () { if (!hoja.classList.contains('abierta')) hoja.hidden = true; }, 260);
+    if (devolverFoco && origen) origen.focus();
+  }
+  botones.forEach(function (b) {
+    b.setAttribute('aria-controls', 'mm-hoja');
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () { abrir(b); });
+  });
+  cerrar.addEventListener('click', function () { ocultar(true); });
+  hoja.addEventListener('click', function (e) { if (e.target.closest('a')) ocultar(false); });
+  document.addEventListener('keydown', function (e) {
+    if (hoja.hidden) return;
+    if (e.key === 'Escape') { ocultar(true); return; }
+    if (e.key === 'Tab') {
+      var f = hoja.querySelectorAll('a[href],button');
+      var primero = f[0], ultimo = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === primero) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
+    }
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1190) ocultar(false); });
+})();
+</script>
+<!-- /MENÚ MÓVIL -->
+<!-- PIE COMÚN -->
+<footer class="pie">
+  <div class="pie-wrap">
+    <div class="pie-marca">
+      <a class="pie-logo" href="/">§ Vértice <i>|</i> Legal</a>
+      <p>Estudio jurídico boutique especializado en protección de datos personales y compliance. Acompañamos a directorios y empresas en la gestión de sus riesgos más críticos.</p>
+      <a class="pie-red" href="https://www.linkedin.com/company/v%C3%A9rtice-legal/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    </div>
+    <nav class="pie-col" aria-label="El estudio">
+      <p class="pie-t">El estudio</p>
+      <ul>
+        <li><a href="/#nosotros">Nosotras</a></li>
+        <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+        <li><a href="/#equipo">Equipo</a></li>
+        <li><a href="/#blog">Blog</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <nav class="pie-col" aria-label="Herramientas gratuitas">
+      <p class="pie-t">Herramientas gratuitas</p>
+      <ul>
+        <li><a href="/mpd/">Autodiagnóstico MPD (Ley 20.393)</a></li>
+        <li><a href="/estadisticas-delictuales/">Estadísticas delictuales de Chile</a></li>
+        <li><a href="/calendario-regulatorio/">Calendario regulatorio de compliance</a></li>
+        <li><a href="/datos-personales-chile/">Datos personales en Chile</a></li>
+        <li><a href="/proteccion-de-datos/">Multas por protección de datos</a></li>
+        <li><a href="/ciberseguridad/">¿Eres operador de importancia vital?</a></li>
+        <li><a href="/proveedores-del-estado/">¿Puedes venderle al Estado?</a></li>
+        <li><a href="/mercado-publico/">Licitaciones abiertas del Estado</a></li>
+        <li><a href="/multas-empresas-chile/">Multas a empresas en Chile</a></li>
+        <li><a href="/ley-karin/">Ley Karin en cifras</a></li>
+      </ul>
+    </nav>
+    <div class="pie-col">
+      <p class="pie-t">Contacto</p>
+      <address>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Apoquindo%207935%2C%20Las%20Condes" target="_blank" rel="noopener">Av. Apoquindo N° 7935, oficina B 718<br>Las Condes, Santiago, Chile</a></li>
+          <li><a href="tel:+56989029993">+56 9 8902 9993</a></li>
+          <li><a href="mailto:contacto@verticelegal.cl">contacto@verticelegal.cl</a></li>
+          <li><a href="https://wa.me/56989029993" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener">Agendar reunión</a></li>
+        </ul>
+      </address>
+    </div>
+  </div>
+  <div class="pie-legal">
+    <p>© 2026 Vértice Legal</p>
+    <nav aria-label="Información legal">
+      <a href="/aviso-legal/">Aviso legal</a>
+      <a href="/privacidad/">Política de privacidad</a>
+      <a href="/privacidad/#cookies">Cookies</a>
+    </nav>
+    <p>Sitio creado por 3Dimension Solutions SpA</p>
+  </div>
+</footer>
+<!-- /PIE COMÚN -->
+
+<script>
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const nf0 = new Intl.NumberFormat('es-CL', { maximumFractionDigits: 0 });
+  const nf1 = new Intl.NumberFormat('es-CL', { maximumFractionDigits: 1 });
+  const fechaTxt = (s) => { const [a, m, d] = s.split('-'); return +d + ' ' + MES[+m - 1].slice(0, 3) + ' ' + a; };
+  function clp(v) {
+    if (v >= 1e12) return '$' + nf1.format(v / 1e12) + ' billones';
+    if (v >= 1e9) return '$' + nf0.format(Math.round(v / 1e6)) + ' millones';
+    if (v >= 1e6) return '$' + nf1.format(v / 1e6) + ' millones';
+    return '$' + nf0.format(v);
+  }
+  const GRAV = ['', 'Leve', 'Grave', 'Gravísima'];
+  const rutN = (s) => String(s || '').replace(/[.\s‐–-]/g, '').toLowerCase();
+  let D, FILAS = [], grafico = null;
+  const S = { rubro: -1, org: '', q: '', orden: 'fecha', n: 25 };
+
+  function leerHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    const r = parseInt(p.get('rubro'), 10); S.rubro = Number.isInteger(r) && r >= 0 && r < D.rubros.length ? r : -1;
+    S.org = ['SMA', 'CMF', 'UAF'].includes(p.get('org')) ? p.get('org') : '';
+    S.q = p.get('q') || '';
+  }
+  function escribirHash() {
+    const p = new URLSearchParams();
+    if (S.rubro >= 0) p.set('rubro', S.rubro);
+    if (S.org) p.set('org', S.org);
+    if (S.q) p.set('q', S.q);
+    const h = p.toString();
+    history.replaceState(null, '', location.pathname + (h ? '#' + h : ''));
+  }
+  const enRubro = (r) => S.rubro < 0 || r === S.rubro;
+
+  // ---------- portada
+  function portada() {
+    const dt = D.dt, monto = dt.total.montoMiles * 1000;
+    $('g-et').textContent = 'Dirección del Trabajo · ' + dt.anio;
+    $('g-v').textContent = clp(monto);
+    $('g-n').textContent = 'en multas laborales cursadas a empleadores en ' + dt.anio + ', por ' + nf0.format(dt.total.materias) + ' infracciones (montos iniciales).';
+    const min = Math.round(250 * 9 * 60 / dt.total.materias * 10) / 10;
+    $('g-reloj').innerHTML = 'Equivale a <b>una infracción multada cada ' + nf1.format(min) + ' minutos</b> de jornada hábil.';
+    const [a, m, d] = D.actualizado.split('-');
+    const enl = (u, t) => '<a href="' + esc(u) + '" target="_blank" rel="noopener" data-evento="fuente">' + t + ' ↗</a>';
+    $('actualizado').innerHTML = 'Fuentes oficiales: ' + enl(D.dt.url, 'Dirección del Trabajo') + ', '
+      + enl('https://snifa.sma.gob.cl/RegistroPublico', 'SMA') + ', '
+      + enl('https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php', 'CMF') + ' y '
+      + enl('https://www.uaf.cl/es-cl/publicaciones-uaf/sanciones-ejecutoriadas', 'UAF') + '. Actualizado el ' + +d + ' de ' + MES[+m - 1] + ' de ' + a + '.';
+    $('v-21719').textContent = clp(20000 * D.utm.valor);
+    $('m-cobertura').textContent = 'Cobertura: SMA desde ' + Math.min(...D.sma.map((x) => +x[0].slice(0, 4)).filter(Boolean)) + ' (todo su registro público); CMF y UAF desde ' + D.desde + '; Dirección del Trabajo, año ' + D.dt.anio + '. '
+      + nf0.format(D.sma.length) + ' sanciones de la SMA, ' + nf0.format(D.cmf.length) + ' de la CMF y ' + nf0.format(D.uaf.length) + ' de la UAF a personas jurídicas.';
+    $('m-conversion').textContent = 'Conversión a pesos al valor de hoy: UTA = 12 UTM de ' + D.utm.mes + ' ($' + nf0.format(D.uta) + '); UF del ' + fechaTxt(D.uf.fecha) + ' ($' + nf1.format(D.uf.valor) + '), según el SII.';
+    $('m-dt').href = D.dt.url;
+    $('f-rubro').innerHTML = '<option value="-1">Todos los rubros</option>' + D.rubros.map((r, i) => '<option value="' + i + '">' + esc(r) + '</option>').join('');
+  }
+
+  // ---------- filas unificadas para la tabla
+  function armarFilas() {
+    FILAS = [];
+    D.sma.forEach((x) => FILAS.push({ fecha: x[0], rubro: x[1], empresa: x[2], org: 'SMA', motivo: x[10], sub: x[3] + ' · ' + x[4],
+      grav: x[6], monto: x[5] ? nf1.format(x[5]) + ' UTA' : (x[5] === 0 ? 'Sin multa' : ''), clp: x[5] * D.uta, url: x[8], extra: x[7], rut: x[13] || '' }));
+    const TIPO_CMF = { multa: 'Multa', censura: 'Censura', 'revocación': 'Revocación de la autorización', 'cancelación': 'Cancelación de la inscripción' };
+    D.cmf.forEach((x) => FILAS.push({ fecha: x[0], rubro: x[1], empresa: x[2], org: 'CMF', motivo: (TIPO_CMF[x[4]] || 'Sanción') + ' por infringir la normativa del mercado financiero', sub: x[3],
+      grav: 0, monto: x[5] ? nf1.format(x[5]) + ' UF' : (TIPO_CMF[x[4]] && x[4] !== 'multa' ? TIPO_CMF[x[4]] : 'Ver resolución'), clp: x[5] * D.uf.valor, url: x[6], extra: 'Res. N° ' + x[7], rut: x[8] || '' }));
+    D.uaf.forEach((x) => FILAS.push({ fecha: x[0], rubro: x[1], empresa: x[2], org: 'UAF', motivo: x[4], sub: x[3],
+      grav: 0, monto: 'Ver resolución', clp: 0, url: x[5], extra: 'Rol ' + x[6], rut: x[7] || '' }));
+    FILAS.forEach((f) => { f.busca = (f.empresa + ' ' + f.sub).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); f.r = rutN(f.rut); });
+  }
+
+  // ---------- tarjetas por organismo
+  function kpis() {
+    const rub = S.rubro >= 0 ? D.rubros[S.rubro] : null;
+    const dtR = D.dt.ramas.filter((r) => enRubro(r[0]));
+    const dtM = dtR.reduce((s, r) => s + r[2], 0), dtV = dtR.reduce((s, r) => s + r[3], 0) * 1000;
+    const sma = D.sma.filter((x) => enRubro(x[1])), cmf = D.cmf.filter((x) => enRubro(x[1])), uaf = D.uaf.filter((x) => enRubro(x[1]));
+    const smaV = sma.reduce((s, x) => s + x[5], 0) * D.uta, cmfV = cmf.reduce((s, x) => s + x[5], 0) * D.uf.valor;
+    const smaMax = sma.reduce((a, x) => (x[5] > (a ? a[5] : -1) ? x : a), null);
+    const cmfMax = cmf.reduce((a, x) => (x[5] > (a ? a[5] : -1) ? x : a), null);
+    const causales = {}; uaf.forEach((x) => { causales[x[4]] = (causales[x[4]] || 0) + 1; });
+    const topCausal = Object.entries(causales).sort((a, b) => b[1] - a[1])[0];
+    const vacio = (t) => '<p class="vacio">' + t + '</p>';
+    $('kpis').innerHTML =
+      '<div class="kpi vl-hoja vl-dato dt"><p class="ent">Laboral · Dirección del Trabajo ' + D.dt.anio + '</p><p class="que">Multas laborales</p>'
+        + (dtM ? '<p class="v num">' + clp(dtV) + '</p><p class="n">' + nf0.format(dtM) + ' infracciones multadas' + (rub ? ' en ' + esc(rub.toLowerCase()) : ' en todo Chile') + '.</p>' : vacio('Sin datos para este rubro.')) + '</div>'
+      + '<div class="kpi vl-hoja vl-dato sma"><p class="ent">Ambiental · SMA</p><p class="que">Multas ambientales</p>'
+        + (sma.length ? '<p class="v num">' + clp(smaV) + '</p><p class="n">' + nf0.format(sma.length) + ' sanciones a empresas.</p>'
+          + (smaMax && smaMax[5] ? '<p class="max">Más alta: <b>' + esc(smaMax[2]) + '</b>, ' + nf1.format(smaMax[5]) + ' UTA (' + clp(smaMax[5] * D.uta) + ').</p>' : '')
+          : vacio('La SMA no registra sanciones en este rubro.')) + '</div>'
+      + '<div class="kpi vl-hoja vl-dato cmf"><p class="ent">Financiero · CMF</p><p class="que">Multas del regulador financiero</p>'
+        + (cmf.length ? '<p class="v num">' + clp(cmfV) + '</p><p class="n">' + nf0.format(cmf.length) + ' sanciones a entidades desde ' + D.desde + '.</p>'
+          + (cmfMax && cmfMax[5] ? '<p class="max">Más alta: <b>' + esc(cmfMax[2]) + '</b>, ' + nf0.format(cmfMax[5]) + ' UF (' + clp(cmfMax[5] * D.uf.valor) + ').</p>' : '')
+          : vacio('Solo aplica a bancos, aseguradoras, emisores y otras entidades del mercado financiero.')) + '</div>'
+      + '<div class="kpi vl-hoja vl-dato uaf"><p class="ent">Antilavado · UAF</p><p class="que">Sanciones por prevención de lavado</p>'
+        + (uaf.length ? '<p class="v num">' + nf0.format(uaf.length) + ' empresas</p><p class="n">sancionadas desde ' + D.desde + '.</p>'
+          + (topCausal ? '<p class="max">Causa más común: <b>' + esc(topCausal[0]) + '</b> (' + nf0.format(topCausal[1]) + ').</p>' : '')
+          : vacio('Sin sanciones de la UAF en este rubro.')) + '</div>';
+    // multa individual más alta del rubro (SMA o CMF)
+    const top = [smaMax && { v: smaMax[5] * D.uta, t: smaMax[2], n: nf1.format(smaMax[5]) + ' UTA · SMA · ' + smaMax[10] + ' · ' + fechaTxt(smaMax[0]), url: smaMax[8] },
+      cmfMax && { v: cmfMax[5] * D.uf.valor, t: cmfMax[2], n: nf0.format(cmfMax[5]) + ' UF · CMF · ' + cmfMax[3] + ' · ' + fechaTxt(cmfMax[0]), url: cmfMax[6] }]
+      .filter((x) => x && x.v > 0).sort((a, b) => b.v - a.v)[0];
+    $('record').hidden = !top;
+    if (top) $('record').innerHTML = '<p class="et">La multa más alta' + (rub ? ' en ' + esc(rub.toLowerCase()) : ' a una empresa en esta base') + '</p>'
+      + '<div class="v num">' + clp(top.v) + '</div><div><p class="t">' + esc(top.t) + '</p><p class="n">' + esc(top.n) + ' · <a href="' + esc(top.url) + '" target="_blank" rel="noopener">Ver resolución ↗</a></p></div>';
+    $('ayuda-rubro').textContent = rub ? '' : 'Elige uno para ver lo que arriesga tu empresa.';
+  }
+
+  // ---------- barras de la DT
+  function barras() {
+    const porRubro = {};
+    D.dt.ramas.forEach((r) => { porRubro[r[0]] = porRubro[r[0]] || [0, 0]; porRubro[r[0]][0] += r[2]; porRubro[r[0]][1] += r[3] * 1000; });
+    const lista = Object.entries(porRubro).map(([k, v]) => ({ k: +k, m: v[0], v: v[1] })).sort((a, b) => b.v - a.v);
+    const max = lista[0].v;
+    $('b-dt').textContent = 'Montos iniciales de las multas cursadas por la Dirección del Trabajo en ' + D.dt.anio + ', por rubro.' + (S.rubro >= 0 ? ' Tu rubro, destacado.' : '');
+    $('bar-dt').innerHTML = lista.map((x) => '<div class="barra' + (x.k === S.rubro ? ' yo' : '') + '"><div class="et"><span>' + esc(D.rubros[x.k]) + '</span><span class="num">' + clp(x.v) + '</span></div><div class="pista"><i style="width:' + (x.v / max * 100).toFixed(1) + '%"></i></div></div>').join('');
+    const mats = D.dt.materias.filter((m) => m[2] > 0).slice(0, 8), mmax = mats[0][2];
+    $('b-mat').textContent = 'Materias infringidas con más monto en multas en ' + D.dt.anio + ' (todo Chile). Entre paréntesis, la cantidad de infracciones.';
+    $('bar-mat').innerHTML = mats.map((m) => '<div class="barra"><div class="et"><span>' + esc(m[0]) + ' <span style="color:var(--apagado)">(' + nf0.format(m[1]) + ')</span></span><span class="num">' + clp(m[2] * 1000) + '</span></div><div class="pista"><i style="width:' + (m[2] / mmax * 100).toFixed(1) + '%"></i></div></div>').join('');
+  }
+
+  // ---------- gráfico por año
+  function anual() {
+    const anios = {};
+    const sumar = (a, k) => { if (!a) return; anios[a] = anios[a] || { SMA: 0, CMF: 0, UAF: 0 }; anios[a][k]++; };
+    D.sma.forEach((x) => enRubro(x[1]) && sumar(x[0].slice(0, 4), 'SMA'));
+    D.cmf.forEach((x) => enRubro(x[1]) && sumar(x[0].slice(0, 4), 'CMF'));
+    D.uaf.forEach((x) => enRubro(x[1]) && sumar(x[0].slice(0, 4), 'UAF'));
+    const ks = Object.keys(anios).filter((a) => +a >= D.desde).sort();
+    $('b-anual').textContent = 'Cantidad de sanciones a empresas por año' + (S.rubro >= 0 ? ' en ' + D.rubros[S.rubro].toLowerCase() : '') + ', según organismo (desde ' + D.desde + '). El último año está en curso.';
+    const css = getComputedStyle(document.documentElement);
+    const ds = [['SMA', 'Ambiental (SMA)', '--o-sma'], ['CMF', 'Financiero (CMF)', '--o-cmf'], ['UAF', 'Antilavado (UAF)', '--o-uaf']]
+      .map(([k, l, c]) => ({ label: l, data: ks.map((a) => anios[a][k]), backgroundColor: css.getPropertyValue(c).trim(), borderRadius: 3, stack: 's' }));
+    if (!window.Chart) return;
+    if (grafico) { grafico.data.labels = ks; grafico.data.datasets.forEach((d, i) => { d.data = ds[i].data; }); grafico.update(); return; }
+    grafico = new Chart($('g-anual'), {
+      type: 'bar', data: { labels: ks, datasets: ds },
+      options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+        plugins: { legend: { position: 'bottom', labels: { font: { family: 'Outfit', size: 13 }, boxWidth: 14 } },
+          tooltip: { callbacks: { footer: (it) => 'Total: ' + nf0.format(it.reduce((s, x) => s + x.parsed.y, 0)) } } },
+        scales: { x: { stacked: true, grid: { display: false }, ticks: { font: { family: 'Outfit', size: 12 } } },
+          y: { stacked: true, beginAtZero: true, grid: { color: '#E6EDEA' }, ticks: { precision: 0, font: { family: 'Outfit', size: 12 } } } } },
+    });
+  }
+
+  // ---------- tabla
+  function tabla() {
+    const q = S.q.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+    // RUT: se acepta con o sin puntos y guion (76.081.215-3, 76081215-3, 760812153)
+    const r = rutN(S.q), esRut = /^\d{6,9}[\dk]$/.test(r) || /^\d{5,8}$/.test(r);
+    let fs = FILAS.filter((f) => enRubro(f.rubro) && (!S.org || f.org === S.org) && (!q || (esRut ? (f.r && (f.r === r || f.r.startsWith(r))) : f.busca.includes(q))));
+    fs.sort(S.orden === 'clp' ? (a, b) => b.clp - a.clp || b.fecha.localeCompare(a.fecha) : (a, b) => b.fecha.localeCompare(a.fecha));
+    const vis = fs.slice(0, S.n);
+    $('tbody').innerHTML = vis.length ? vis.map((f) => '<tr><td class="num" style="white-space:nowrap">' + fechaTxt(f.fecha) + '</td>'
+      + '<td><b>' + esc(f.empresa) + '</b><span class="s">' + esc(f.sub) + (f.rut ? ' · RUT ' + esc(f.rut) : '') + '</span></td>'
+      + '<td><span class="org ' + f.org + '">' + f.org + '</span></td>'
+      + '<td class="ocultar-movil">' + esc(f.motivo) + (f.grav ? ' <span class="grav g' + f.grav + '">· ' + GRAV[f.grav] + '</span>' : '') + '</td>'
+      + '<td class="monto">' + esc(f.monto) + (f.clp > 0 ? '<span class="s">' + clp(f.clp) + '</span>' : '') + '</td>'
+      + '<td><a href="' + esc(f.url) + '" target="_blank" rel="noopener" data-evento="resolucion">Ver ↗</a><span class="s">' + esc(f.extra) + '</span></td></tr>').join('')
+      : '<tr><td colspan="6" style="color:var(--apagado);padding:16px 8px">' + (esRut
+        ? 'No encontramos sanciones con ese RUT. La SMA y la UAF no publican el RUT de los sancionados (solo lo conocemos cuando otra fuente oficial lo informa): busca también por el nombre de la empresa.'
+        : 'No hay sanciones con estos filtros.') + '</td></tr>';
+    $('cuenta-tabla').textContent = 'Mostrando ' + nf0.format(vis.length) + ' de ' + nf0.format(fs.length) + ' sanciones';
+    $('ver-mas').hidden = vis.length >= fs.length;
+    document.querySelectorAll('#f-org button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === S.org));
+  }
+
+  function render() {
+    $('f-rubro').value = S.rubro; $('q').value = S.q;
+    kpis(); barras(); anual(); tabla();
+  }
+
+  // ---------- eventos
+  $('f-rubro').addEventListener('change', (e) => { S.rubro = +e.target.value; S.n = 25; escribirHash(); render(); });
+  let t; $('q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { S.q = e.target.value; S.n = 25; escribirHash(); tabla(); }, 200); });
+  $('f-org').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; S.org = b.dataset.v; S.n = 25; escribirHash(); tabla(); });
+  $('ver-mas').addEventListener('click', () => { S.n += 50; tabla(); });
+  document.querySelectorAll('th [data-orden]').forEach((b) => b.addEventListener('click', () => { S.orden = b.dataset.orden; tabla(); }));
+
+  fetch('datos/multas.json').then((r) => r.json()).then((d) => {
+    D = d; leerHash(); portada(); armarFilas(); render();
+  }).catch((e) => { console.error(e); $('actualizado').textContent = 'No se pudieron cargar los datos. Recarga la página.'; });
+})();
+</script>
+</body>
+</html>

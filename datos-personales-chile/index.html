@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<title>Datos personales en Chile: juicios, Ley 21.719 y checklist | Vértice Legal</title>
+<meta name="description" content="Empresas que ya enfrentan juicios colectivos y procedimientos del SERNAC por datos personales, lo que hará la nueva Agencia de Protección de Datos desde el 15 de octubre de 2027 y un checklist de la Ley 21.719 con cada obligación y su artículo.">
+<meta property="og:title" content="La Ley 21.719 parte en 2027, pero los casos por datos personales ya llegaron | Vértice Legal">
+<meta property="og:description" content="Juicios colectivos del SERNAC por datos personales, el registro público de sancionados que creará la Agencia y un checklist de la Ley 21.719 con sus artículos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://verticelegal.cl/datos-personales-chile/">
+<meta property="og:image" content="https://verticelegal.cl/datos-personales-chile/imagen-compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://verticelegal.cl/datos-personales-chile/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#0E4D40; --verde-osc:#0A3B31; --verde-claro:#E7F0EC; --borde:#D3DFDA; --borde-2:#B8C9C3;
+    --fondo:#F7F9F8; --texto:#13211D; --texto-2:#44544F; --apagado:#6B7A75;
+    --oro:#A88449; --oro-claro:#D9C08F; --crema:#FBF6EC; --grilla:#E6EDEA; --rojo:#8A3B2E; --rojo-claro:#F5E6E2;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--fondo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.5}
+  a{color:var(--verde)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  button,select,input{font-family:var(--sans);font-size:15px}
+  :focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+  .num{font-variant-numeric:tabular-nums}
+
+  .top{background:#fff;border-bottom:1px solid var(--borde)}
+  .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
+  .logo b{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1}
+  .logo span{font-family:var(--serif);font-size:25px;font-weight:600}
+  .logo i{font-style:normal;color:var(--oro)}
+  .menu{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+  .menu a{text-decoration:none;color:var(--texto-2);font-size:16px}
+  .menu a.btn{background:var(--verde);color:#fff;padding:10px 18px;border-radius:6px;font-weight:500}
+  .menu a.btn:hover{background:var(--verde-osc)}
+
+  .portada{background:var(--verde-osc);color:#fff;padding:40px 0 34px;position:relative;overflow:hidden}
+  .portada::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;border:34px solid rgba(217,192,143,.12)}
+  .portada .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+  .eyebrow{margin:0 0 10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  h1{margin:0 0 12px;font-family:var(--serif);font-size:48px;line-height:1.04;font-weight:600}
+  .h1-leyes{display:block;margin-top:10px;font-family:var(--sans);font-size:.4em;line-height:1.3;font-weight:500;letter-spacing:.02em;color:var(--oro-claro)}
+  .portada p.sub{margin:0 0 18px;color:#D6E4DF;font-size:18px;max-width:660px}
+  .portada .ir{display:inline-block;background:var(--oro);color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:12px 18px}
+  .portada .ir:hover{background:#957238}
+  .cuenta{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:20px 22px}
+  .cuenta .et{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .cuenta .v{margin:6px 0 2px;font-size:52px;line-height:1;font-weight:600}
+  .cuenta .n{margin:0 0 12px;color:#D6E4DF}
+  .cuenta ol{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-direction:column;gap:6px;font-size:14px}
+  .cuenta li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px;color:#E3EEEA}
+  .cuenta li b{color:#fff;font-weight:600}
+  .cuenta li.pasado{opacity:.55}
+  .cuenta a{color:#E3EEEA;text-decoration:none} .cuenta a:hover{text-decoration:underline}
+
+  .fuente-hero{margin:14px 0 0;font-size:13px;color:#C9D3CF}
+  .fuente-hero a{color:var(--oro-claro);text-decoration:underline;text-underline-offset:2px}
+  .fuente-hero a:hover{color:#fff}
+  main{padding:26px 0 40px}
+  .titulo-sec{margin:34px 0 6px;font-family:var(--serif);font-size:36px;line-height:1.1;font-weight:600}
+  .titulo-sec:first-child{margin-top:6px}
+  .bajada-sec{margin:0 0 16px;color:var(--texto-2);max-width:840px}
+  .casos{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+  .caso{--c:var(--rojo);background:#fff;padding:16px 26px 16px 16px;display:flex;flex-direction:column}
+  .caso.pvc{--c:var(--oro)}
+  .caso.comb{--c:var(--borde-2)}
+  .caso .tipo{margin:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado);font-weight:600}
+  .caso h3{margin:4px 0 6px;font-size:18px;line-height:1.3}
+  .caso p{margin:0 0 4px;font-size:14px;color:var(--texto-2)}
+  .caso .estado{display:inline-block;margin:4px 0 8px;font-size:12.5px;font-weight:600;background:var(--fondo);border:1px solid var(--borde);border-radius:999px;padding:2px 10px;color:var(--texto-2)}
+  .caso a{margin-top:auto;padding-top:8px;font-size:14px;font-weight:500}
+  .mas{margin:14px 0 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--apagado)}
+  .mas button{border:1px solid var(--borde-2);background:#fff;border-radius:6px;padding:8px 14px;cursor:pointer;color:var(--verde);font-weight:500}
+
+  .agencia{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .ley{font-size:13px;color:var(--verde);text-decoration:underline;text-underline-offset:2px;margin-top:auto}
+  .ley:hover{color:var(--oro)}
+
+  .check{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
+  .resultado{position:sticky;top:14px;background:var(--verde-osc);color:#fff;border-radius:12px;padding:20px}
+  .resultado .et{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .resultado .v{margin:6px 0 2px;font-size:44px;font-weight:600;line-height:1}
+  .resultado .n{margin:0 0 12px;color:#D6E4DF;font-size:15px}
+  .medidor{height:10px;background:rgba(255,255,255,.15);border-radius:6px;overflow:hidden;margin-bottom:12px}
+  .medidor i{display:block;height:100%;background:var(--oro);transition:width .3s}
+  .resultado ul{margin:0 0 12px;padding-left:18px;font-size:14px;color:#D6E4DF}
+  .resultado a.cta{display:block;text-align:center;background:var(--oro);color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:12px}
+  .resultado a.cta:hover{background:#957238}
+  .resultado .priv{margin:10px 0 0;font-size:12px;color:#A9C2BA}
+  .resultado button{background:none;border:0;color:var(--oro-claro);text-decoration:underline;cursor:pointer;font-size:13px;padding:0}
+
+  .europa{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:center;background:#fff;border:1px solid var(--borde);border-radius:12px;padding:22px;margin-top:30px}
+  .europa h2{margin:0 0 6px;font-family:var(--serif);font-size:30px;line-height:1.1}
+  .europa p{margin:0;color:var(--texto-2)}
+  .europa a.b{display:block;text-align:center;text-decoration:none;background:var(--verde);color:#fff;border-radius:8px;padding:12px 16px;font-weight:600}
+
+  .cta{background:var(--verde-osc);color:#fff;border-radius:14px;padding:34px 30px;margin:30px 0 22px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+  .cta .et{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-claro);font-weight:600}
+  .cta h2{margin:0 0 8px;font-family:var(--serif);font-size:34px;line-height:1.1;font-weight:600}
+  .cta p{margin:0;color:#D6E4DF}
+  .cta .acc{display:flex;flex-direction:column;gap:10px}
+  .cta a{display:block;text-align:center;text-decoration:none;border-radius:8px;padding:13px 18px;font-weight:600}
+  .cta a.a1{background:var(--oro);color:#fff} .cta a.a1:hover{background:#957238}
+  .cta a.a2{border:1px solid rgba(255,255,255,.5);color:#fff}
+
+  .notas{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:18px;font-size:14.5px;color:var(--texto-2)}
+  .notas h2{font-size:19px;margin:0 0 8px;color:var(--texto)}
+  .notas ul{padding-left:18px;margin:6px 0}
+  .notas li{margin-bottom:5px}
+
+  @media (max-width:1050px){ .portada .wrap{grid-template-columns:1fr} .agencia{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (max-width:860px){ .check,.europa,.cta{grid-template-columns:1fr} .resultado{position:static} }
+  @media (max-width:560px){
+    .wrap{padding:0 16px}
+    .menu a:not(.btn){display:none}
+    h1{font-size:34px}
+    .titulo-sec{font-size:29px}
+    .agencia{grid-template-columns:1fr}
+    .cuenta li{grid-template-columns:1fr;gap:0}
+    .cta{padding:26px 20px}
+    .cta h2{font-size:28px}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .medidor i{transition:none} }
+</style>
+<style id="pie-comun">
+/* Pie de página común de verticelegal.cl (se edita en sitio-comun/pie.css y se aplica con aplicar_pie.py) */
+.pie{background:#0B3A30;color:#C3D4CD;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;line-height:1.6;text-align:left;margin:0}
+.pie *{box-sizing:border-box}
+.pie a{color:#fff;text-decoration:none}
+.pie a:hover{text-decoration:underline;text-underline-offset:3px}
+.pie a:focus-visible{outline:2px solid #C9A563;outline-offset:2px;border-radius:2px}
+.pie .pie-wrap{max-width:1240px;margin:0 auto;padding:56px 24px 36px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.35fr);gap:36px 40px}
+.pie .pie-logo{display:inline-block;font-family:'Cormorant Garamond',Garamond,'Times New Roman',Georgia,serif;font-size:30px;font-weight:700;line-height:1.1;color:#fff}
+.pie .pie-logo:hover{text-decoration:none}
+.pie .pie-logo i{font-style:normal;color:#C9A563}
+.pie .pie-marca p{margin:12px 0 16px;max-width:330px;font-size:14.5px;color:#C3D4CD}
+.pie .pie-red{display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.pie .pie-t{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A563}
+.pie ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.pie li{margin:0;padding:0;font-size:15px}
+.pie address{font-style:normal}
+.pie .pie-legal{max-width:1240px;margin:0 auto;padding:20px 24px 28px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal p{margin:0;font-size:13.5px;color:#9DB4AB}
+.pie .pie-legal nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.pie .pie-legal a{color:#D7E3DE}
+@media (max-width:980px){.pie .pie-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:600px){
+  .pie .pie-wrap{grid-template-columns:minmax(0,1fr);padding:44px 20px 28px;gap:30px}
+  .pie .pie-legal{flex-direction:column;align-items:flex-start;padding:18px 20px 26px}
+}
+</style>
+<script type="application/ld+json" id="datos-estructurados">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "name": "Datos personales en Chile: juicios, Ley 21.719 y checklist",
+ "description": "Juicios colectivos y procedimientos del SERNAC por datos personales, lo que hará la Agencia de Protección de Datos desde el 15 de octubre de 2027 y un checklist de la Ley 21.719 con sus artículos.",
+ "url": "https://verticelegal.cl/datos-personales-chile/",
+ "publisher": {
+  "@type": "LegalService",
+  "@id": "https://verticelegal.cl/#estudio",
+  "name": "Vértice Legal"
+ },
+ "isBasedOn": [
+  "https://www.sernac.cl/portal/619/w3-propertyvalue-14688.html",
+  "https://www.bcn.cl/leychile/navegar?idNorma=1209272"
+ ],
+ "inLanguage": "es-CL",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "Ley 21.719"
+  },
+  {
+   "@type": "Thing",
+   "name": "protección de datos personales"
+  },
+  {
+   "@type": "Thing",
+   "name": "Agencia de Protección de Datos Personales"
+  },
+  {
+   "@type": "Thing",
+   "name": "SERNAC"
+  }
+ ],
+ "dateModified": "2026-11-25"
+}
+</script>
+<style id="componentes-vl">
+/* Componentes Vértice Legal: cláusulas (checklist), plazos (línea procesal), fichas y citas a pie.
+   Firma visual: esquina doblada (el "vértice" de la hoja), numeración de cláusula en serif dorada,
+   sello de estado tipo timbre y citas como notas al pie con §. Editar aquí y correr aplicar_componentes.py */
+.vl-grupo{display:flex;align-items:center;gap:12px;margin:26px 0 12px;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.15;color:var(--vl-acento,var(--verde))}
+.vl-grupo:first-child{margin-top:0}
+.vl-grupo .vl-gn{flex:none;font-size:14px;letter-spacing:.08em;color:var(--oro);border:1px solid var(--oro-claro);border-radius:2px;padding:3px 7px 2px;line-height:1}
+.vl-grupo::after{content:"";flex:1 1 auto;min-width:24px;height:1px;background:linear-gradient(90deg,var(--oro-claro),rgba(217,192,143,0))}
+
+.vl-clausula{--vl-e:var(--borde-2);position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);background:#fff;border:1px solid var(--borde);margin-bottom:12px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);transition:border-color .2s,background-color .2s}
+.vl-clausula::after{content:"";position:absolute;top:0;right:0;width:22px;height:22px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));box-shadow:-1px 1px 0 rgba(19,33,29,.06);transition:background .2s}
+.vl-clausula[data-estado="si"]{--vl-e:var(--verde);border-color:#BCD3CA}
+.vl-clausula[data-estado="no"]{--vl-e:var(--rojo);border-color:#E2C3BB}
+.vl-clausula[data-estado="ns"]{--vl-e:var(--oro);border-color:var(--oro-claro)}
+.vl-clausula[data-estado="na"]{--vl-e:var(--borde-2);background:#FAFBFA}
+.vl-clausula[data-estado="na"] .vl-q{color:var(--apagado)}
+.vl-num{padding:16px 0 0;text-align:center;border-right:1px solid var(--grilla,#E6EDEA);background:linear-gradient(180deg,var(--crema,#FBF6EC),rgba(251,246,236,0) 120px)}
+.vl-num span{display:block;font-family:var(--serif);font-size:27px;font-weight:700;line-height:1;color:var(--oro);font-variant-numeric:lining-nums}
+.vl-num small{display:block;margin-top:4px;font-family:var(--serif);font-size:15px;color:var(--oro-claro)}
+.vl-cuerpo{padding:15px 30px 14px 18px;min-width:0}
+.vl-q{margin:0 0 11px;font-size:15.5px;font-weight:500;line-height:1.45;color:var(--texto)}
+.vl-fila{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.vl-resp{display:flex;flex-wrap:wrap;gap:6px}
+.vl-resp button{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:14px;line-height:1;color:var(--texto-2);background:#fff;border:1px solid var(--borde-2);border-radius:999px;padding:5px 13px 5px 5px;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.vl-resp button i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1.5px solid currentColor;font-style:normal;font-size:11px;font-weight:700;color:var(--apagado)}
+.vl-resp button:hover{border-color:var(--oro);color:var(--texto)}
+.vl-resp button:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-resp button[aria-pressed="true"]{color:#fff;border-color:transparent}
+.vl-resp button[aria-pressed="true"] i{background:#fff;border-color:#fff}
+.vl-resp button[aria-pressed="true"][data-r="si"]{background:var(--verde)} .vl-resp button[aria-pressed="true"][data-r="si"] i{color:var(--verde)}
+.vl-resp button[aria-pressed="true"][data-r="no"]{background:var(--rojo)} .vl-resp button[aria-pressed="true"][data-r="no"] i{color:var(--rojo)}
+.vl-resp button[aria-pressed="true"][data-r="ns"]{background:var(--oro)} .vl-resp button[aria-pressed="true"][data-r="ns"] i{color:var(--oro)}
+.vl-resp button[aria-pressed="true"][data-r="na"]{background:var(--apagado)} .vl-resp button[aria-pressed="true"][data-r="na"] i{color:var(--apagado)}
+.vl-sello{display:none;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1;padding:4px 7px 3px;border:1.5px solid currentColor;border-radius:3px;box-shadow:0 0 0 2px #fff,0 0 0 3px currentColor;transform:rotate(-3deg);white-space:nowrap}
+.vl-clausula[data-estado] .vl-sello{display:inline-block;color:var(--vl-e)}
+.vl-clausula[data-estado="na"] .vl-sello{color:var(--apagado)}
+@media (prefers-reduced-motion:no-preference){ .vl-clausula[data-estado] .vl-sello{animation:vl-timbre .28s ease-out} }
+@keyframes vl-timbre{from{transform:rotate(-9deg) scale(1.35)}to{transform:rotate(-3deg) scale(1)}}
+.vl-notas{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:12px;padding-top:9px;border-top:1px dashed var(--borde)}
+
+/* cita como nota al pie */
+.vl-ref{display:inline;font-size:13px;line-height:1.5;color:var(--texto-2);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px;transition:color .15s,background-size .15s}
+.vl-ref:hover{color:var(--verde);background-size:100% 2px}
+.vl-ref:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.vl-ref .vl-s{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--oro);margin-right:4px}
+.vl-ref .vl-f{font-size:11px;color:var(--oro);margin-left:3px}
+
+/* texto oficial */
+.vl-texto{margin-top:6px}
+.vl-texto summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-size:13px;color:var(--apagado);width:max-content;max-width:100%}
+.vl-texto summary::-webkit-details-marker{display:none}
+.vl-texto summary::before{content:"\201C";font-family:var(--serif);font-size:24px;font-weight:700;line-height:.6;color:var(--oro);margin-top:6px}
+.vl-texto summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-left:2px}
+.vl-texto[open] summary::after{transform:rotate(45deg)}
+.vl-texto summary:hover{color:var(--verde)}
+.vl-texto blockquote{position:relative;margin:8px 0 2px;padding:12px 16px 12px 38px;background:var(--crema,#FBF6EC);border-left:2px solid var(--oro);font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.45;color:var(--texto)}
+.vl-texto blockquote::before{content:"\201C";position:absolute;left:10px;top:4px;font-family:var(--serif);font-size:46px;font-weight:700;line-height:1;color:var(--oro-claro)}
+.vl-texto blockquote small,.vl-texto blockquote .pub{display:block;margin-top:6px;font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--apagado)}
+.vl-texto blockquote mark{background:#F1DFB6;color:var(--texto);padding:0 2px}
+
+/* plazos: línea procesal */
+.vl-plazos{--vl-alto:58px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--vl-n,4),minmax(0,1fr));gap:0 22px}
+.vl-plazo{position:relative;min-width:0}
+.vl-plazo:not(:last-child)::before{content:"";position:absolute;left:10px;width:calc(100% + 22px);top:calc(var(--vl-alto) + 18px);height:2px;background:linear-gradient(90deg,var(--oro),var(--oro-claro))}
+.vl-cuando{height:var(--vl-alto);display:flex;align-items:flex-end;gap:5px;color:var(--vl-acento,var(--verde));line-height:1}
+.vl-cuando b{font-family:var(--serif);font-size:52px;font-weight:700;line-height:.82;font-variant-numeric:lining-nums}
+.vl-cuando sup{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--oro);align-self:flex-start;margin:6px -4px 0 0}
+.vl-cuando span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--texto-2);padding-bottom:2px}
+.vl-cuando span.vl-pre{order:-1}
+.vl-cuando.vl-txt b{font-family:var(--sans);font-size:20px;font-weight:600;line-height:1.1}
+.vl-nodo{position:relative;z-index:1;display:block;width:14px;height:14px;margin:12px 0 16px 3px;background:#fff;border:2px solid var(--oro);transform:rotate(45deg)}
+.vl-plazo:first-child .vl-nodo,.vl-plazo:last-child .vl-nodo{background:var(--oro)}
+.vl-plazo p{margin:0 0 8px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+@media (max-width:760px){
+  .vl-plazos{grid-template-columns:1fr;gap:20px;padding-left:30px}
+  .vl-plazo:not(:last-child)::before{left:-22px;top:21px;bottom:-41px;width:2px;height:auto;background:linear-gradient(180deg,var(--oro),var(--oro-claro))}
+  .vl-cuando{height:auto}
+  .vl-cuando b{font-size:42px}
+  .vl-nodo{position:absolute;left:-28px;top:14px;margin:0}
+  .vl-plazo p{margin-top:8px}
+}
+
+@media (max-width:560px){
+  .vl-clausula{grid-template-columns:40px minmax(0,1fr)}
+  .vl-num{padding-top:14px}
+  .vl-num span{font-size:22px}
+  .vl-cuerpo{padding:13px 22px 12px 14px}
+  .vl-grupo{font-size:21px}
+}
+
+/* hoja: cualquier tarjeta con la esquina doblada; el color sale de --c de la tarjeta (o dorado) */
+.vl-hoja{--vl-e:var(--c,var(--oro,#A88449));position:relative;border:1px solid var(--borde,#D3DFDA);border-radius:2px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%);transition:border-color .2s}
+.vl-hoja::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px));pointer-events:none}
+a.vl-hoja:hover,a.vl-hoja:focus-visible{border-color:var(--vl-e);box-shadow:none}
+
+/* dato: tarjeta de cifra (KPI) */
+.vl-dato{background:#fff}
+.vl-dato::before{content:"";display:block;width:24px;height:2px;margin-bottom:11px;background:var(--vl-e)}
+.vl-dato .v{font-family:var(--serif,'Cormorant Garamond',Georgia,serif);font-weight:700;font-size:clamp(30px,2.4vw,36px);line-height:1;letter-spacing:-.005em;font-variant-numeric:lining-nums;color:var(--texto,#13211D)}
+.vl-dato .v small{font-family:var(--sans,system-ui,sans-serif)}
+.vl-dato .max{border-top:1px dashed var(--borde,#D3DFDA)}
+@media (max-width:560px){ .vl-dato .v{font-size:32px} }
+
+/* fichas: hoja con esquina doblada */
+.vl-ficha{--vl-e:var(--oro);position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--borde);padding:18px 20px 16px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}
+.vl-ficha::after{content:"";position:absolute;top:0;right:0;width:20px;height:20px;background:linear-gradient(to bottom left,transparent calc(50% - .6px),var(--vl-e) calc(50% + .6px))}
+.vl-ficha h3{margin:0 0 10px;padding-right:12px;font-family:var(--serif);font-size:22px;font-weight:700;line-height:1.15;color:var(--texto)}
+.vl-ficha h3::after{content:"";display:block;width:28px;height:2px;margin-top:9px;background:var(--oro)}
+.vl-ficha p{margin:0 0 12px;font-size:14.5px;line-height:1.5;color:var(--texto-2)}
+.vl-ficha > .vl-ref,.vl-ficha > a:last-child{margin-top:auto;align-self:flex-start}
+.vl-ficha > a:not(.vl-ref){align-self:flex-start;font-size:13.5px;font-weight:500;color:var(--verde);text-decoration:none;background:linear-gradient(var(--oro-claro),var(--oro-claro)) 0 100%/100% 1px no-repeat;padding-bottom:1px}
+.vl-ficha > a:not(.vl-ref):hover{background-size:100% 2px}
+.vl-ficha.vl-destacada{--vl-e:var(--verde);background:var(--verde-claro);border-color:#C5DBD2}
+
+/* pantallas táctiles: más área para tocar sin cambiar el diseño */
+@media (pointer:coarse){
+  .vl-ref,.vl-ficha > a:not(.vl-ref){display:inline-block;padding:7px 0;background-origin:content-box}
+  .vl-texto summary{padding:6px 0}
+}
+</style>
+<script id="componentes-vl-js">
+/* Componentes Vértice Legal (ver componentes.css). Editar aquí y correr aplicar_componentes.py */
+window.VL = (function () {
+  'use strict';
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
+  const ICONO = { si: '✓', no: '✕', ns: '?', na: '–' };
+  const SELLO = { si: 'Cumple', no: 'Brecha', ns: 'Por revisar', na: 'No aplica' };
+  const OPCIONES = [['si', 'Sí'], ['no', 'No'], ['ns', 'No sé']];
+
+  // Cita como nota al pie: § Ley, artículo ↗
+  function ref(f) {
+    return '<a class="vl-ref" href="' + esc(f.url) + '" target="_blank" rel="noopener" data-evento="fuente">'
+      + '<span class="vl-s" aria-hidden="true">§</span>' + esc(f.ley) + ', ' + esc(f.donde)
+      + '<span class="vl-f" aria-hidden="true">↗</span></a>';
+  }
+
+  function texto(fuentes) {
+    return '<details class="vl-texto"><summary>Texto oficial</summary>'
+      + fuentes.map((f) => '<blockquote>' + esc(f.cita) + '<small>' + esc(f.ley + ', ' + f.donde) + '</small></blockquote>').join('')
+      + '</details>';
+  }
+
+  // Checklist: cada obligación es una cláusula numerada. opciones(o) devuelve [[clave, etiqueta], ...]
+  function clausulas(cont, lista, R, opciones) {
+    let html = '', grupo = null, g = 0;
+    lista.forEach((o, i) => {
+      if (o.grupo && o.grupo !== grupo) {
+        grupo = o.grupo;
+        html += '<p class="vl-grupo"><span class="vl-gn">' + (ROM[g] || g + 1) + '</span>' + esc(grupo) + '</p>';
+        g++;
+      }
+      const r = R[o.id] || '';
+      const ops = opciones ? opciones(o) : OPCIONES;
+      html += '<article class="vl-clausula" data-id="' + esc(o.id) + '"' + (r ? ' data-estado="' + r + '"' : '') + '>'
+        + '<div class="vl-num" aria-hidden="true"><span>' + String(i + 1).padStart(2, '0') + '</span><small>§</small></div>'
+        + '<div class="vl-cuerpo"><p class="vl-q">' + esc(o.texto) + '</p>'
+        + '<div class="vl-fila"><div class="vl-resp" role="group" aria-label="Respuesta">'
+        + ops.map(([k, l]) => '<button type="button" data-r="' + k + '" aria-pressed="' + (r === k) + '"><i aria-hidden="true">' + ICONO[k] + '</i>' + esc(l) + '</button>').join('')
+        + '</div><span class="vl-sello" aria-hidden="true">' + (SELLO[r] || '') + '</span></div>'
+        + '<div class="vl-notas">' + o.fuentes.map(ref).join('') + '</div>'
+        + texto(o.fuentes)
+        + '</div></article>';
+    });
+    cont.innerHTML = html;
+  }
+
+  // alElegir(id, clave) guarda y devuelve el estado nuevo ('' si se desmarcó)
+  function enlazar(cont, alElegir) {
+    cont.addEventListener('click', (ev) => {
+      const b = ev.target.closest('.vl-resp button'); if (!b) return;
+      const it = b.closest('.vl-clausula');
+      const r = alElegir(it.dataset.id, b.dataset.r) || '';
+      if (r) it.dataset.estado = r; else delete it.dataset.estado;
+      it.querySelector('.vl-sello').textContent = SELLO[r] || '';
+      it.querySelectorAll('.vl-resp button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.r === r));
+    });
+  }
+
+  // "Día 0" → Día 0 · "3 días" → 3 días · "+30 días" → +30 días · "72 horas"
+  function cuando(s) {
+    const t = String(s).trim();
+    let m = t.match(/^(d[ií]a)\s+(\d+)$/i);
+    if (m) return '<div class="vl-cuando"><span class="vl-pre">' + esc(m[1]) + '</span><b>' + m[2] + '</b></div>';
+    m = t.match(/^(\+)?\s*(\d+(?:[.,]\d+)?)\s*(.*)$/);
+    if (m) return '<div class="vl-cuando">' + (m[1] ? '<sup>+</sup>' : '') + '<b>' + m[2] + '</b>' + (m[3] ? '<span>' + esc(m[3]) + '</span>' : '') + '</div>';
+    return '<div class="vl-cuando vl-txt"><b>' + esc(t) + '</b></div>';
+  }
+
+  // Plazos: lista de {cuando, texto, fuente}
+  function plazos(cont, lista) {
+    cont.innerHTML = '<ol class="vl-plazos" style="--vl-n:' + lista.length + '">'
+      + lista.map((p) => '<li class="vl-plazo">' + cuando(p.cuando) + '<i class="vl-nodo" aria-hidden="true"></i><p>' + esc(p.texto) + '</p>' + (p.fuente ? ref(p.fuente) : '') + '</li>').join('')
+      + '</ol>';
+  }
+
+  // Fichas: lista de {titulo, texto, fuente, destacada}; se insertan directo en la grilla del contenedor
+  function fichas(cont, lista) {
+    cont.innerHTML = lista.map((a) => '<article class="vl-ficha' + (a.destacada ? ' vl-destacada' : '') + '"><h3>' + esc(a.titulo) + '</h3><p>' + esc(a.texto) + '</p>' + (a.fuente ? ref(a.fuente) : '') + '</article>').join('');
+  }
+
+  return { esc, ref, texto, clausulas, enlazar, plazos, fichas };
+})();
+</script>
+<style id="menu-movil">
+/* Menú móvil común de verticelegal.cl (se edita en sitio-comun/menu-movil.css y se aplica con aplicar_pie.py) */
+.mm-boton{align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 12px;margin:0;border:1px solid #D3DFDA;border-radius:2px;background:#fff;color:#0E4D40;font:600 12px/1 'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-boton:focus-visible,.mm-cerrar:focus-visible{outline:2px solid #A88449;outline-offset:2px}
+.mm-lineas{position:relative;display:block;width:20px;height:14px}
+.mm-lineas i{position:absolute;left:0;width:100%;height:1.6px;background:currentColor;transition:transform .25s,opacity .2s}
+.mm-lineas i:nth-child(1){top:0}.mm-lineas i:nth-child(2){top:6px;width:70%}.mm-lineas i:nth-child(3){top:12px}
+/* páginas de herramientas: en celular, logo + "Agendar" + botón de menú en una sola línea */
+.top .mm-boton{display:none}
+@media (max-width:560px){
+  .top.mm-top .wrap{gap:8px;flex-wrap:nowrap}
+  .top.mm-top .menu{margin-left:auto;flex-wrap:nowrap}
+  .top.mm-top .menu a.btn{padding:10px 14px;font-size:0;white-space:nowrap}
+  .top.mm-top .menu a.btn::after{content:"Agendar";font-size:15px}
+  .top .mm-boton{display:inline-flex;flex:none;padding:0}
+  .top .mm-boton > span:not(.mm-lineas){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+}
+/* portada y fichas del equipo: el ícono de tres líneas existente pasa a ser el botón del menú */
+.menu-toggle.mm-boton{border:0;background:transparent;padding:0;min-width:44px}
+.menu-toggle.mm-boton .mm-lineas{width:24px;height:16px;margin:0 auto}
+.menu-toggle.mm-boton .mm-lineas i:nth-child(2){top:7px}.menu-toggle.mm-boton .mm-lineas i:nth-child(3){top:14px}
+
+.mm-hoja{position:fixed;inset:0;z-index:3000;display:flex;flex-direction:column;background:#0A2F28;color:#fff;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.mm-hoja.abierta{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+.mm-hoja::before{content:"";position:fixed;inset:10px;border:1px solid rgba(217,192,143,.22);pointer-events:none}
+.mm-cab{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 8px 26px}
+.mm-logo{font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:26px;font-weight:700;color:#fff;text-decoration:none}
+.mm-logo span{color:#D9C08F}
+.mm-cerrar{position:relative;width:44px;height:44px;border:1px solid rgba(217,192,143,.45);border-radius:2px;background:transparent;color:#D9C08F;cursor:pointer}
+.mm-cerrar::before,.mm-cerrar::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:1.6px;background:currentColor;transform:rotate(45deg)}
+.mm-cerrar::after{transform:rotate(-45deg)}
+.mm-cuerpo{padding:8px 30px 34px}
+.mm-t{margin:18px 0 6px;font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#D9C08F}
+.mm-lista{list-style:none;margin:0;padding:0}
+.mm-principal a{display:flex;align-items:baseline;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(217,192,143,.16);font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:27px;font-weight:700;line-height:1.15;color:#fff;text-decoration:none}
+.mm-principal a::after{content:"\2192";font-family:'Outfit',system-ui,sans-serif;font-size:15px;color:rgba(217,192,143,.7)}
+.mm-herr a{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15.5px;font-weight:500;line-height:1.35;color:#E4EEEA;text-decoration:none}
+.mm-herr a span{flex:none;width:22px;font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-size:18px;font-weight:700;color:#D9C08F;font-variant-numeric:lining-nums}
+.mm-lista a[aria-current="page"]{color:#D9C08F}
+.mm-lista a[aria-current="page"]::after{content:"Estás aquí";font-family:'Outfit',system-ui,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D9C08F;margin-left:auto}
+.mm-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;padding:15px 20px;border:1px solid #D9C08F;border-radius:2px;background:#D9C08F;color:#0A2F28;font-size:13.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.mm-cta::after{content:"\2192";font-size:16px}
+.mm-pie{margin:18px 0 0;font-size:13px;color:#9DB8AF}
+.mm-pie a{color:#E4EEEA}
+html.mm-bloqueo,html.mm-bloqueo body{overflow:hidden}
+@media (prefers-reduced-motion:reduce){ .mm-hoja,.mm-hoja.abierta{transition:none;transform:none} }
+@media (min-width:1191px){ .mm-hoja{display:none} }
+.mm-hoja[hidden]{display:none}
+/* el desplegable antiguo de la portada y del equipo queda reemplazado por esta hoja */
+.navbar .nav-links.show{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><b>§</b><span>Vértice <i>|</i> Legal</span></a>
+    <nav class="menu" aria-label="Navegación">
+      <a href="/">Inicio</a>
+      <a href="/proteccion-de-datos/">Multas en Europa</a>
+      <a class="btn" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    </nav>
+  </div>
+</header>
+
+<section class="portada">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Datos personales en Chile · Ley 21.719</p>
+      <h1>La Ley 21.719 parte en 2027, pero los casos por datos personales ya llegaron <span class="h1-leyes">(Leyes 19.496 y 19.628)</span></h1>
+      <p class="sub">Juicios colectivos y procedimientos del SERNAC por datos personales, lo que hará la nueva Agencia cuando parta y un checklist para saber si tu empresa llega a tiempo, con cada obligación y su artículo.</p>
+      <a class="ir" href="#checklist">Revisar si mi empresa está lista ↓</a>
+      <p class="fuente-hero">Fuentes: SERNAC, <a href="https://www.sernac.cl/portal/619/w3-propertyvalue-14688.html" target="_blank" rel="noopener" data-evento="fuente">juicios colectivos ↗</a> y <a href="https://www.sernac.cl/portal/619/w3-propertyvalue-62728.html" target="_blank" rel="noopener" data-evento="fuente">procedimientos voluntarios colectivos ↗</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1209272" target="_blank" rel="noopener" data-evento="fuente">Ley 21.719 (BCN) ↗</a> · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1230520" target="_blank" rel="noopener" data-evento="fuente">Ley 21.855 (BCN) ↗</a>.</p>
+    </div>
+    <aside class="cuenta" aria-label="Cuenta regresiva de la Ley 21.719">
+      <p class="et">Rige el 15 de octubre de 2027</p>
+      <p class="v num" id="c-dias">–</p>
+      <p class="n">días para que la Agencia pueda fiscalizar y sancionar</p>
+      <ol id="c-hitos"></ol>
+    </aside>
+  </div>
+</section>
+
+<main class="wrap" id="contenido">
+  <h2 class="titulo-sec">Empresas que ya enfrentan acciones colectivas por datos personales</h2>
+  <p class="bajada-sec" id="b-casos"></p>
+  <div class="casos" id="casos"></div>
+  <div class="mas"><button type="button" id="ver-comb"></button><span id="nota-comb"></span></div>
+  <div class="casos" id="casos-comb" hidden style="margin-top:14px"></div>
+
+  <h2 class="titulo-sec">Cuando parta la Agencia de Protección de Datos</h2>
+  <p class="bajada-sec">Desde el 15 de octubre de 2027 la Agencia podrá fiscalizar, sancionar y publicar. Esto es lo que dice la ley:</p>
+  <div class="agencia" id="agencia"></div>
+
+  <h2 class="titulo-sec" id="checklist">¿Tu empresa está lista para la Ley 21.719?</h2>
+  <p class="bajada-sec">Responde cada punto. Las obligaciones vienen de la Ley 19.628 tal como la deja la Ley 21.719: haz clic en cada cita § para leer el artículo subrayado en la Biblioteca del Congreso Nacional.</p>
+  <div class="check">
+    <div id="items"></div>
+    <aside class="resultado" aria-live="polite">
+      <p class="et">Tu resultado</p>
+      <p class="v num" id="r-v">0 de 0</p>
+      <p class="n" id="r-n">Responde las preguntas para ver tu resultado.</p>
+      <div class="medidor"><i id="r-bar" style="width:0%"></i></div>
+      <ul id="r-faltas" hidden></ul>
+      <a class="cta" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-21719">Agendar un diagnóstico Ley 21.719</a>
+      <p class="priv">Tus respuestas no se envían a ninguna parte: quedan solo en este navegador. <button type="button" id="r-borrar">Borrar respuestas</button></p>
+    </aside>
+  </div>
+
+  <section class="europa" aria-labelledby="t-eu">
+    <div>
+      <h2 id="t-eu">Lo que Europa ya sanciona es lo que llega a Chile</h2>
+      <p>La Ley 21.719 sigue el modelo del Reglamento General de Protección de Datos europeo. Mira las multas que ya aplican las autoridades europeas, por sector e infracción.</p>
+    </div>
+    <a class="b" href="/proteccion-de-datos/">Ver las multas en Europa →</a>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-t">
+    <div>
+      <p class="et">Vértice Legal · Protección de datos</p>
+      <h2 id="cta-t">Llega al 15 de octubre de 2027 con un modelo certificable</h2>
+      <p>Implementamos programas de cumplimiento alineados con la Ley 21.719, con experiencia en la normativa europea y alemana: políticas, contratos con proveedores, evaluaciones de impacto, gestión de brechas y modelo de prevención de infracciones.</p>
+    </div>
+    <div class="acc">
+      <a class="a1" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar-cta">Agendar una reunión</a>
+      <a class="a2" href="/calendario-regulatorio/">Ver el calendario regulatorio</a>
+    </div>
+  </section>
+
+  <section class="notas" id="metodologia">
+    <h2>Sobre los datos</h2>
+    <ul>
+      <li>Casos: listados oficiales de <a href="https://www.sernac.cl/portal/619/w3-propertyvalue-14688.html" target="_blank" rel="noopener">juicios colectivos</a> y <a href="https://www.sernac.cl/portal/619/w3-propertyvalue-62728.html" target="_blank" rel="noopener">procedimientos voluntarios colectivos</a> del SERNAC. Se muestran primero los casos en que los datos personales aparecen en el título o como materia propia (por ejemplo, “filtración de datos personales”).</li>
+      <li>SERNAC clasifica muchos casos en una categoría combinada, “falta al deber de profesionalidad / falta al deber de protección de datos personales”. Esa etiqueta por sí sola no indica que el caso trate de datos personales, por eso esos casos se muestran aparte.</li>
+      <li>Un procedimiento voluntario colectivo es una negociación con el SERNAC, no una condena. Un juicio en curso no implica responsabilidad hasta que haya sentencia.</li>
+      <li id="m-ley"></li>
+      <li>El checklist es una guía general y no reemplaza una revisión de tu caso. Esta página es informativa y no constituye asesoría legal.</li>
+    </ul>
+  </section>
+</main>
+
+<!-- MENÚ MÓVIL -->
+<div class="mm-hoja" id="mm-hoja" role="dialog" aria-modal="true" aria-label="Menú de Vértice Legal" hidden>
+  <div class="mm-cab">
+    <a class="mm-logo" href="/">§ Vértice <span>|</span> Legal</a>
+    <button type="button" class="mm-cerrar" id="mm-cerrar" aria-label="Cerrar el menú"></button>
+  </div>
+  <nav class="mm-cuerpo" aria-label="Menú principal">
+    <p class="mm-t">El estudio</p>
+    <ul class="mm-lista mm-principal">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/#nosotros">Nosotras</a></li>
+      <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+      <li><a href="/#equipo">Equipo</a></li>
+      <li><a href="/#blog">Blog</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
+    </ul>
+    <p class="mm-t">Herramientas gratuitas</p>
+    <ul class="mm-lista mm-herr">
+      <li><a href="/mpd/"><span>01</span>Autodiagnóstico MPD (Ley 20.393)</a></li>
+      <li><a href="/estadisticas-delictuales/"><span>02</span>Estadísticas delictuales de Chile</a></li>
+      <li><a href="/calendario-regulatorio/"><span>03</span>Calendario regulatorio de compliance</a></li>
+      <li><a href="/datos-personales-chile/"><span>04</span>Datos personales en Chile</a></li>
+      <li><a href="/proteccion-de-datos/"><span>05</span>Multas por protección de datos</a></li>
+      <li><a href="/ciberseguridad/"><span>06</span>¿Eres operador de importancia vital?</a></li>
+      <li><a href="/proveedores-del-estado/"><span>07</span>¿Puedes venderle al Estado?</a></li>
+      <li><a href="/mercado-publico/"><span>08</span>Licitaciones abiertas del Estado</a></li>
+      <li><a href="/multas-empresas-chile/"><span>09</span>Multas a empresas en Chile</a></li>
+      <li><a href="/ley-karin/"><span>10</span>Ley Karin en cifras</a></li>
+    </ul>
+    <a class="mm-cta" href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener" data-evento="agendar">Agendar reunión</a>
+    <p class="mm-pie">o escríbenos al <a href="https://wa.me/56989029993" target="_blank" rel="noopener">+56 9 8902 9993</a></p>
+  </nav>
+</div>
+<script>
+(function () {
+  var hoja = document.getElementById('mm-hoja');
+  if (!hoja || hoja.dataset.listo) return;
+  hoja.dataset.listo = '1';
+  var cerrar = document.getElementById('mm-cerrar');
+  var raiz = document.documentElement;
+  var origen = null;
+  var lineas = '<span class="mm-lineas" aria-hidden="true"><i></i><i></i><i></i></span>';
+  var botones = [];
+
+  // 1) Portada y fichas del equipo: el ícono existente se reemplaza por un botón real (sin el menú antiguo)
+  document.querySelectorAll('.navbar .menu-toggle').forEach(function (viejo) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'menu-toggle mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas;
+    viejo.parentNode.replaceChild(b, viejo);
+    botones.push(b);
+  });
+  // 2) Páginas de herramientas: botón "Menú" junto al logo (visible solo en celular)
+  var cab = document.querySelector('.top .wrap');
+  if (cab && !document.querySelector('.top .menu a.link')) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mm-boton';
+    b.setAttribute('aria-label', 'Abrir el menú');
+    b.innerHTML = lineas + '<span>Menú</span>';
+    cab.appendChild(b);
+    cab.closest('.top').classList.add('mm-top');
+    botones.push(b);
+  }
+
+  // Página actual
+  var aqui = location.pathname.replace(/index\.html$/, '');
+  hoja.querySelectorAll('.mm-herr a').forEach(function (a) {
+    if (a.getAttribute('href') === aqui) a.setAttribute('aria-current', 'page');
+  });
+  // En la portada los enlaces internos no recargan la página
+  if (aqui === '/') {
+    hoja.querySelectorAll('.mm-principal a[href^="/#"]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href').slice(1)); });
+  }
+
+  function abrir(b) {
+    origen = b;
+    hoja.hidden = false;
+    raiz.classList.add('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'true'); });
+    requestAnimationFrame(function () { hoja.classList.add('abierta'); cerrar.focus(); });
+  }
+  function ocultar(devolverFoco) {
+    if (hoja.hidden) return;
+    hoja.classList.remove('abierta');
+    raiz.classList.remove('mm-bloqueo');
+    botones.forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+    setTimeout(function () { if (!hoja.classList.contains('abierta')) hoja.hidden = true; }, 260);
+    if (devolverFoco && origen) origen.focus();
+  }
+  botones.forEach(function (b) {
+    b.setAttribute('aria-controls', 'mm-hoja');
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () { abrir(b); });
+  });
+  cerrar.addEventListener('click', function () { ocultar(true); });
+  hoja.addEventListener('click', function (e) { if (e.target.closest('a')) ocultar(false); });
+  document.addEventListener('keydown', function (e) {
+    if (hoja.hidden) return;
+    if (e.key === 'Escape') { ocultar(true); return; }
+    if (e.key === 'Tab') {
+      var f = hoja.querySelectorAll('a[href],button');
+      var primero = f[0], ultimo = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === primero) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
+    }
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1190) ocultar(false); });
+})();
+</script>
+<!-- /MENÚ MÓVIL -->
+<!-- PIE COMÚN -->
+<footer class="pie">
+  <div class="pie-wrap">
+    <div class="pie-marca">
+      <a class="pie-logo" href="/">§ Vértice <i>|</i> Legal</a>
+      <p>Estudio jurídico boutique especializado en protección de datos personales y compliance. Acompañamos a directorios y empresas en la gestión de sus riesgos más críticos.</p>
+      <a class="pie-red" href="https://www.linkedin.com/company/v%C3%A9rtice-legal/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    </div>
+    <nav class="pie-col" aria-label="El estudio">
+      <p class="pie-t">El estudio</p>
+      <ul>
+        <li><a href="/#nosotros">Nosotras</a></li>
+        <li><a href="/#area_de_practica">Áreas de práctica</a></li>
+        <li><a href="/#equipo">Equipo</a></li>
+        <li><a href="/#blog">Blog</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <nav class="pie-col" aria-label="Herramientas gratuitas">
+      <p class="pie-t">Herramientas gratuitas</p>
+      <ul>
+        <li><a href="/mpd/">Autodiagnóstico MPD (Ley 20.393)</a></li>
+        <li><a href="/estadisticas-delictuales/">Estadísticas delictuales de Chile</a></li>
+        <li><a href="/calendario-regulatorio/">Calendario regulatorio de compliance</a></li>
+        <li><a href="/datos-personales-chile/">Datos personales en Chile</a></li>
+        <li><a href="/proteccion-de-datos/">Multas por protección de datos</a></li>
+        <li><a href="/ciberseguridad/">¿Eres operador de importancia vital?</a></li>
+        <li><a href="/proveedores-del-estado/">¿Puedes venderle al Estado?</a></li>
+        <li><a href="/mercado-publico/">Licitaciones abiertas del Estado</a></li>
+        <li><a href="/multas-empresas-chile/">Multas a empresas en Chile</a></li>
+        <li><a href="/ley-karin/">Ley Karin en cifras</a></li>
+      </ul>
+    </nav>
+    <div class="pie-col">
+      <p class="pie-t">Contacto</p>
+      <address>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Apoquindo%207935%2C%20Las%20Condes" target="_blank" rel="noopener">Av. Apoquindo N° 7935, oficina B 718<br>Las Condes, Santiago, Chile</a></li>
+          <li><a href="tel:+56989029993">+56 9 8902 9993</a></li>
+          <li><a href="mailto:contacto@verticelegal.cl">contacto@verticelegal.cl</a></li>
+          <li><a href="https://wa.me/56989029993" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://calendar.app.google/aYSFTKFos2NbFKos8" target="_blank" rel="noopener">Agendar reunión</a></li>
+        </ul>
+      </address>
+    </div>
+  </div>
+  <div class="pie-legal">
+    <p>© 2026 Vértice Legal</p>
+    <nav aria-label="Información legal">
+      <a href="/aviso-legal/">Aviso legal</a>
+      <a href="/privacidad/">Política de privacidad</a>
+      <a href="/privacidad/#cookies">Cookies</a>
+    </nav>
+    <p>Sitio creado por 3Dimension Solutions SpA</p>
+  </div>
+</footer>
+<!-- /PIE COMÚN -->
+
+<script type="application/json" id="datos-dp">{"generado":"2026-11-24","sernac":[{"titulo":"SERNAC - BANCO SANTANDER (datos personales)","url":"https://www.sernac.cl/portal/609/w3-article-88460.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"BANCO SANTANDER CHILE S.A.","materia":"OBTENCIÓN DE PRESTACIÓN · RESPONSABILIDAD INFRACCIONAL · INDEMNIZACIÓN DE PERJUICIOS","estado":"EN PROGRESO","juzgado":"Región Metropolitana / 03 JUZGADO CIVIL DE SANTIAGO","danoMoral":"Sí","fechaDemanda":"2026-02-19","fechaSentencia":"","actualizado":"","explicito":true},{"titulo":"SERNAC / ABAKOS SpA (2020) por COBROS DE INTERÉS SOBRE TASA MÁXIMA CONVENCIONAL","url":"https://www.sernac.cl/portal/609/w3-article-62255.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"ABAKOS SpA","materia":"COBROS IMPROCEDENTES · Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"EN PROGRESO","juzgado":"Región Metropolitana / 27 JUZGADO CIVIL DE SANTIAGO","danoMoral":"Sí","fechaDemanda":"2020-08-05","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC / MULTICENTRO (2019) por CLÁUSULAS ABUSIVAS","url":"https://www.sernac.cl/portal/609/w3-article-59223.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"COMERCIAL MULTICENTRO LIMITADA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"EN PROGRESO","juzgado":"Región del Maule / 4º JUZGADO DE LETRAS DE TALCA","danoMoral":"","fechaDemanda":"2019-12-31","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - AMERICAN AIRLINES (2019) por INCUMPLIMIENTO DEBER DE INFORMACIÓN Y CLÁUSULAS ABUSIVAS","url":"https://www.sernac.cl/portal/609/w3-article-59218.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"American Airlines","materia":"DERECHO A LA INFORMACIÓN · Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"EN PROGRESO","juzgado":"Región Metropolitana / 06 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2019-11-15","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - AMERCIAN AIRLINES INC.(2019) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-58069.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"AMERCIAN AIRLINES INC.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"DEMANDA NOTIFICADA","juzgado":"Región Metropolitana / 06 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2019-11-15","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - ZURICH SANTANDER SEGUROS DE VIDA CHILE S.A.(2019) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-57697.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"ZURICH SANTANDER SEGUROS DE VIDA CHILE S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"AUTOS PARA FALLO","juzgado":"Región Metropolitana / 02 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2019-08-25","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC / INSTITUTO PROFESIONAL VALLE CENTRAL (2019) por CLÁUSULAS ABUSIVAS","url":"https://www.sernac.cl/portal/609/w3-article-59221.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"SOCIEDAD EDUCACIONAL EL MAULE S.A","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"EN PROGRESO","juzgado":"Región Metropolitana / 24 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2019-01-23","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERVICIO NACIONAL DEL CONSUMIDOR - 1) PATRICIO GANEM JURE Y COMPAñíA LIMITADA; 2) INVERSIONES NORTE GRANDE LIMITADA.(2018) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-54886.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"1) PATRICIO GANEM JURE Y COMPAñíA LIMITADA; 2) INVERSIONES NORTE GRANDE LIMITADA.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"PENDIENTE PROVEIDO DE DEMANDA","juzgado":"Región de Tarapacá / 3ER JUZGADO DE POLICIA LOCAL DE IQUIQUE","danoMoral":"","fechaDemanda":"2018-10-31","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - BANCO ITAU(2018) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-53687.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"BANCO ITAU","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"PENDIENTE PUBLICACION DE AVISOS","juzgado":"Región Metropolitana / 22 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2018-09-04","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - LA POLAR SPA(2017) por CLÁUSULAS ABUSIVAS CONTRATOS ADHESIÓN","url":"https://www.sernac.cl/portal/609/w3-article-10935.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"LA POLAR SPA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"TERMINO PROBATORIO","juzgado":"Región Metropolitana / 29 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2017-12-14","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - COMERCIALIZDORA S.A.(2017) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10916.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"COMERCIALIZDORA S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"TERMINO PROBATORIO VENCIDO","juzgado":"Región Metropolitana / 05 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2017-11-22","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - MAESTRA INMOBILIARIA S.A.(2017) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10872.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"MAESTRA INMOBILIARIA S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"EN ACUERDO","juzgado":"Región Metropolitana / 21 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2017-07-05","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - BANCO ITAU CORPBANCA(2017) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10849.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"BANCO ITAU CORPBANCA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"AUTO DE PRUEBA DICTADO, PENDIENTE NOTIFICACION","juzgado":"Región Metropolitana / 24 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2017-06-09","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - INMOBILIARIA PARQUE CRUZ DE FORWARD S.A.(2017) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-11519.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"INMOBILIARIA PARQUE CRUZ DE FORWARD S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"EN PROGRESO","juzgado":"Región de Magallanes y de la Antártica Chilena / 3º JUZGADO DE LETRAS DE PUNTA ARENAS","danoMoral":"","fechaDemanda":"2017-05-25","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - BANCO SECURITY(2017) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10868.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"BANCO SECURITY","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"DILIGENCIAS PROBATORIAS PENDIENTES","juzgado":"Región Metropolitana / 20 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2017-05-14","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - SAN SEBASTIAN INMOBILIARIA S.A.(2017) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10866.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"SAN SEBASTIAN INMOBILIARIA S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"TERMINO PROBATORIO","juzgado":"Región Metropolitana / 02 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - INMOBILIARIA ACONCAGUA S.A.(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10898.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"INMOBILIARIA ACONCAGUA S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"TERMINO PROBATORIO","juzgado":"Región Metropolitana / 28 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2016-11-14","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - PUNTO TICKET S.A.(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10902.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"PUNTO TICKET S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"AUTOS PARA FALLO","juzgado":"Región Metropolitana / 12 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2016-04-25","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - NEEDISCH LIMITADA(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10897.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"NEEDISCH LIMITADA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"AUTOS PARA FALLO","juzgado":"Región Metropolitana / 18 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - UNIVERSIDAD MAYOR(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10904.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"UNIVERSIDAD MAYOR","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"DILIGENCIAS PROBATORIAS PENDIENTES","juzgado":"Región Metropolitana / 07 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - ADMINISTRADORA DE MUTUOS HIPOTECARIOS HOGAR Y MUTUO S.A.(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10867.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"ADMINISTRADORA DE MUTUOS HIPOTECARIOS HOGAR Y MUTUO S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"PENDIENTE DICTACION DE AUTO DE PRUEBA","juzgado":"Región Metropolitana / 27 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - CENCOSUD RETAIL S.A.(2015) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10891.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"CENCOSUD RETAIL S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"SENTENCIA DEFINITIVA CONDENATORIA NO EJECUTORIADA","juzgado":"Región Metropolitana / 24 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2015-09-27","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - MATIKCARD S.A.(2014) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10942.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"MATIKCARD S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"AUTOS PARA FALLO","juzgado":"Región Metropolitana / 10 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2014-11-10","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - BANCO SANTANDER(2014) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10949.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"BANCO SANTANDER","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"RECURSO FALLADO","juzgado":"Región Metropolitana / 02 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2014-10-24","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - INMOBILIARIA SOCOVESA SANTIAGO S.A.(2014) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10948.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"INMOBILIARIA SOCOVESA SANTIAGO S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"AUTOS PARA FALLO","juzgado":"Región Metropolitana / 28 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - TICKETEK CO. SPA(2013) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10418.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"TICKETEK CO. SPA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"AUTOS PARA FALLO","juzgado":"Región Metropolitana / 08 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2013-05-08","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - DIJON(2013) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10420.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"DIJON","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"EN RELACION","juzgado":"Región Metropolitana / 02 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2013-04-15","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - CORONA(2013) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10419.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"CORONA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"DILIGENCIAS PROBATORIAS PENDIENTES","juzgado":"Región Metropolitana / 26 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2013-04-12","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - BANCO BILBAO VIZCAYA ARGENTARIA CHILE(2012) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-12428.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"BANCO BILBAO VIZCAYA ARGENTARIA CHILE","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"PLAZO DE 90 DIAS PARA QUE LOS CONSUMIDORES COMPAREZCAN","juzgado":"Región Metropolitana / 30 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2012-08-21","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - TICKETMASTER CHILE S..A(2011) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-53514.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"TICKETMASTER CHILE S..A","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"AUTOS PARA FALLO","juzgado":"Región Metropolitana / 16 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2011-12-19","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - INMOBILIARIA LAS ENCINAS DE PEÑALOLEN(2008) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-53539.html","mecanismo":"Juicio colectivo","situacion":"En proceso","proveedor":"INMOBILIARIA LAS ENCINAS DE PEÑALOLEN","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"RECURSO FALLADO","juzgado":"Región Metropolitana / 23 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2008-06-23","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - COOPELAN COMERCIAL S.A. (2018)","url":"https://www.sernac.cl/portal/609/w3-article-54873.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"COOPELAN COMERCIAL SA","materia":"FALTA AL DEBER DE PROFESIONALIDAD - FALTA AL DEBER DE PROTECCIÓN DE DATOS PERSONALES","estado":"","juzgado":"Región del Biobío / 2DO JUZGADO DE LETRAS DE LOS ANGELES","danoMoral":"","fechaDemanda":"2018-11-13","fechaSentencia":"2024-09-11","actualizado":"","explicito":true},{"titulo":"SERNAC - HITES (2013) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-63310.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"HITES S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 08 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2013-04-15","fechaSentencia":"2021-08-02","actualizado":"","explicito":false},{"titulo":"SERNAC - UNIVERSIDAD DEL MAR (2012) por INCUMPLIMIENTO EN LAS CONDICIONES CONTRATADAS","url":"https://www.sernac.cl/portal/609/w3-article-57117.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"UNIVERSIDAD DEL MAR","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales. - INCUMPLIMIENTO EN LAS CONDICIONES CONTRATADAS","estado":"","juzgado":"Región de Valparaíso / 3° JUZGADO CIVIL DE VIÑA DEL MAR","danoMoral":"","fechaDemanda":"2012-10-22","fechaSentencia":"2019-04-15","actualizado":"","explicito":false},{"titulo":"SERNAC - INVERSIONES Y TARJETAS S.A.(2017) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10915.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"INVERSIONES Y TARJETAS S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 11 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2017-11-22","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - UNIVERSIDAD LA REPUBLICA(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10896.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"UNIVERSIDAD LA REPUBLICA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 15 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2016-12-23","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - LATINOAMERICANA DE COMERCIO LIMITADA(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-55035.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"LATINOAMERICANA DE COMERCIO LIMITADA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región de Los Lagos / JUZGADO DE LETRAS DE CASTRO","danoMoral":"","fechaDemanda":"2016-09-19","fechaSentencia":"2020-05-27","actualizado":"","explicito":false},{"titulo":"SERNAC - UNIVERSIDAD SAN SEBASTIAN(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10906.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"UNIVERSIDAD SAN SEBASTIAN","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 01 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - UNIVERSIDAD CENTRAL DE CHILE(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10905.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"UNIVERSIDAD CENTRAL DE CHILE","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 25 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - UNIVERSIDAD SANTO TOMAS(2016) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10907.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"UNIVERSIDAD SANTO TOMAS","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 19 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - FALABELLA RETAIL S.A.(2015) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10938.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"FALABELLA RETAIL S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 12 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2015-03-24","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - BANCO DE CHILE S.A.(2014) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10947.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"BANCO DE CHILE S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 12 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2014-10-06","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - NEEDISH LIMITADA(2013) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-10416.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"NEEDISH LIMITADA","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 24 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2013-10-04","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC - SOLUCION SA. O BENEFICIOS CHILE S.A.(2012) por CLAUSULAS ABUSIVAS CONTRATOS ADHESION","url":"https://www.sernac.cl/portal/609/w3-article-53551.html","mecanismo":"Juicio colectivo","situacion":"Terminado","proveedor":"SOLUCION SA. O BENEFICIOS CHILE S.A.","materia":"Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"","juzgado":"Región Metropolitana / 08 JUZGADO CIVIL DE SANTIAGO","danoMoral":"","fechaDemanda":"2012-02-05","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con CAR S.A. (Tarjetas Ripley)","url":"https://www.sernac.cl/portal/609/w3-article-80541.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"En implementación","proveedor":"CAR S.A","materia":"FALTA AL DEBER DE PROFESIONALIDAD - FALTA AL DEBER DE PROTECCIÓN DE DATOS PERSONALES","estado":"Verificación de cumplimiento de los acuerdos","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":true},{"titulo":"SERNAC con Banco Falabella y CMR Falabella (acumulación)","url":"https://www.sernac.cl/portal/609/w3-article-78739.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"En implementación","proveedor":"BANCO FALABELLA S.A. · PROMOTORA CMR FALABELLA S.A.","materia":"FALTA AL DEBER DE PROFESIONALIDAD - FALTA AL DEBER DE PROTECCIÓN DE DATOS PERSONALES","estado":"Verificación de cumplimiento de los acuerdos","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":true},{"titulo":"SERNAC con Transvip","url":"https://www.sernac.cl/portal/609/w3-article-77116.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"En implementación","proveedor":"EMPRESA DE TRANSPORTES TRANSVIP LIMITADA","materia":"FALTA AL DEBER DE PROFESIONALIDAD - FALTA AL DEBER DE PROTECCIÓN DE DATOS PERSONALES - FALTA DE INFORMACIÓN VERAZ Y OPORTUNA - INCUMPLIMIENTO EN LAS CONDICIONES CONTRATADAS","estado":"Verificación de cumplimiento de los acuerdos","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":true},{"titulo":"SERNAC con Banco Falabella","url":"https://www.sernac.cl/portal/609/w3-article-72547.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"En implementación","proveedor":"BANCO FALABELLA S.A.","materia":"FALTA AL DEBER DE PROFESIONALIDAD - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"Verificación de cumplimiento de los acuerdos","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con CMR Falabella","url":"https://www.sernac.cl/portal/609/w3-article-78418.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"En implementación","proveedor":"PROMOTORA CMR FALABELLA S.A.","materia":"FALTA AL DEBER DE PROFESIONALIDAD - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"Verificación de cumplimiento de los acuerdos","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con Banco Santander (datos personales)","url":"https://www.sernac.cl/portal/609/w3-article-86390.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"BANCO SANTANDER","materia":"FALTA AL DEBER DE PROFESIONALIDAD","estado":"PVC fracasado","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":true},{"titulo":"SERNAC con Marubeni Auto Finance","url":"https://www.sernac.cl/portal/609/w3-article-77115.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"MARUBENI AUTO FINANCE LTDA.","materia":"COBROS IMPROCEDENTES - Cobros indebidos - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"Acuerdo implementado","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con Banco BCI (cobranza judicial)","url":"https://www.sernac.cl/portal/609/w3-article-63561.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"BANCO BCI","materia":"COBRANZA EXTRAJUDICIAL I - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"Acuerdo implementado","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con PreUCV","url":"https://www.sernac.cl/portal/609/w3-article-64684.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"PREUCV","materia":"FALTA AL DEBER DE PROFESIONALIDAD - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"Acuerdo implementado","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con General Motors Financial Chile","url":"https://www.sernac.cl/portal/609/w3-article-77178.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"GENERAL MOTORS FINANCIAL CHILE S.A.","materia":"COBROS IMPROCEDENTES - Cobros indebidos - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"PVC fracasado","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con FORUM Servicios Financieros S.A.","url":"https://www.sernac.cl/portal/609/w3-article-78723.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"FORUM SERVICIOS FINANCIEROS S.A.","materia":"COBROS IMPROCEDENTES - Cobros indebidos - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"PVC fallido","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con Banco BICE (cobranza judicial)","url":"https://www.sernac.cl/portal/609/w3-article-63560.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"BANCO BICE","materia":"COBRANZA EXTRAJUDICIAL I - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"Acuerdo implementado","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con Cepech y Preuniversitarios Zonales Ltda.","url":"https://www.sernac.cl/portal/609/w3-article-64685.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"PREUNIVERSITARIO CEPECH · PREUNIVERSITARIOS ZONALES","materia":"FALTA AL DEBER DE PROFESIONALIDAD - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"PVC fracasado","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con Banco de Chile (cobranza judicial)","url":"https://www.sernac.cl/portal/609/w3-article-63559.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"BANCO DE CHILE","materia":"COBRANZA EXTRAJUDICIAL I - Falta al deber de profesionalidad / Falta al deber de protección de datos personales.","estado":"PVC fallido","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":false},{"titulo":"SERNAC con empresa Correos de Chile","url":"https://www.sernac.cl/portal/609/w3-article-57032.html","mecanismo":"Procedimiento voluntario colectivo","situacion":"Cerrado","proveedor":"EMPRESA DE CORREOS DE CHILE","materia":"FALTA AL DEBER DE PROFESIONALIDAD - FILTRACION DE DATOS PERSONALES - SEGURIDAD EN EL CONSUMO","estado":"PVC fracasado","juzgado":"","danoMoral":"","fechaDemanda":"","fechaSentencia":"","actualizado":"","explicito":true}],"obligaciones":[{"id":"licitud","grupo":"Base legal y transparencia","texto":"Cada uso que damos a los datos tiene una base legal: consentimiento libre, informado y específico, u otra fuente de licitud que permite la ley.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 12 (Ley 19.628)","cita":"El consentimiento del titular debe ser libre, informado y específico en cuanto a su finalidad o finalidades","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=El%20consentimiento%20del%20titular,su%20finalidad%20o%20finalidades"},{"ley":"Ley 21.719","donde":"Art. 13 (Ley 19.628)","cita":"Otras fuentes de licitud del tratamiento de datos","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=Otras%20fuentes%20de%20licitud%20del%20tratamiento%20de%20datos"}]},{"id":"politica","grupo":"Base legal y transparencia","texto":"Tenemos publicada en el sitio web una política de tratamiento de datos, con fecha y versión, y un canal de contacto.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 14 ter, letra a) (Ley 19.628)","cita":"La política de tratamiento de datos personales que haya adoptado, la fecha y versión de la misma","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=La%20pol%C3%ADtica%20de%20tratamiento,versi%C3%B3n%20de%20la%20misma"}]},{"id":"canal","grupo":"Derechos de las personas","texto":"Las personas pueden ejercer sus derechos (acceso, rectificación, supresión, oposición, portabilidad) por correo, formulario o un medio electrónico.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 11 (Ley 19.628)","cita":"dirigido a la dirección de correo electrónico establecida para este fin, un formulario de contacto o un medio electrónico equivalente","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=dirigido%20a%20la%20direcci%C3%B3n,o%20un%20medio%20electr%C3%B3nico%20equivalente"}]},{"id":"plazo","grupo":"Derechos de las personas","texto":"Respondemos esas solicitudes por escrito dentro de 30 días corridos.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 11 (Ley 19.628)","cita":"pronunciarse a más tardar dentro de los treinta días corridos siguientes a la fecha de ingreso de la solicitud","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=pronunciarse%20a%20m%C3%A1s%20tardar,ingreso%20de%20la%20solicitud"}]},{"id":"seguridad","grupo":"Seguridad","texto":"Tenemos medidas de seguridad que aseguran la confidencialidad, integridad, disponibilidad y resiliencia de los sistemas.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 14 quinquies (Ley 19.628)","cita":"Las medidas aplicadas por el responsable deben asegurar la confidencialidad, integridad, disponibilidad y resiliencia de los sistemas de tratamiento de datos","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=Las%20medidas%20aplicadas%20por,sistemas%20de%20tratamiento%20de%20datos"}]},{"id":"diseno","grupo":"Seguridad","texto":"Solo recogemos y usamos los datos estrictamente necesarios (privacidad desde el diseño y por defecto).","fuentes":[{"ley":"Ley 21.719","donde":"Art. 14 quáter (Ley 19.628)","cita":"sólo sean objeto de tratamiento los datos personales específicos y estrictamente necesarios para dicha actividad","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=s%C3%B3lo%20sean%20objeto%20de,necesarios%20para%20dicha%20actividad"}]},{"id":"brechas","grupo":"Seguridad","texto":"Sabemos cómo reportar una filtración o vulneración a la Agencia sin demora, y llevamos un registro de los incidentes.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 14 sexies (Ley 19.628)","cita":"deberá reportar a la Agencia, por los medios más expeditos posibles y sin dilaciones indebidas","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=deber%C3%A1%20reportar%20a%20la,y%20sin%20dilaciones%20indebidas"},{"ley":"Ley 21.719","donde":"Art. 14 sexies (Ley 19.628)","cita":"El responsable deberá registrar estas comunicaciones","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=El%20responsable%20deber%C3%A1%20registrar%20estas%20comunicaciones"}]},{"id":"encargados","grupo":"Proveedores y transferencias","texto":"Los proveedores que tratan datos por nosotros (nube, call center, remuneraciones, marketing) tienen un contrato que regula ese tratamiento.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 15 bis (Ley 19.628)","cita":"se regirá por el contrato celebrado entre el responsable y el encargado","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=se%20regir%C3%A1%20por%20el%20contrato%20celebrado%20entre%20el%20responsable%20y%20el%20encargado"}]},{"id":"internacional","grupo":"Proveedores y transferencias","condicional":true,"texto":"Si enviamos datos al extranjero, la transferencia está amparada en un país adecuado o en cláusulas contractuales u otra garantía legal.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 27, letra b) (Ley 19.628)","cita":"Cuando la transferencia de datos quede amparada por cláusulas contractuales, normas corporativas vinculantes","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=Cuando%20la%20transferencia%20de%20datos%20quede%20amparada%20por%20cl%C3%A1usulas%20contractuales%2C%20normas%20corporativas%20vinculantes"}]},{"id":"impacto","grupo":"Tratamientos de alto riesgo","condicional":true,"texto":"Si hacemos perfiles, tratamiento masivo o monitoreo, hicimos una evaluación de impacto antes de empezar.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 15 ter (Ley 19.628)","cita":"deberá realizar, previo al inicio de las operaciones del tratamiento, una evaluación del impacto en protección de datos personales","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=deber%C3%A1%20realizar%2C%20previo%20al,del%20impacto%20en%20protecci%C3%B3n%20de%20datos%20personales"}]},{"id":"sensibles","grupo":"Tratamientos de alto riesgo","condicional":true,"texto":"Si tratamos datos de salud, biométricos o de menores, cumplimos sus reglas especiales (por ejemplo, consentimiento de los padres para niños y niñas).","fuentes":[{"ley":"Ley 21.719","donde":"Art. 16 quáter (Ley 19.628)","cita":"para tratar los datos personales de los niños y niñas se requiere el consentimiento otorgado por sus padres o representantes legales","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=para%20tratar%20los%20datos%20personales%20de%20los%20ni%C3%B1os%20y%20ni%C3%B1as%20se%20requiere%20el%20consentimiento%20otorgado%20por%20sus%20padres%20o%20representantes%20legales"}]},{"id":"modelo","grupo":"Prevención (voluntario, pero cuenta)","texto":"Tenemos un modelo de prevención de infracciones con un delegado de protección de datos.","fuentes":[{"ley":"Ley 21.719","donde":"Art. 49, letra a) (Ley 19.628)","cita":"La designación de un delegado de protección de datos personales","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=La%20designaci%C3%B3n%20de%20un%20delegado%20de%20protecci%C3%B3n%20de%20datos%20personales"},{"ley":"Ley 21.719","donde":"Art. 36 N° 5 (Ley 19.628)","cita":"lo que se verificará con el certificado expedido","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=lo%20que%20se%20verificar%C3%A1%20con%20el%20certificado%20expedido"}]}],"agencia":[{"id":"registro","titulo":"Un registro público de empresas sancionadas","texto":"La Agencia publicará a los responsables sancionados, la conducta, la gravedad y la sanción, durante cinco años.","fuente":{"ley":"Ley 21.719","donde":"Art. 39 (Ley 19.628)","cita":"Créase el Registro Nacional de Sanciones y Cumplimiento, administrado por la Agencia","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=Cr%C3%A9ase%20el%20Registro%20Nacional%20de%20Sanciones%20y%20Cumplimiento%2C%20administrado%20por%20la%20Agencia"}},{"id":"registro-cinco","titulo":"Cinco años a la vista","texto":"Cada anotación del registro queda pública por cinco años desde que se hace.","fuente":{"ley":"Ley 21.719","donde":"Art. 39 (Ley 19.628)","cita":"Las anotaciones en el registro serán de acceso público por el período de cinco años","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=Las%20anotaciones%20en%20el%20registro%20ser%C3%A1n%20de%20acceso%20p%C3%BAblico%20por%20el%20per%C3%ADodo%20de%20cinco%20a%C3%B1os"}},{"id":"registro-modelo","titulo":"…y también a las que cumplen","texto":"El mismo registro mostrará a las empresas con un modelo certificado de prevención de infracciones vigente.","fuente":{"ley":"Ley 21.719","donde":"Art. 39 (Ley 19.628)","cita":"También se deberán consignar los responsables que adopten modelos certificados de prevención de infracciones","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=Tambi%C3%A9n%20se%20deber%C3%A1n%20consignar,certificados%20de%20prevenci%C3%B3n%20de%20infracciones"}},{"id":"multas","titulo":"Multas de hasta 20.000 UTM","texto":"Las infracciones gravísimas se sancionan con multa de hasta 20.000 UTM; con reincidencia, hasta el 4% de los ingresos para empresas que no son de menor tamaño.","fuente":{"ley":"Ley 21.719","donde":"Art. 35 (Ley 19.628)","cita":"gravísimas serán sancionadas con multa de hasta 20.000 unidades tributarias mensuales","url":"https://www.bcn.cl/leychile/navegar?idNorma=1209272&idParte=10527466#:~:text=grav%C3%ADsimas%20ser%C3%A1n%20sancionadas%20con%20multa%20de%20hasta%2020.000%20unidades%20tributarias%20mensuales"}}],"hitos":[{"id":"agencia-propuesta","fecha":"2026-12-03","titulo":"Propuesta al Senado del Consejo de la Agencia","aprox":true},{"id":"agencia-consejo","fecha":"2027-01-15","titulo":"Plazo para nombrar el Consejo de la Agencia","aprox":true},{"id":"registro-bancos-datos","fecha":"2027-08-16","titulo":"Se elimina el antiguo registro de bancos de datos personales","aprox":true},{"id":"ley21719-vigencia","fecha":"2027-10-15","titulo":"Rige la Ley 21.719 de Datos Personales","aprox":false},{"id":"pymes-amonestacion","fecha":"2028-10-15","titulo":"Fin de la amonestación para pymes (Ley 21.719)","aprox":true}]}</script>
+<script>
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const D = JSON.parse($('datos-dp').textContent || '{}');
+  if (!D.obligaciones) return;
+  const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const MESL = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const nf0 = new Intl.NumberFormat('es-CL');
+  const fecha = (s) => { if (!s) return ''; const [a, m, d] = s.split('-'); return +d + ' ' + MES[+m - 1] + ' ' + a; };
+  const HOY = new Date(); HOY.setHours(0, 0, 0, 0);
+  const titulo = (s) => s.toLowerCase().replace(/(^|[\s(·-])([a-záéíóúñ])/g, (m, a, b) => a + b.toUpperCase()).replace(/\bS\.a\b\.?/g, 'S.A.').replace(/\bSa\b/g, 'S.A.').replace(/\bSpa\b/g, 'SpA').replace(/\b(De|Del|La|Y|E)\b/g, (w) => w.toLowerCase());
+
+  // ---------- cuenta regresiva e hitos
+  const vig = D.hitos.find((h) => h.id === 'ley21719-vigencia');
+  const dias = Math.round((new Date(vig.fecha + 'T00:00:00') - HOY) / 864e5);
+  $('c-dias').textContent = dias > 0 ? nf0.format(dias) : 'Vigente';
+  $('c-hitos').innerHTML = D.hitos.map((h) => '<li class="' + (new Date(h.fecha + 'T00:00:00') < HOY ? 'pasado' : '') + '"><b>' + (h.aprox ? '≈ ' : '') + fecha(h.fecha) + '</b><a href="/calendario-regulatorio/#h=' + h.id + '">' + esc(h.titulo) + ' →</a></li>').join('');
+
+  // ---------- casos SERNAC
+  const exp = D.sernac.filter((c) => c.explicito).sort((a, b) => (b.fechaDemanda || b.actualizado).localeCompare(a.fechaDemanda || a.actualizado));
+  const comb = D.sernac.filter((c) => !c.explicito).sort((a, b) => (b.fechaDemanda || '').localeCompare(a.fechaDemanda || ''));
+  const tarjeta = (c, cls) => {
+    const pvc = c.mecanismo.startsWith('Procedimiento');
+    const f = c.fechaDemanda ? 'Demanda: ' + fecha(c.fechaDemanda) : (c.actualizado ? 'Última actualización: ' + fecha(c.actualizado) : '');
+    return '<article class="vl-hoja caso ' + (cls || (pvc ? 'pvc' : '')) + '"><p class="tipo">' + esc(c.mecanismo) + (c.situacion ? ' · ' + esc(c.situacion.toLowerCase()) : '') + '</p>'
+      + '<h3>' + esc(titulo(c.proveedor.split(' · ')[0] || c.titulo)) + '</h3>'
+      + (c.estado ? '<span class="estado">' + esc(c.estado.charAt(0) + c.estado.slice(1).toLowerCase()) + '</span>' : '')
+      + '<p>' + esc(c.materia.charAt(0) + c.materia.slice(1).toLowerCase()) + '</p>'
+      + (f ? '<p>' + esc(f) + (c.juzgado ? ' · ' + esc(titulo(c.juzgado.split(' / ').pop())) : '') + '</p>' : '')
+      + '<a href="' + esc(c.url) + '" target="_blank" rel="noopener" data-evento="sernac">Ver el caso en SERNAC ↗</a></article>';
+  };
+  const juicios = exp.filter((c) => !c.mecanismo.startsWith('Procedimiento')).length;
+  $('b-casos').textContent = exp.length + ' casos colectivos del SERNAC tienen los datos personales como materia explícita: ' + juicios + ' juicios colectivos y ' + (exp.length - juicios) + ' procedimientos voluntarios colectivos.';
+  $('casos').innerHTML = exp.map((c) => tarjeta(c)).join('');
+  $('ver-comb').textContent = 'Ver también ' + comb.length + ' casos de la categoría combinada';
+  $('nota-comb').textContent = 'Categoría “profesionalidad / protección de datos” del SERNAC: no siempre se refieren a datos personales.';
+  $('ver-comb').addEventListener('click', () => {
+    const h = !$('casos-comb').hidden;
+    if (!$('casos-comb').innerHTML) $('casos-comb').innerHTML = comb.map((c) => tarjeta(c, 'comb')).join('');
+    $('casos-comb').hidden = h;
+    $('ver-comb').textContent = (h ? 'Ver también ' : 'Ocultar los ') + comb.length + ' casos de la categoría combinada';
+  });
+
+  // ---------- Agencia
+  const fuenteHtml = VL.ref;
+  VL.fichas($('agencia'), D.agencia.map((a) => ({ titulo: a.titulo, texto: a.texto, fuente: a.fuente, destacada: a.id === 'registro-modelo' })));
+
+  // ---------- checklist (solo en este navegador)
+  const CLAVE = 'vl-21719-checklist';
+  let R = {};
+  try { R = JSON.parse(localStorage.getItem(CLAVE) || '{}') || {}; } catch (e) { R = {}; }
+  const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(R)); } catch (e) { /* sin almacenamiento */ } };
+  function items() { VL.clausulas($('items'), D.obligaciones, R, (o) => o.condicional ? [['si', 'Sí'], ['no', 'No'], ['ns', 'No sé'], ['na', 'No aplica']] : [['si', 'Sí'], ['no', 'No'], ['ns', 'No sé']]); }
+  function resultado() {
+    const aplica = D.obligaciones.filter((o) => R[o.id] !== 'na');
+    const tot = aplica.length, si = aplica.filter((o) => R[o.id] === 'si').length;
+    const resp = D.obligaciones.filter((o) => R[o.id]).length;
+    const faltas = aplica.filter((o) => R[o.id] === 'no' || R[o.id] === 'ns');
+    $('r-v').textContent = si + ' de ' + tot;
+    $('r-bar').style.width = (tot ? si / tot * 100 : 0).toFixed(0) + '%';
+    let msg;
+    if (!resp) msg = 'Responde las preguntas para ver tu resultado.';
+    else if (resp < D.obligaciones.length) msg = 'Llevas ' + resp + ' de ' + D.obligaciones.length + ' respuestas.';
+    else if (si === tot) msg = 'Tu empresa declara cumplir todo. El paso siguiente es poder demostrarlo: un modelo certificado atenúa la responsabilidad y aparece en el registro público.';
+    else if (si >= tot - 2) msg = 'Vas bien, pero estas brechas bastan para una infracción.';
+    else msg = 'Tu empresa tiene brechas importantes. Desde octubre de 2027 se sancionan con multas de hasta 20.000 UTM y quedan en un registro público por cinco años.';
+    $('r-n').textContent = msg;
+    $('r-faltas').hidden = !faltas.length;
+    $('r-faltas').innerHTML = faltas.slice(0, 6).map((o) => '<li>' + esc(o.texto.replace(/^Si [^,]+, /, '').split(/[:(]/)[0].replace(/\.$/, '')) + '</li>').join('') + (faltas.length > 6 ? '<li>y ' + (faltas.length - 6) + ' más</li>' : '');
+  }
+  VL.enlazar($('items'), (id, r) => {
+    R[id] = R[id] === r ? '' : r;
+    if (!R[id]) delete R[id];
+    guardar();
+    resultado();
+    return R[id];
+  });
+  $('r-borrar').addEventListener('click', () => { R = {}; guardar(); items(); resultado(); });
+
+  const [a, m, d] = D.generado.split('-');
+  $('m-ley').textContent = 'Obligaciones y Agencia: Ley 19.628 tal como la modifica la Ley 21.719 (artículo primero), texto de la Biblioteca del Congreso Nacional. Las citas se verificaron de forma automática contra el texto oficial el ' + +d + ' de ' + MESL[+m - 1] + ' de ' + a + '. La fecha de vigencia la fija la Ley 21.855.';
+  items(); resultado();
+})();
+</script>
+</body>
+</html>
